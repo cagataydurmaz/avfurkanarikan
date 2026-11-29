@@ -2,6 +2,7 @@ import { post as p_fazla_mesai_alacagi_ve_ispati } from "./posts-new/fazla-mesai
 import { post as p_ihtiyac_nedeniyle_tahliye_davasi } from "./posts-new/ihtiyac-nedeniyle-tahliye-davasi";
 import { post as p_kira_artis_orani_nasil_hesaplanir } from "./posts-new/kira-artis-orani-nasil-hesaplanir";
 import { post as p_mirasin_reddi_nasil_yapilir } from "./posts-new/mirasin-reddi-nasil-yapilir";
+import { post as p_sirketlerin_avukat_bulundurma_zorunlulugu } from "./posts-new/sirketlerin-avukat-bulundurma-zorunlulugu";
 import { post as p_trafik_kazasi_tazminati_ve_arac_deger_kaybi } from "./posts-new/trafik-kazasi-tazminati-ve-arac-deger-kaybi";
 export interface Post {
   slug: string;
@@ -2941,7 +2942,7 @@ const basePosts: Post[] = [
   },
 ];
 
-export const posts: Post[] = [p_fazla_mesai_alacagi_ve_ispati, p_ihtiyac_nedeniyle_tahliye_davasi, p_kira_artis_orani_nasil_hesaplanir, p_mirasin_reddi_nasil_yapilir, p_trafik_kazasi_tazminati_ve_arac_deger_kaybi, ...basePosts].sort(
+export const posts: Post[] = [p_fazla_mesai_alacagi_ve_ispati, p_ihtiyac_nedeniyle_tahliye_davasi, p_kira_artis_orani_nasil_hesaplanir, p_mirasin_reddi_nasil_yapilir, p_sirketlerin_avukat_bulundurma_zorunlulugu, p_trafik_kazasi_tazminati_ve_arac_deger_kaybi, ...basePosts].sort(
   (a, b) => b.date.localeCompare(a.date)
 );
 

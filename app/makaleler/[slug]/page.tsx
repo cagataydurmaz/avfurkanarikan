@@ -23,6 +23,7 @@ const CATEGORY_SERVICE: Record<string, string> = {
   "Vergi Hukuku": "vergi-avukati",
   "İdare Hukuku": "idare-avukati",
   "İş Hukuku": "is-hukuku-avukati",
+  "Ticaret Hukuku": "borclar-hukuku-avukati",
 };
 function serviceSuffix(slug: string, category: string): string | undefined {
   if (/kira|tahliye/.test(slug)) return "kira-tahliye-avukati";

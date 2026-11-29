@@ -29,6 +29,10 @@ export const TOOL_LABELS: Record<string, string> = {
 };
 
 export const postEnrichment: Record<string, PostEnrichment> = {
+  "sirketlerin-avukat-bulundurma-zorunlulugu": {
+    summary:
+      "Avukatlık Kanunu m.35/3 uyarınca esas sermayesi asgari sermayenin beş katı veya daha fazla olan anonim şirketler ile 100 ve daha fazla üyeli yapı kooperatifleri sözleşmeli avukat bulundurmak zorundadır. Anonim şirketlerde asgari sermaye 1 Ocak 2024'ten bu yana 250.000 TL olduğundan eşik 1.250.000 TL'dir; limited şirketler kapsam dışındadır. Yükümlülüğe uyulmayan her ay için Cumhuriyet savcısı, iki aylık brüt asgari ücret tutarında, 2026 yılında 66.060 TL idari para cezası verir.",
+  },
   "ceza-hukukunda-etkin-pismanlik": {
     summary:
       "Etkin pişmanlık, şüpheli veya sanığın suçtan doğan zararı gidermesi, suçun aydınlatılmasına katkı sağlaması ya da suçun tamamlanmasını engellemesi halinde ceza indiriminden yararlanmasını sağlayan bir kurumdur. Yalnızca kanunda açıkça düzenlenen suç tiplerinde, örneğin hırsızlık, zimmet ve rüşvette uygulanır. İndirim oranı beyanın yapıldığı aşamaya göre değişir; kovuşturma başlamadan önceki başvurularda daha yüksek indirim öngörülmüştür.",

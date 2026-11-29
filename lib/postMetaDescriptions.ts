@@ -1,6 +1,8 @@
 // Arama sonucunda kesilmemesi için 160 karakteri aşmayan meta açıklamalar.
 // Sayfadaki özet (post.excerpt) değişmez; yalnızca <meta name="description"> için kullanılır.
 export const postMetaDescriptions: Record<string, string> = {
+  "sirketlerin-avukat-bulundurma-zorunlulugu":
+    "Hangi anonim şirketler ve kooperatifler avukat bulundurmak zorunda? 1.250.000 TL sermaye eşiği, 2026'da aylık 66.060 TL ceza ve itiraz yolu (Av.K. m.35).",
   "ceza-hukukunda-etkin-pismanlik":
     "Etkin pişmanlık nedir? Zararı gideren veya suçun aydınlatılmasına katkı sağlayan şüpheli ya da sanığa TCK'da tanınan ceza indirimi ve şartları.",
   "sozlesmeden-donme-ve-tazminat":
