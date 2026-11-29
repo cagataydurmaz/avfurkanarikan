@@ -643,3 +643,66 @@ html[lang="ar"]:root {
     transition: none;
   }
 }
+
+/* Makale sayfası: başlık bağlantıları navbar altında kalmasın; masaüstünde biraz daha büyük metin */
+.prose-law h2 {
+  scroll-margin-top: 6.5rem;
+}
+@media (min-width: 768px) {
+  .prose-law p,
+  .prose-law ul li,
+  .prose-law ol li {
+    font-size: 1.0625rem;
+  }
+}
+
+/* Makale yan sütunu (yalnızca masaüstü) */
+.article-sidebar {
+  max-height: calc(100vh - 8rem);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.article-toc {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 1px solid #D9CBB8;
+}
+.article-toc li a {
+  display: block;
+  margin-left: -1px;
+  padding: 0.35rem 0 0.35rem 0.9rem;
+  border-left: 2px solid transparent;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #3D5A50;
+  transition: color 0.15s, border-color 0.15s;
+}
+.article-toc li a:hover {
+  color: #14342B;
+}
+.article-toc li a.is-active {
+  color: #14342B;
+  font-weight: 600;
+  border-left-color: #C5A880;
+}
+.sidebar-contact-link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.375rem;
+  border: 1px solid rgba(197, 168, 128, 0.35);
+  color: #F4EDE4;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.sidebar-contact-link:hover {
+  background-color: rgba(197, 168, 128, 0.12);
+  border-color: rgba(197, 168, 128, 0.6);
+}
+.sidebar-contact-link svg {
+  color: #C5A880;
+  flex-shrink: 0;
+}

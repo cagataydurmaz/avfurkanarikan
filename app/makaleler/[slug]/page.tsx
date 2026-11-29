@@ -12,6 +12,13 @@ import { postMetaTitles } from "@/lib/postMetaTitles";
 import { postMetaDescriptions } from "@/lib/postMetaDescriptions";
 import { TARGET_DISTRICTS } from "@/lib/pseo/deep";
 import { ADLIYE_DISTRICTS } from "@/lib/calculators/adliyeBulucu";
+import { withHeadingIds } from "@/lib/articleToc";
+import ArticleToc from "@/components/ArticleToc";
+import TrackedLink from "@/components/TrackedLink";
+
+// Masaüstünde makale sütunu + sağda sabit yan sütun; dar ekranlarda tek sütun.
+const WRAP = "max-w-3xl lg:max-w-6xl mx-auto px-5 md:px-8";
+const GRID = "lg:grid lg:grid-cols-[minmax(0,1fr)_16.5rem] lg:gap-14";
 
 // Makale konusu → pSEO hizmet adresi eki
 const CATEGORY_SERVICE: Record<string, string> = {
@@ -76,6 +83,8 @@ export default async function MakalePage({ params }: Props) {
   const relatedPosts = posts
     .filter((p) => p.category === post.category && p.slug !== post.slug)
     .slice(0, 3);
+  const { html: contentHtml, toc } = withHeadingIds(post.content);
+  const tools = (postEnrichment[post.slug]?.tools ?? []).filter((t) => TOOL_LABELS[t]);
 
   const jsonLd: object[] = [
     {
@@ -145,7 +154,8 @@ export default async function MakalePage({ params }: Props) {
 
       {/* Article header */}
       <div className="pt-28 pb-12" style={{ backgroundColor: "#14342B" }}>
-        <div className="max-w-3xl mx-auto px-5 md:px-8">
+        <div className={`${WRAP} ${GRID}`}>
+         <div className="min-w-0">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 mb-6 text-xs" aria-label="Konum">
             <Link
@@ -215,12 +225,14 @@ export default async function MakalePage({ params }: Props) {
               {post.readingTime} dk okuma
             </span>
           </div>
+         </div>
         </div>
       </div>
 
       {/* Article body */}
       <main className="py-12 md:py-16" style={{ backgroundColor: "#F4EDE4" }}>
-        <div className="max-w-3xl mx-auto px-5 md:px-8">
+        <div className={`${WRAP} ${GRID}`}>
+         <div className="min-w-0">
           {/* Disclaimer */}
           <div
             className="mb-8 p-4 rounded border text-sm"
@@ -253,15 +265,15 @@ export default async function MakalePage({ params }: Props) {
           {/* Content */}
           <article
             className="prose-law"
-            dangerouslySetInnerHTML={{ __html: post.content }}
+            dangerouslySetInnerHTML={{ __html: contentHtml }}
           />
 
           {/* İlgili hesaplama araçları */}
-          {(postEnrichment[post.slug]?.tools?.length ?? 0) > 0 && (
+          {tools.length > 0 && (
             <aside className="mt-10 p-5 rounded border text-sm" style={{ borderColor: "#EBE0D4", backgroundColor: "#fff", color: "#3D5A50" }}>
               <p className="font-semibold mb-2" style={{ color: "#14342B" }}>İlgili hesaplama araçları</p>
               <ul className="space-y-1">
-                {postEnrichment[post.slug]!.tools!.filter((t) => TOOL_LABELS[t]).map((t) => (
+                {tools.map((t) => (
                   <li key={t}>
                     <Link href={`/${t}`} className="underline" style={{ color: "#14342B" }}>
                       {TOOL_LABELS[t]}
@@ -426,6 +438,70 @@ export default async function MakalePage({ params }: Props) {
               Tüm Makaleler
             </Link>
           </div>
+         </div>
+
+          {/* Masaüstü yan sütun: içindekiler, iletişim, ilgili araç/makaleler */}
+          <aside className="hidden lg:block" aria-label="Makale yan sütunu">
+            <div className="article-sidebar sticky top-28 space-y-6">
+              {toc.length >= 2 && <ArticleToc items={toc} />}
+
+              <div className="rounded-lg p-5" style={{ backgroundColor: "#14342B" }}>
+                <p className="font-semibold" style={{ color: "#F4EDE4", fontFamily: "var(--font-heading), Georgia, serif", fontSize: "1.15rem" }}>
+                  Av. Furkan Arıkan
+                </p>
+                <p className="text-xs mt-0.5 mb-4" style={{ color: "rgba(197,168,128,0.85)" }}>
+                  İstanbul Barosu · Sicil No: 72621
+                </p>
+                <div className="space-y-2">
+                  <TrackedLink
+                    channel="phone"
+                    label="article-sidebar"
+                    href="tel:+905354874099"
+                    className="sidebar-contact-link"
+                  >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    +90 535 487 40 99
+                  </TrackedLink>
+                  <TrackedLink
+                    channel="whatsapp"
+                    label="article-sidebar"
+                    href="https://wa.me/905354874099?text=Merhaba%2C%20hukuki%20danışmanlık%20almak%20istiyorum."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="sidebar-contact-link"
+                  >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg>
+                    WhatsApp
+                  </TrackedLink>
+                </div>
+              </div>
+
+              {(tools.length > 0 || relatedPosts.length > 0) && (
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wide mb-3" style={{ color: "#C5A880" }}>
+                    {tools.length > 0 ? "İlgili hesaplama araçları" : "İlgili makaleler"}
+                  </p>
+                  <ul className="article-toc">
+                    {tools.length > 0
+                      ? tools.map((t) => (
+                          <li key={t}>
+                            <Link href={`/${t}`}>{TOOL_LABELS[t]}</Link>
+                          </li>
+                        ))
+                      : relatedPosts.map((p) => (
+                          <li key={p.slug}>
+                            <Link href={`/makaleler/${p.slug}`}>{postMetaTitles[p.slug] ?? p.title}</Link>
+                          </li>
+                        ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </aside>
         </div>
       </main>
 
