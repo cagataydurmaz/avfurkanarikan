@@ -4,6 +4,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingButtons from "@/components/FloatingButtons";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: pseoTitle("Gizlilik Politikası ve KVKK Aydınlatma Metni"),
@@ -39,6 +40,7 @@ export default function GizlilikPolitikasiPage() {
           <p className="mt-3 text-sm" style={{ color: "rgba(244,237,228,0.6)" }}>
             Son güncelleme: 8 Temmuz 2026
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

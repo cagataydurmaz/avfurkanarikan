@@ -9,6 +9,7 @@ import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import Link from "next/link";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { BASVURMA_HARCI, NISPI_HARC_ORANI, calculateDavaHarci } from "@/lib/calculators/davaHarci";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: pseoTitle("Dava Harcı Hesaplama 2026 (Peşin ve Başvurma Harcı)"),
@@ -90,6 +91,7 @@ export default function DavaHarciHesaplamaPage() {
           <p className="text-sm max-w-xl leading-relaxed" style={{ color: "rgba(244,237,228,0.65)" }}>
             Mahkeme türü ve dava değerine göre dava açılışında ödenecek harçları hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

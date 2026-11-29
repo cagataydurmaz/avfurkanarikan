@@ -7,6 +7,7 @@ import FazlaMesaiForm from "@/components/calculators/FazlaMesaiForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { calculateFazlaMesai } from "@/lib/calculators/fazlaMesai";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Fazla Mesai Ücreti Hesaplama (%50 Zamlı)",
@@ -86,6 +87,7 @@ export default function FazlaMesaiHesaplamaPage() {
           <p className="text-sm max-w-xl leading-relaxed" style={{ color: "rgba(244,237,228,0.65)" }}>
             Aylık brüt ücretinize göre %50 zamlı fazla mesai ücretinizi hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

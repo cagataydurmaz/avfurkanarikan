@@ -7,6 +7,7 @@ import KiraStopajiForm from "@/components/calculators/KiraStopajiForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { calculateKiraStopaji } from "@/lib/calculators/kiraStopaji";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Kira Stopajı Hesaplama (%20 Stopaj)",
@@ -88,6 +89,7 @@ export default function KiraStopajiHesaplamaPage() {
             Kiracınızın mükellefiyet durumuna göre kira stopajını ve mal sahibine ödenecek net
             tutarı hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

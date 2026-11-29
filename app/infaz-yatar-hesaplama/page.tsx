@@ -7,6 +7,7 @@ import FloatingButtons from "@/components/FloatingButtons";
 import InfazYatarForm from "@/components/calculators/InfazYatarForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer from "@/components/calculators/ToolExplainer";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: pseoTitle("İnfaz Yatar Hesaplama (Koşullu Salıverilme)"),
@@ -94,6 +95,7 @@ export default function InfazYatarHesaplamaPage() {
             Ceza süresi ve suç kategorisine göre tahmini koşullu salıverilme ve denetimli
             serbestlik tarihini hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

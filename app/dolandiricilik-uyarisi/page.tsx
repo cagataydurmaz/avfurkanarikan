@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingButtons from "@/components/FloatingButtons";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Dolandırıcılık Uyarısı",
@@ -35,6 +36,7 @@ export default function DolandiricilikUyarisiPage() {
           <p className="mt-3 text-sm" style={{ color: "rgba(244,237,228,0.6)" }}>
             Son güncelleme: 17 Kasım 2026
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

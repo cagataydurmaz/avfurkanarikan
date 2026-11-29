@@ -15,6 +15,8 @@ import { ADLIYE_DISTRICTS } from "@/lib/calculators/adliyeBulucu";
 import { withHeadingIds } from "@/lib/articleToc";
 import ArticleToc from "@/components/ArticleToc";
 import TrackedLink from "@/components/TrackedLink";
+import LawyerByline from "@/components/LawyerByline";
+import Image from "next/image";
 
 // Masaüstünde makale sütunu + sağda sabit yan sütun; dar ekranlarda tek sütun.
 const WRAP = "max-w-3xl lg:max-w-6xl mx-auto px-5 md:px-8";
@@ -246,6 +248,9 @@ export default async function MakalePage({ params }: Props) {
             Kendi durumunuza özgü hukuki destek için lütfen bir avukata başvurun.
           </div>
 
+          {/* Yazar: mini fotoğraf + baro sicili */}
+          <LawyerByline tone="light" label="Yazan" className="mb-5" />
+
           {/* Kısa cevap (AEO) */}
           {postEnrichment[post.slug]?.summary && (
             <section
@@ -322,14 +327,16 @@ export default async function MakalePage({ params }: Props) {
             style={{ borderColor: "#EBE0D4", backgroundColor: "#fff" }}
           >
             <div
-              className="w-14 h-14 rounded-full flex items-center justify-center flex-shrink-0 text-lg font-bold"
-              style={{
-                backgroundColor: "#14342B",
-                color: "#C5A880",
-                fontFamily: "var(--font-heading), Georgia, serif",
-              }}
+              className="relative w-14 h-14 rounded-full overflow-hidden flex-shrink-0"
+              style={{ border: "2px solid #C5A880" }}
             >
-              FA
+              <Image
+                src="/furkan-arikan-cuppe.jpg"
+                alt="Av. Furkan Arıkan"
+                fill
+                sizes="56px"
+                className="object-cover object-center"
+              />
             </div>
             <div>
               <p

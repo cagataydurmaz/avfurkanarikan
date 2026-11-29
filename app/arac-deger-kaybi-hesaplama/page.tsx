@@ -7,6 +7,7 @@ import FloatingButtons from "@/components/FloatingButtons";
 import AracDegerKaybiForm from "@/components/calculators/AracDegerKaybiForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer from "@/components/calculators/ToolExplainer";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: pseoTitle("Araç Değer Kaybı Tazminatı: Dava Süresi Hesaplama"),
@@ -93,6 +94,7 @@ export default function AracDegerKaybiHesaplamaPage() {
           <p className="text-sm max-w-xl leading-relaxed" style={{ color: "rgba(244,237,228,0.65)" }}>
             Talep hakkınızın zamanaşımını ve hangi sigortaya yöneltilebileceğini öğrenin.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

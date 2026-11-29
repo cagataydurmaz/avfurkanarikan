@@ -8,6 +8,7 @@ import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { calculateNafakaArtisi } from "@/lib/calculators/nafakaArtisi";
 import { CURRENT_UFE_PERIOD, CURRENT_UFE_RATE } from "@/lib/calculators/nafakaArtisi";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Nafaka Artış Oranı Hesaplama",
@@ -90,6 +91,7 @@ export default function NafakaArtisiHesaplamaPage() {
             Mahkeme kararınızda öngörülen yıllık endeksleme oranına göre güncel nafaka tutarınızı
             hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

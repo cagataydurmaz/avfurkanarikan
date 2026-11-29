@@ -7,6 +7,7 @@ import NafakaForm from "@/components/calculators/NafakaForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { calculateNafakaAraligi } from "@/lib/calculators/nafaka";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Nafaka Hesaplama (Tahmini Aralık)",
@@ -89,6 +90,7 @@ export default function NafakaHesaplamaPage() {
             Nafaka miktarının sabit bir yasal formülü yoktur; bu araç iştirak nafakasında sık
             kullanılan tahmini bir aralık gösterir.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

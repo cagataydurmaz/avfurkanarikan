@@ -7,6 +7,7 @@ import FloatingButtons from "@/components/FloatingButtons";
 import IhbarTazminatiForm from "@/components/calculators/IhbarTazminatiForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer from "@/components/calculators/ToolExplainer";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: pseoTitle("İhbar Tazminatı Hesaplama (Süre ve Tutar)"),
@@ -93,6 +94,7 @@ export default function IhbarTazminatiHesaplamaPage() {
           <p className="text-sm max-w-xl leading-relaxed" style={{ color: "rgba(244,237,228,0.65)" }}>
             Kıdeme göre belirlenen ihbar süresini ve brüt ihbar tazminatınızı hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

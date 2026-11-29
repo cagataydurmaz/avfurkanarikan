@@ -7,6 +7,7 @@ import VekaletUcretiForm from "@/components/calculators/VekaletUcretiForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { DILIMLER, MAKTU_ASGARI_UCRET, calculateVekaletUcreti } from "@/lib/calculators/vekaletUcreti";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Vekalet Ücreti Hesaplama (AAÜT 2026)",
@@ -88,6 +89,7 @@ export default function VekaletUcretiHesaplamaPage() {
             2025-2026 AAÜT&apos;ye göre dava değerinize karşılık gelen asgari vekalet ücretini
             hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

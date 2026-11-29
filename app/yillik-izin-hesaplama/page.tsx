@@ -8,6 +8,7 @@ import YillikIzinForm from "@/components/calculators/YillikIzinForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { calculateIzinUcreti } from "@/lib/calculators/yillikIzin";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: pseoTitle("Yıllık İzin Ücreti Hesaplama (Kullanılmayan İzin)"),
@@ -88,6 +89,7 @@ export default function YillikIzinHesaplamaPage() {
             Kıdeminize göre yıllık izin hakkınızı görün, kullanılmayan izin gününüzün brüt ücret
             karşılığını hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

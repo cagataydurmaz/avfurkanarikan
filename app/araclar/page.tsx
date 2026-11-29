@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import FloatingButtons from "@/components/FloatingButtons";
 import { tools } from "@/lib/calculators/tools";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Hukuki Hesaplama Araçları",
@@ -61,6 +62,7 @@ export default function AraclarPage() {
             Güncel mevzuata göre hazırlanmış ücretsiz araçlar. Sonuçlar bilgilendirme
             amaçlıdır; kesin hukuki değerlendirme için lütfen iletişime geçin.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

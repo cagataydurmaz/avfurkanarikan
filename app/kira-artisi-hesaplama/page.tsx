@@ -8,6 +8,7 @@ import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { calculateKiraArtisi } from "@/lib/calculators/kiraArtisi";
 import { CURRENT_TUFE_PERIOD, CURRENT_TUFE_RATE } from "@/lib/calculators/kiraArtisi";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Kira Artışı Hesaplama (TÜFE)",
@@ -108,6 +109,7 @@ export default function KiraArtisiHesaplamaPage() {
             TBK m.344 uyarınca yenilenen kira döneminde uygulanabilecek yasal azami artış
             oranını (TÜFE 12 aylık ortalaması) hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

@@ -7,6 +7,7 @@ import FloatingButtons from "@/components/FloatingButtons";
 import TapuHarciForm from "@/components/calculators/TapuHarciForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
+import LawyerByline from "@/components/LawyerByline";
 import {
   DONER_SERMAYE_BUYUKSEHIR,
   DONER_SERMAYE_DIGER,
@@ -92,6 +93,7 @@ export default function TapuHarciHesaplamaPage() {
           <p className="text-sm max-w-xl leading-relaxed" style={{ color: "rgba(244,237,228,0.65)" }}>
             Satış bedeline göre toplam tapu harcını ve alıcı/satıcı payını hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

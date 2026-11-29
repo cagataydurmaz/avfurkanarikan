@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import Logo from "@/components/Logo";
 import TrackedLink from "./TrackedLink";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
@@ -33,9 +34,23 @@ export default function Footer() {
             <p className="text-sm leading-relaxed mt-3" style={{ color: "rgba(244,237,228,0.55)" }}>
               {t("footer.tagline")}
             </p>
-            <p className="text-xs mt-3" style={{ color: "rgba(197,168,128,0.6)" }}>
-              {t("footer.bar")}
-            </p>
+            <div className="flex items-center gap-3 mt-4">
+              <div
+                className="relative w-10 h-10 rounded-full overflow-hidden flex-shrink-0"
+                style={{ border: "2px solid rgba(197,168,128,0.7)" }}
+              >
+                <Image
+                  src="/furkan-arikan-cuppe.jpg"
+                  alt="Av. Furkan Arıkan"
+                  fill
+                  sizes="40px"
+                  className="object-cover object-center"
+                />
+              </div>
+              <p className="text-xs" style={{ color: "rgba(197,168,128,0.6)" }}>
+                {t("footer.bar")}
+              </p>
+            </div>
           </div>
 
           {/* Navigation */}

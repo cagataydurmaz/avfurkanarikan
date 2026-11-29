@@ -7,6 +7,7 @@ import FloatingButtons from "@/components/FloatingButtons";
 import TrafikKazasiForm from "@/components/calculators/TrafikKazasiForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer from "@/components/calculators/ToolExplainer";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: pseoTitle("Trafik Kazası Tazminatı: Zamanaşımı Süresi Hesaplama"),
@@ -94,6 +95,7 @@ export default function TrafikKazasiHesaplamaPage() {
             Dava açma hakkınızın ne zaman sona ereceğini (zamanaşımını) hesaplayın ve talep
             edilebilecek tazminat kalemlerini görün.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

@@ -7,6 +7,7 @@ import AdliyeBulucuForm from "@/components/calculators/AdliyeBulucuForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer from "@/components/calculators/ToolExplainer";
 import { ADLIYE_DISTRICTS, COURTHOUSES } from "@/lib/calculators/adliyeBulucu";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: pseoTitle("İstanbul Adliye Bulucu: İlçeye Göre Bağlı Adliye"),
@@ -122,6 +123,7 @@ export default function AdliyeBulucuPage() {
             İlçenizi seçin; bağlı olduğunuz adliyenin adresini, telefonunu ve konumunu anında görün.
             Şu an 31 İstanbul ilçesini kapsıyoruz; kapsamı sürekli genişletiyoruz.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

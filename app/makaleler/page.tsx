@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingButtons from "@/components/FloatingButtons";
 import { posts } from "@/lib/posts";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Hukuk Makaleleri",
@@ -62,6 +63,7 @@ export default function MakalelerPage() {
             Bu makaleler genel bilgilendirme amaçlıdır; hukuki danışmanlık niteliği taşımaz.
             Kendi durumunuza özgü değerlendirme için bir avukata başvurmanız önerilir.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

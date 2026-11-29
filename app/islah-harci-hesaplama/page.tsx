@@ -7,6 +7,7 @@ import IslahHarciForm from "@/components/calculators/IslahHarciForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { ASGARI_HARC, NISPI_HARC_ORANI, calculateIslahHarci } from "@/lib/calculators/islahHarci";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: "Islah Harcı Hesaplama 2026",
@@ -80,6 +81,7 @@ export default function IslahHarciHesaplamaPage() {
           <p className="text-sm max-w-xl leading-relaxed" style={{ color: "rgba(244,237,228,0.65)" }}>
             Dava değerinizi ıslah yoluyla artırdığınızda ödeyeceğiniz harcı hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

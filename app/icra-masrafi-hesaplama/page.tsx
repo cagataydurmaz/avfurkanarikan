@@ -6,6 +6,7 @@ import FloatingButtons from "@/components/FloatingButtons";
 import IcraMasrafiForm from "@/components/calculators/IcraMasrafiForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL, formatYuzde } from "@/components/calculators/ToolExplainer";
+import LawyerByline from "@/components/LawyerByline";
 import {
   BASVURMA_HARCI,
   TAHSIL_HARCI_ORANLARI,
@@ -92,6 +93,7 @@ export default function IcraMasrafiHesaplamaPage() {
           <p className="text-sm max-w-xl leading-relaxed" style={{ color: "rgba(244,237,228,0.65)" }}>
             Takip türü, alacak tutarı ve tahsilat aşamasına göre icra masraflarınızı hesaplayın.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

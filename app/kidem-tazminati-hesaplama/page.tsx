@@ -8,6 +8,7 @@ import KidemTazminatiForm from "@/components/calculators/KidemTazminatiForm";
 import ToolBreadcrumb from "@/components/calculators/ToolBreadcrumb";
 import ToolExplainer, { formatTL } from "@/components/calculators/ToolExplainer";
 import { DAMGA_VERGISI_ORANI, KIDEM_TAVANI, KIDEM_TAVANI_PERIOD } from "@/lib/calculators/kidemTazminati";
+import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
   title: pseoTitle("Kıdem Tazminatı Hesaplama 2026 (Tavan Dahil)"),
@@ -108,6 +109,7 @@ export default function KidemTazminatiHesaplamaPage() {
             İşe giriş/çıkış tarihleri ve brüt ücret bilgilerinizi girin; {KIDEM_TAVANI_PERIOD}
             {" "}tavanı dahil brüt ve net kıdem tazminatınızı görün.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 

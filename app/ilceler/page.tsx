@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import FloatingButtons from "@/components/FloatingButtons";
 import { ADLIYE_DISTRICTS } from "@/lib/calculators/adliyeBulucu";
 import { TARGET_DISTRICTS } from "@/lib/pseo/deep";
+import LawyerByline from "@/components/LawyerByline";
 
 const ORDERED = [
   ...TARGET_DISTRICTS.map((s) => ADLIYE_DISTRICTS.find((d) => d.slug === s)!).filter(Boolean),
@@ -93,6 +94,7 @@ export default function IlcelerPage() {
             hizmet verilir. Aşağıdaki sayfalarda her ilçenin bağlı olduğu adliye, vergi dairesi ve
             yerel uyuşmazlık türleri hakkında bilgi bulabilirsiniz.
           </p>
+          <LawyerByline className="mt-6" />
         </div>
       </div>
 
