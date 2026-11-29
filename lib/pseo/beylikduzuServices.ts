@@ -94,7 +94,7 @@ const beylikduzuBaseServices: PseoService[] = [
       "Boşanmaya bağlı maddi/manevi tazminat talepleri",
     ],
     localParagraphs: [
-      "Konut kooperatifleri aracılığıyla edinilmiş taşınmazların yaygın olduğu Beylikdüzü'nde, boşanma davalarında kooperatif hissesinin veya henüz tapuya dönüşmemiş ortaklık payının mal rejimi tasfiyesinde nasıl değerlendirileceği ayrı bir uzmanlık gerektirebilmektedir.",
+      "Konut kooperatifleri aracılığıyla edinilmiş taşınmazların yaygın olduğu Beylikdüzü'nde, boşanma davalarında kooperatif hissesinin veya henüz tapuya dönüşmemiş ortaklık payının mal rejimi tasfiyesinde nasıl değerlendirileceği ayrıca incelenmelidir.",
       "Boşanma, velayet ve nafaka davalarına İstanbul Büyükçekmece Adliyesi'ndeki aile mahkemelerinde bakılır. Anlaşmalı süreçte protokolün tam olması, çekişmeli süreçte ise delillerin sağlam olması sonucu belirler.",
     ],
     faqs: [

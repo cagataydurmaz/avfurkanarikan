@@ -10,11 +10,20 @@ import { kucukcekmeceDeep } from "./kucukcekmece";
 import { avcilarDeep } from "./avcilar";
 import { buyukcekmeceDeep } from "./buyukcekmece";
 import { sariyerDeep } from "./sariyer";
+import { beylikduzuDeep } from "./beylikduzu";
+import { bahcelievlerDeep } from "./bahcelievler";
+import { beykozDeep } from "./beykoz";
 
 /** Hedef ilçeler için elle yazılmış derin içerik. */
 export const DEEP_UPDATED = "2026-11-12";
 /** Derin içeriği farklı tarihte eklenen ilçeler */
-const DEEP_UPDATED_BY_DISTRICT: Record<string, string> = { sariyer: "2026-11-24" };
+const DEEP_UPDATED_BY_DISTRICT: Record<string, string> = {
+  sariyer: "2026-11-24",
+  // Benzerlik denetiminde öne çıkan avukat ve boşanma sayfaları
+  beylikduzu: "2026-11-29",
+  bahcelievler: "2026-11-29",
+  beykoz: "2026-11-29",
+};
 /** Tüm pSEO sayfalarında SSS cevaplarının genişletildiği tarih (görünür içerik değişikliği). */
 export const CONTENT_UPDATED = "2026-11-05";
 
@@ -62,6 +71,9 @@ const DEEP: Record<string, DeepContent> = {
   avcilar: avcilarDeep,
   buyukcekmece: buyukcekmeceDeep,
   sariyer: sariyerDeep,
+  beylikduzu: beylikduzuDeep,
+  bahcelievler: bahcelievlerDeep,
+  beykoz: beykozDeep,
 };
 
 export function getDeep(districtSlug: string, serviceSlug: string): DeepSection[] {

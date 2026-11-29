@@ -94,7 +94,7 @@ const zeytinburnuBaseServices: PseoService[] = [
       "Boşanmaya bağlı maddi/manevi tazminat talepleri",
     ],
     localParagraphs: [
-      "Aile işletmesi şeklinde yürütülen çok sayıda mağaza ve atölyenin bulunduğu Zeytinburnu'nda, boşanma davalarında mal rejimi tasfiyesi sırasında işletme payının değerlendirilmesi ayrı bir uzmanlık gerektirebilmektedir.",
+      "Aile işletmesi şeklinde yürütülen çok sayıda mağaza ve atölyenin bulunduğu Zeytinburnu'nda, boşanma davalarında mal rejimi tasfiyesi sırasında işletme payının nasıl değerlendirileceği ayrıca incelenmelidir.",
       "Boşanma, velayet ve nafaka davalarına İstanbul Bakırköy Adliyesi'ndeki aile mahkemelerinde bakılır. Anlaşmalı süreçte protokolün tam olması, çekişmeli süreçte ise delillerin sağlam olması sonucu belirler.",
     ],
     faqs: [

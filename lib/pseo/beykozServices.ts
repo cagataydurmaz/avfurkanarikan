@@ -144,7 +144,7 @@ const beykozBaseServices: PseoService[] = [
       "Uzlaşma sürecinde tarafların bir araya getirilmesi",
     ],
     localParagraphs: [
-      "İstanbul'un en geniş orman varlığına sahip ilçelerinden biri olan Beykoz'da, 6831 sayılı Orman Kanunu kapsamındaki kaçak yapılaşma ve orman tahribatı iddialarına ilişkin ceza yargılamaları kendine özgü bir uzmanlık gerektirmektedir.",
+      "İstanbul'un en geniş orman varlığına sahip ilçelerinden biri olan Beykoz'da, 6831 sayılı Orman Kanunu kapsamındaki kaçak yapılaşma ve orman tahribatı iddialarına ilişkin ceza yargılamaları, orman sınırı ve kadastro kayıtlarının ayrıca incelenmesini gerektirir.",
       "Genel ceza davaları Beykoz Adliyesi'nde görülürken, ağır ceza mahkemesinin görev alanına giren davalarda yetki İstanbul Anadolu Adliyesi'ndedir. Gözaltı sürecinin başladığı andan itibaren müdafi ile görüşme hakkı doğar.",
     ],
     faqs: [
