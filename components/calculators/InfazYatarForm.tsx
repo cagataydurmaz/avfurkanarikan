@@ -109,7 +109,7 @@ export default function InfazYatarForm() {
       </label>
 
       {result ? (
-        <div className="rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
+        <div className="calc-result rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
           <p className="text-xs font-semibold tracking-wide uppercase mb-1" style={{ color: "#7A9089" }}>
             Tahmini koşullu salıverilme tarihi ({SUC_KATEGORILERI[kategori].oran === 0.5 ? "1/2" : SUC_KATEGORILERI[kategori].oran === 2 / 3 ? "2/3" : "3/4"})
           </p>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import AnimatedNumber from "@/components/AnimatedNumber";
 import TrackedLink from "@/components/TrackedLink";
 import {
   calculateIcraMasrafi,
@@ -97,12 +98,12 @@ export default function IcraMasrafiForm() {
       </div>
 
       {result ? (
-        <div className="rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
+        <div className="calc-result rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
           <p className="text-xs font-semibold tracking-wide uppercase mb-1" style={{ color: "#7A9089" }}>
             Tahsil harcı (%{(result.tahsilHarciOrani * 100).toFixed(2).replace(".", ",")})
           </p>
           <h3 className="text-2xl md:text-3xl font-bold mb-4" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
-            {currency.format(result.tahsilHarci)}
+            <AnimatedNumber value={result.tahsilHarci} format={currency.format} />
           </h3>
           <div className="text-sm space-y-1 mb-5" style={{ color: "#3D5A50" }}>
             <p>Başlangıç masrafları toplamı: <strong>{currency.format(result.baslangicToplami)}</strong></p>

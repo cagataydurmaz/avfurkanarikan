@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import MevzuatKaynak from "@/components/MevzuatKaynak";
 import FloatingButtons from "@/components/FloatingButtons";
+import RevealOnScroll from "@/components/RevealOnScroll";
 import TrackedLink from "@/components/TrackedLink";
 import type { PracticeArea } from "@/lib/practiceAreas";
 import { areaTranslation } from "@/lib/i18n/practiceAreasI18n";
@@ -89,7 +90,7 @@ export default function PracticeAreaContent({
               {/* Sections */}
               <div className="space-y-10">
                 {view.sections.map((section, i) => (
-                  <article key={i}>
+                  <article key={i} data-reveal>
                     <h2
                       className="text-xl md:text-2xl font-bold mb-4"
                       style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}
@@ -127,7 +128,7 @@ export default function PracticeAreaContent({
               <MevzuatKaynak text={JSON.stringify(area)} />
 
               {/* FAQ */}
-              <section className="mt-16">
+              <section className="mt-16" data-reveal>
                 <div className="flex items-center gap-3 mb-6">
                   <div className="h-px w-10" style={{ backgroundColor: "#C5A880" }} aria-hidden="true" />
                   <span className="text-xs tracking-widest uppercase font-semibold" style={{ color: "#C5A880" }}>
@@ -163,7 +164,7 @@ export default function PracticeAreaContent({
 
               {/* Related content links */}
               {area.relatedLinks && area.relatedLinks.length > 0 && (
-                <div className="mt-10 pt-8" style={{ borderTop: "1px solid #E5D9CC" }}>
+                <div data-reveal className="mt-10 pt-8" style={{ borderTop: "1px solid #E5D9CC" }}>
                   <p className="text-xs tracking-widest uppercase font-semibold mb-4" style={{ color: "#C5A880" }}>
                     {t("praDetail.relatedContent")}
                   </p>
@@ -270,6 +271,7 @@ export default function PracticeAreaContent({
 
       <Footer />
       <FloatingButtons />
+      <RevealOnScroll />
     </>
   );
 }

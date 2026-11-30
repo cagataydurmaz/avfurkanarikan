@@ -10,6 +10,7 @@ import MevzuatKaynak from "@/components/MevzuatKaynak";
 import { getDeep, pageModified } from "@/lib/pseo/deep";
 import { formatTrDate } from "@/lib/postEnrichment";
 import FloatingButtons from "@/components/FloatingButtons";
+import RevealOnScroll from "@/components/RevealOnScroll";
 import TrackedLink from "@/components/TrackedLink";
 import SituationGuide from "@/components/pseo/SituationGuide";
 import ProcessTimeline from "@/components/pseo/ProcessTimeline";
@@ -180,7 +181,7 @@ export default function PseoPage({
 
         {/* 2. ABOUT */}
         <section className="py-10 md:py-14" style={{ backgroundColor: "#F4EDE4" }}>
-          <div className="max-w-3xl mx-auto px-5 md:px-8">
+          <div data-reveal className="max-w-3xl mx-auto px-5 md:px-8">
             <h2 className="text-2xl font-bold mb-3" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
               Av. Furkan Arıkan Hakkında
             </h2>
@@ -209,12 +210,12 @@ export default function PseoPage({
         {/* 3. HIGHLIGHTS */}
         <section className="py-10 md:py-16" style={{ backgroundColor: "#14342B" }}>
           <div className="max-w-5xl mx-auto px-5 md:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold mb-6 md:mb-8 text-center" style={{ color: "#F4EDE4", fontFamily: "var(--font-heading), Georgia, serif" }}>
+            <h2 data-reveal className="text-2xl md:text-3xl font-bold mb-6 md:mb-8 text-center" style={{ color: "#F4EDE4", fontFamily: "var(--font-heading), Georgia, serif" }}>
               Hukuki Hizmetlerimiz
             </h2>
             <div className="grid sm:grid-cols-2 gap-3 md:gap-4">
-              {service.highlightCards.map((card) => (
-                <div key={card.title} className="p-4 md:p-5 rounded-lg border" style={{ backgroundColor: "#1B3A2F", borderColor: "rgba(197,168,128,0.2)" }}>
+              {service.highlightCards.map((card, i) => (
+                <div key={card.title} data-reveal className="p-4 md:p-5 rounded-lg border" style={{ backgroundColor: "#1B3A2F", borderColor: "rgba(197,168,128,0.2)", ["--d" as string]: `${(i % 4) * 70}ms` }}>
                   <h3 className="text-base font-semibold mb-2" style={{ color: "#F4EDE4", fontFamily: "var(--font-heading), Georgia, serif" }}>
                     {card.title}
                   </h3>
@@ -231,7 +232,7 @@ export default function PseoPage({
         {!guide && (
           <section className="py-10 md:py-16" style={{ backgroundColor: "#F4EDE4" }}>
             <div className="max-w-5xl mx-auto px-5 md:px-8">
-              <h2 className="text-2xl md:text-3xl font-bold mb-6 md:mb-8 md:text-center" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
+              <h2 data-reveal className="text-2xl md:text-3xl font-bold mb-6 md:mb-8 md:text-center" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
                 Süreci Birlikte Yönetelim
               </h2>
               <ol className="relative grid md:grid-cols-4 gap-5 md:gap-6">
@@ -241,7 +242,7 @@ export default function PseoPage({
                   aria-hidden="true"
                 />
                 {service.processSteps.map((step, i) => (
-                  <li key={step.name} className="relative flex gap-4 md:flex-col md:items-center md:text-center md:gap-0">
+                  <li key={step.name} data-reveal className="relative flex gap-4 md:flex-col md:items-center md:text-center md:gap-0" style={{ ["--d" as string]: `${i * 90}ms` }}>
                     {i < service.processSteps.length - 1 && (
                       <span
                         className="md:hidden absolute left-[17px] top-9 -bottom-5 w-px"
@@ -271,7 +272,7 @@ export default function PseoPage({
 
         {/* 5. SERVICES LIST */}
         <section className="py-10 md:py-16" style={{ backgroundColor: "#14342B" }}>
-          <div className="max-w-3xl mx-auto px-5 md:px-8">
+          <div data-reveal className="max-w-3xl mx-auto px-5 md:px-8">
             <h2 className="text-2xl font-bold mb-6" style={{ color: "#F4EDE4", fontFamily: "var(--font-heading), Georgia, serif" }}>
               Hizmet Verdiğimiz Alanlar
             </h2>
@@ -288,7 +289,7 @@ export default function PseoPage({
 
         {/* 6. MID CTA */}
         <section className="py-7 md:py-10" style={{ backgroundColor: "#C5A880" }}>
-          <div className="max-w-3xl mx-auto px-5 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div data-reveal className="max-w-3xl mx-auto px-5 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-sm font-semibold text-center sm:text-left" style={{ color: "#14342B" }}>
               {guide
                 ? `${district.locative} ${guide.topic} konusunda bir sorununuz mu var? Kısaca yazın, durumunuzu birlikte değerlendirelim.`
@@ -314,7 +315,7 @@ export default function PseoPage({
 
         {/* 7. LOCAL */}
         <section className="py-10 md:py-16" style={{ backgroundColor: "#F4EDE4" }}>
-          <div className="max-w-3xl mx-auto px-5 md:px-8">
+          <div data-reveal className="max-w-3xl mx-auto px-5 md:px-8">
             <h2 className="text-2xl font-bold mb-5" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
               {district.name} Hakkında
             </h2>
@@ -333,7 +334,7 @@ export default function PseoPage({
           <section className="py-10 md:py-16" style={{ backgroundColor: "#fff" }}>
             <div className="max-w-3xl mx-auto px-5 md:px-8 space-y-8 md:space-y-10">
               {getDeep(district.slug, service.slug).map((sec) => (
-                <div key={sec.heading} id={sec.id} className="scroll-mt-24">
+                <div key={sec.heading} id={sec.id} data-reveal className="scroll-mt-24">
                   <h2 className="text-2xl font-bold mb-4" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
                     {sec.heading}
                   </h2>
@@ -361,7 +362,7 @@ export default function PseoPage({
 
         {/* 8. CROSSLINKS */}
         <section className="py-8 md:py-12" style={{ backgroundColor: "#EBE0D4" }}>
-          <div className="max-w-5xl mx-auto px-5 md:px-8">
+          <div data-reveal className="max-w-5xl mx-auto px-5 md:px-8">
             <p className="text-xs tracking-widest uppercase font-semibold mb-5" style={{ color: "#14342B" }}>
               Diğer Hizmet Alanlarımız
             </p>
@@ -403,7 +404,7 @@ export default function PseoPage({
 
         {/* 9. FAQ */}
         <section className="py-10 md:py-16" style={{ backgroundColor: "#F4EDE4" }}>
-          <div className="max-w-3xl mx-auto px-5 md:px-8">
+          <div data-reveal className="max-w-3xl mx-auto px-5 md:px-8">
             <h2 className="text-2xl font-bold mb-5 md:mb-6" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
               Sık Sorulan Sorular
             </h2>
@@ -439,7 +440,7 @@ export default function PseoPage({
         {/* 9b. RELATED ARTICLES */}
         {relatedPosts.length > 0 && (
           <section className="py-10 md:py-16" style={{ backgroundColor: "#EBE0D4" }}>
-            <div className="max-w-3xl mx-auto px-5 md:px-8">
+            <div data-reveal className="max-w-3xl mx-auto px-5 md:px-8">
               <h2 className="text-2xl font-bold mb-6" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
                 İlgili Makaleler
               </h2>
@@ -463,17 +464,18 @@ export default function PseoPage({
         {/* 10. CONTACT */}
         <section className="py-10 md:py-16" style={{ backgroundColor: "#14342B" }}>
           <div className="max-w-5xl mx-auto px-5 md:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold mb-6 md:mb-8 text-center" style={{ color: "#F4EDE4", fontFamily: "var(--font-heading), Georgia, serif" }}>
+            <h2 data-reveal className="text-2xl md:text-3xl font-bold mb-6 md:mb-8 text-center" style={{ color: "#F4EDE4", fontFamily: "var(--font-heading), Georgia, serif" }}>
               İletişime Geçin
             </h2>
             <div className="grid lg:grid-cols-5 gap-6 lg:gap-10 items-start">
               <div
+                data-reveal
                 className="lg:col-span-3 p-5 md:p-7 rounded-2xl border"
                 style={{ borderColor: "rgba(197,168,128,0.25)", backgroundColor: "rgba(255,255,255,0.03)" }}
               >
                 <ContactForm />
               </div>
-              <div className="lg:col-span-2 flex flex-col gap-4">
+              <div data-reveal className="lg:col-span-2 flex flex-col gap-4" style={{ ["--d" as string]: "120ms" }}>
                 <div className="rounded-lg overflow-hidden border h-[170px] md:h-[200px]" style={{ borderColor: "rgba(197,168,128,0.25)" }}>
                   <MapEmbed />
                 </div>
@@ -542,6 +544,7 @@ export default function PseoPage({
       </footer>
 
       <FloatingButtons />
+      <RevealOnScroll />
     </>
   );
 }
@@ -561,7 +564,7 @@ function LocalInfo({ district }: { district: PseoDistrict }) {
   rows.push({ label: `${district.name} mahalleleri`, value: district.neighborhoods.join(", ") });
   return (
     <section className="py-8 md:py-12" style={{ backgroundColor: "#fff" }}>
-      <div className="max-w-3xl mx-auto px-5 md:px-8">
+      <div data-reveal className="max-w-3xl mx-auto px-5 md:px-8">
         <h2 className="text-xl font-bold mb-5" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
           {district.name} İçin Başvuru Yerleri ve Kurum Bilgileri
         </h2>
@@ -590,7 +593,7 @@ function SameCourthouseLinks({ districtSlug, urlSlug }: { districtSlug: string; 
   if (peers.length === 0) return null;
   return (
     <section className="py-8 md:py-10" style={{ backgroundColor: "#F4EDE4" }}>
-      <div className="max-w-5xl mx-auto px-5 md:px-8">
+      <div data-reveal className="max-w-5xl mx-auto px-5 md:px-8">
         <p className="text-xs tracking-widest uppercase font-semibold mb-2" style={{ color: "#14342B" }}>
           Aynı Adliyedeki Diğer İlçeler
         </p>

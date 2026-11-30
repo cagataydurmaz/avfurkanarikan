@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import AnimatedNumber from "@/components/AnimatedNumber";
 import TrackedLink from "@/components/TrackedLink";
 import { calculateIhbarTazminati } from "@/lib/calculators/ihbarTazminati";
 
@@ -72,7 +73,7 @@ export default function IhbarTazminatiForm() {
       </div>
 
       {result ? (
-        <div className="rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
+        <div className="calc-result rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
           <p className="text-xs font-semibold tracking-wide uppercase mb-1" style={{ color: "#7A9089" }}>
             Brüt ihbar tazminatı ({result.ihbarHaftasi} hafta / {result.ihbarGunu} gün)
           </p>
@@ -80,7 +81,7 @@ export default function IhbarTazminatiForm() {
             className="text-2xl md:text-3xl font-bold mb-4"
             style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}
           >
-            {currency.format(result.brutTazminat)}
+            <AnimatedNumber value={result.brutTazminat} format={currency.format} />
           </h3>
           <div className="text-sm space-y-1 mb-5" style={{ color: "#3D5A50" }}>
             <p>Damga vergisi (binde 7,59): <strong>{currency.format(result.damgaVergisi)}</strong></p>

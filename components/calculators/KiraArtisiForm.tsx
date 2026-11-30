@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import AnimatedNumber from "@/components/AnimatedNumber";
 import TrackedLink from "@/components/TrackedLink";
 import {
   CURRENT_TUFE_PERIOD,
@@ -80,7 +81,7 @@ export default function KiraArtisiForm() {
       </p>
 
       {result ? (
-        <div className="rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
+        <div className="calc-result rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
           <p className="text-xs font-semibold tracking-wide uppercase mb-1" style={{ color: "#7A9089" }}>
             Yasal azami yeni kira bedeli
           </p>
@@ -88,7 +89,7 @@ export default function KiraArtisiForm() {
             className="text-2xl md:text-3xl font-bold mb-4"
             style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}
           >
-            {currency.format(result.yeniKira)}
+            <AnimatedNumber value={result.yeniKira} format={currency.format} />
           </h3>
           <p className="text-sm mb-5" style={{ color: "#3D5A50" }}>
             Artış tutarı: <strong>{currency.format(result.artisTutari)}</strong> (%

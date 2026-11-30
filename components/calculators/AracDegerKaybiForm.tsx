@@ -98,7 +98,7 @@ export default function AracDegerKaybiForm() {
       </div>
 
       {result ? (
-        <div className="rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
+        <div className="calc-result rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
           <p className="text-xs font-semibold tracking-wide uppercase mb-1" style={{ color: "#7A9089" }}>
             Talep hakkının sona erdiği tarih
           </p>

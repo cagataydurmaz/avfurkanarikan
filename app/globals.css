@@ -541,7 +541,7 @@ html[lang="ar"] body {
   background-color: rgba(197, 168, 128, 0.08);
 }
 
-/* Ana sayfa: kaydırınca bir kez beliren içerik (RevealOnScroll) */
+/* Kaydırınca bir kez beliren içerik (RevealOnScroll) */
 .reveal-ready [data-reveal]:not(.is-visible):not(.is-shown) {
   opacity: 0;
 }
@@ -705,4 +705,45 @@ html[lang="ar"]:root {
 .sidebar-contact-link svg {
   color: #C5A880;
   flex-shrink: 0;
+}
+
+/* Hesaplama araçları: sonuç kutusu yumuşakça açılır */
+.calc-result {
+  animation: guideIn 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Makale: sayfanın en üstünde okuma ilerleme çizgisi */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 60;
+  pointer-events: none;
+}
+.reading-progress-bar {
+  height: 100%;
+  background-color: #c5a880;
+  transform: scaleX(0);
+  transform-origin: left center;
+  will-change: transform;
+}
+[dir="rtl"] .reading-progress-bar {
+  transform-origin: right center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .calc-result {
+    animation: none;
+  }
+}
+@media print {
+  .reading-progress {
+    display: none;
+  }
+  .reveal-ready [data-reveal] {
+    opacity: 1 !important;
+    animation: none !important;
+  }
 }

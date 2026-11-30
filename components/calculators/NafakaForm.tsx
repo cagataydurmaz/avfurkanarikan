@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import AnimatedNumber from "@/components/AnimatedNumber";
 import TrackedLink from "@/components/TrackedLink";
 import { TAHMINI_ORAN_ALT, TAHMINI_ORAN_UST, calculateNafakaAraligi } from "@/lib/calculators/nafaka";
 
@@ -50,12 +51,12 @@ export default function NafakaForm() {
       </p>
 
       {result ? (
-        <div className="rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
+        <div className="calc-result rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
           <p className="text-xs font-semibold tracking-wide uppercase mb-1" style={{ color: "#7A9089" }}>
             Tahmini aralık (net gelirin %{TAHMINI_ORAN_ALT * 100}-%{TAHMINI_ORAN_UST * 100}&apos;i)
           </p>
           <h3 className="text-2xl md:text-3xl font-bold mb-4" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
-            {currency.format(result.altSinir)} – {currency.format(result.ustSinir)} / ay
+            <AnimatedNumber value={result.altSinir} format={currency.format} /> – <AnimatedNumber value={result.ustSinir} format={currency.format} /> / ay
           </h3>
           <p className="text-xs leading-relaxed mb-5" style={{ color: "#8A4A2E" }}>
             Bu aralık resmi bir tarife değildir. Çocuk sayısı, çocuğun yaşı ve ihtiyaçları, diğer

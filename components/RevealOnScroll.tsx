@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-// Ana sayfadaki [data-reveal] / [data-reveal-line] öğelerini görünür olduklarında bir kez canlandırır.
+// Sayfadaki [data-reveal] / [data-reveal-line] öğelerini görünür olduklarında bir kez canlandırır.
 // İçerik HTML'de baştan görünür; yalnızca JS çalışır ve "hareketi azalt" kapalıysa gizlenip belirir.
 export default function RevealOnScroll() {
   useEffect(() => {
@@ -13,13 +13,15 @@ export default function RevealOnScroll() {
     const io = new IntersectionObserver(
       (entries) => {
         for (const e of entries) {
-          if (e.isIntersecting) {
+          // Ekrandan uzun bloklar %12 görünürlüğe hiç ulaşamayabilir; onlar ekrana girer girmez belirir.
+          const tall = e.boundingClientRect.height > window.innerHeight * 0.8;
+          if (e.isIntersecting && (tall || e.intersectionRatio >= 0.12)) {
             e.target.classList.add("is-visible");
             io.unobserve(e.target);
           }
         }
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.12 },
+      { rootMargin: "0px 0px -8% 0px", threshold: [0, 0.12] },
     );
 
     const track = (el: Element) => {
@@ -27,10 +29,11 @@ export default function RevealOnScroll() {
       io.observe(el);
     };
 
-    // Yüklenirken zaten ekranda olanlar animasyonsuz kalsın (yanıp sönme olmasın).
+    // Yüklenirken ekranda olanlar ve (sayfa ortasına bağlantıyla gelindiyse) yukarıda kalanlar
+    // animasyonsuz kalsın (yanıp sönme olmasın).
     document.querySelectorAll(SELECTOR).forEach((el) => {
       const r = el.getBoundingClientRect();
-      if (r.top < window.innerHeight && r.bottom > 0) el.classList.add("is-shown");
+      if (r.top < window.innerHeight) el.classList.add("is-shown");
       else track(el);
     });
     root.classList.add("reveal-ready");

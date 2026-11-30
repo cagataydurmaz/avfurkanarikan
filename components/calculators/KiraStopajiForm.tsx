@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import AnimatedNumber from "@/components/AnimatedNumber";
 import TrackedLink from "@/components/TrackedLink";
 import { STOPAJ_ORANI, calculateKiraStopaji } from "@/lib/calculators/kiraStopaji";
 
@@ -83,12 +84,12 @@ export default function KiraStopajiForm() {
       )}
 
       {result && (
-        <div className="rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
+        <div className="calc-result rounded-xl p-5 md:p-6" style={{ backgroundColor: "#F4EDE4" }}>
           <p className="text-xs font-semibold tracking-wide uppercase mb-1" style={{ color: "#7A9089" }}>
             Stopaj tutarı (%{STOPAJ_ORANI * 100})
           </p>
           <h3 className="text-2xl md:text-3xl font-bold mb-4" style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}>
-            {currency.format(result.stopajTutari)}
+            <AnimatedNumber value={result.stopajTutari} format={currency.format} />
           </h3>
           <p className="text-sm" style={{ color: "#3D5A50" }}>
             Mal sahibine ödenecek net tutar: <strong>{currency.format(result.netOdeme)}</strong>

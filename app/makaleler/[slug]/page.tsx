@@ -16,6 +16,8 @@ import { withHeadingIds } from "@/lib/articleToc";
 import ArticleToc from "@/components/ArticleToc";
 import TrackedLink from "@/components/TrackedLink";
 import LawyerByline from "@/components/LawyerByline";
+import ReadingProgress from "@/components/ReadingProgress";
+import RevealOnScroll from "@/components/RevealOnScroll";
 import Image from "next/image";
 
 // Masaüstünde makale sütunu + sağda sabit yan sütun; dar ekranlarda tek sütun.
@@ -153,6 +155,8 @@ export default async function MakalePage({ params }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Navbar />
+      <ReadingProgress targetId="makale-govdesi" />
+      <RevealOnScroll />
 
       {/* Article header */}
       <div className="pt-28 pb-12" style={{ backgroundColor: "#14342B" }}>
@@ -269,13 +273,14 @@ export default async function MakalePage({ params }: Props) {
 
           {/* Content */}
           <article
+            id="makale-govdesi"
             className="prose-law"
             dangerouslySetInnerHTML={{ __html: contentHtml }}
           />
 
           {/* İlgili hesaplama araçları */}
           {tools.length > 0 && (
-            <aside className="mt-10 p-5 rounded border text-sm" style={{ borderColor: "#EBE0D4", backgroundColor: "#fff", color: "#3D5A50" }}>
+            <aside data-reveal className="mt-10 p-5 rounded border text-sm" style={{ borderColor: "#EBE0D4", backgroundColor: "#fff", color: "#3D5A50" }}>
               <p className="font-semibold mb-2" style={{ color: "#14342B" }}>İlgili hesaplama araçları</p>
               <ul className="space-y-1">
                 {tools.map((t) => (
@@ -295,6 +300,7 @@ export default async function MakalePage({ params }: Props) {
             if (laws.length === 0) return null;
             return (
               <aside
+                data-reveal
                 className="mt-10 p-5 rounded border text-sm"
                 style={{ borderColor: "#EBE0D4", backgroundColor: "#fff", color: "#3D5A50" }}
               >
@@ -323,6 +329,7 @@ export default async function MakalePage({ params }: Props) {
 
           {/* Author card */}
           <div
+            data-reveal
             className="mt-12 p-6 rounded-lg border flex gap-4 items-start"
             style={{ borderColor: "#EBE0D4", backgroundColor: "#fff" }}
           >
@@ -368,7 +375,7 @@ export default async function MakalePage({ params }: Props) {
 
           {/* Related practice area + articles */}
           {(relatedPracticeArea || relatedPosts.length > 0 || serviceSuffix(post.slug, post.category)) && (
-            <div className="mt-10 pt-8" style={{ borderTop: "1px solid #EBE0D4" }}>
+            <div data-reveal className="mt-10 pt-8" style={{ borderTop: "1px solid #EBE0D4" }}>
               {relatedPracticeArea && (
                 <p className="text-sm mb-4" style={{ color: "#3D5A50" }}>
                   Bu konu{" "}
