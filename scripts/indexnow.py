@@ -3,7 +3,11 @@
 Site haritasındaki <lastmod> değeri son N gün içinde olan URL'ler gönderilir.
 Anahtar dosyası: https://furkanarikan.av.tr/<KEY>.txt
 """
-import datetime, json, re, sys, urllib.request
+import datetime, json, os, re, sys, urllib.request
+
+# python.org kurulumlarında sertifika deposu boş olabiliyor; macOS sistem deposunu kullan (doğrulama açık kalır).
+if "SSL_CERT_FILE" not in os.environ and os.path.exists("/etc/ssl/cert.pem"):
+    os.environ["SSL_CERT_FILE"] = "/etc/ssl/cert.pem"
 
 HOST = "furkanarikan.av.tr"
 KEY = "9edcea201dda7fd74f758b304705bde4"
@@ -12,7 +16,13 @@ DAYS = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 xml = urllib.request.urlopen(f"https://{HOST}/sitemap.xml", timeout=30).read().decode()
 cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=DAYS)
 urls = []
-for loc, mod in re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", xml):
+# Her <url> bloğu ayrı okunur: hreflang'li kayıtlarda loc ile lastmod arasında xhtml:link satırları olur.
+for block in re.findall(r"<url>(.*?)</url>", xml, re.S):
+    loc = re.search(r"<loc>([^<]+)</loc>", block)
+    mod = re.search(r"<lastmod>([^<]+)</lastmod>", block)
+    if not (loc and mod):
+        continue
+    loc, mod = loc.group(1), mod.group(1)
     when = datetime.datetime.fromisoformat(mod.replace("Z", "+00:00"))
     if when >= cutoff:
         urls.append(loc)
