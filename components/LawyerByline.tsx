@@ -7,11 +7,14 @@ export default function LawyerByline({
   label,
   size = 40,
   className = "",
+  en = false,
 }: {
   tone?: "dark" | "light";
   label?: string;
   size?: number;
   className?: string;
+  /** İngilizce sayfalar için baro satırı */
+  en?: boolean;
 }) {
   const dark = tone === "dark";
   return (
@@ -38,7 +41,7 @@ export default function LawyerByline({
           Av. Furkan Arıkan
         </p>
         <p className="text-xs mt-0.5" style={{ color: dark ? "rgba(244,237,228,0.6)" : "#6B7F76" }}>
-          İstanbul Barosu · Sicil No: 72621
+          {en ? "Istanbul Bar Association · Reg. No. 72621" : "İstanbul Barosu · Sicil No: 72621"}
         </p>
       </div>
     </div>

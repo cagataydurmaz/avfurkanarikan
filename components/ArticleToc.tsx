@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import type { TocItem } from "@/lib/articleToc";
 
 // Masaüstü yan sütunundaki içindekiler; okunan bölümü vurgular.
-export default function ArticleToc({ items }: { items: TocItem[] }) {
+export default function ArticleToc({ items, label = "Bu makalede" }: { items: TocItem[]; label?: string }) {
   const [active, setActive] = useState<string>(items[0]?.id ?? "");
 
   useEffect(() => {
@@ -36,9 +36,9 @@ export default function ArticleToc({ items }: { items: TocItem[] }) {
   }, [items]);
 
   return (
-    <nav aria-label="İçindekiler">
+    <nav aria-label={label}>
       <p className="text-xs font-semibold uppercase tracking-wide mb-3" style={{ color: "#C5A880" }}>
-        Bu makalede
+        {label}
       </p>
       <ol className="article-toc">
         {items.map((item) => (

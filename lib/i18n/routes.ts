@@ -43,6 +43,7 @@ export function isEnPath(pathname: string | null | undefined): boolean {
 /** Türkçe sayfanın İngilizce karşılığı; yoksa null. */
 export function enPathFor(trPath: string): string | null {
   if (trPath === "/") return EN_HOME;
+  if (trPath === "/makaleler") return "/en/articles";
   const m = trPath.match(/^\/calisma-alanlari\/([^/]+)\/?$/);
   return m ? enAreaPath(m[1]) : null;
 }
@@ -54,6 +55,7 @@ export function trPathFor(enPath: string): string {
     const tr = trAreaSlugFromEn(m[1]);
     if (tr) return `/calisma-alanlari/${tr}`;
   }
+  if (/^\/en\/articles(\/|$)/.test(enPath)) return "/makaleler";
   return "/";
 }
 

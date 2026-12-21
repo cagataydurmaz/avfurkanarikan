@@ -4,6 +4,7 @@ import { pageModified } from "@/lib/pseo/deep";
 import { postEnrichment } from "@/lib/postEnrichment";
 import { practiceAreas } from "@/lib/practiceAreas";
 import { EN_HOME, enAreaPath } from "@/lib/i18n/routes";
+import { enPosts, enPostPath, EN_ARTICLES_BASE } from "@/lib/posts-en";
 import { tools } from "@/lib/calculators/tools";
 import { besiktas } from "@/lib/pseo/besiktas";
 import { besiktasServices } from "@/lib/pseo/besiktasServices";
@@ -228,6 +229,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
           ]
         : [];
     }),
+    {
+      url: `${BASE_URL}${EN_ARTICLES_BASE}`,
+      lastModified: EN_PAGES_UPDATED,
+      changeFrequency: "weekly" as const,
+      priority: 0.6,
+    },
+    ...enPosts.map((p) => ({
+      url: `${BASE_URL}${enPostPath(p.slug)}`,
+      lastModified: new Date(p.date),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
   ];
 
   const postPages: MetadataRoute.Sitemap = posts.map((post) => ({

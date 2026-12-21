@@ -10,6 +10,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import FloatingButtons from "@/components/FloatingButtons";
 import RevealOnScroll from "@/components/RevealOnScroll";
+import EnGuidesPreview from "@/components/EnGuidesPreview";
 import { EN_HOME, hreflangPair } from "@/lib/i18n/routes";
 import { EN_HOME_DESCRIPTION, EN_HOME_TITLE } from "@/lib/i18n/enSeo";
 
@@ -50,6 +51,7 @@ export default function EnHome() {
         <PracticeAreas />
         <Process />
         <GoogleReviews />
+        <EnGuidesPreview />
         <Contact />
       </main>
       <Footer />

@@ -16,7 +16,7 @@ export default function Footer() {
     { href: href("/#calisma-alanlari"), label: t("nav.practiceAreas") },
     { href: href("/#surec"), label: t("nav.process") },
     ...(routed
-      ? []
+      ? [{ href: "/en/articles", label: t("nav.articles") }]
       : [
           { href: "/makaleler", label: t("nav.articles") },
           { href: "/araclar", label: t("nav.tools") },

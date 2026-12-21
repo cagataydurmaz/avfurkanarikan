@@ -6,6 +6,7 @@ import { areaTranslation } from "@/lib/i18n/practiceAreasI18n";
 import { EN_AREA_SLUGS, EN_HOME, enAreaPath, hreflangPair, trAreaSlugFromEn } from "@/lib/i18n/routes";
 import { EN_AREA_TITLES } from "@/lib/i18n/enSeo";
 import PracticeAreaContent from "@/components/pra/PracticeAreaContent";
+import { enPostsForArea, enPostPath } from "@/lib/posts-en";
 
 const BASE = "https://furkanarikan.av.tr";
 
@@ -110,7 +111,11 @@ export default async function EnPracticeAreaPage({ params }: Props) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }}
         />
       ))}
-      <PracticeAreaContent area={area} relatedAreas={relatedAreas} />
+      <PracticeAreaContent
+        area={area}
+        relatedAreas={relatedAreas}
+        enArticles={enPostsForArea(area.slug).map((p) => ({ href: enPostPath(p.slug), title: p.title }))}
+      />
     </>
   );
 }

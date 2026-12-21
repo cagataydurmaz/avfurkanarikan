@@ -16,9 +16,12 @@ import { waHref } from "@/lib/i18n/whatsapp";
 export default function PracticeAreaContent({
   area,
   relatedAreas,
+  enArticles,
 }: {
   area: PracticeArea;
   relatedAreas: PracticeArea[];
+  /** İngilizce sayfada bu alana ait İngilizce makaleler */
+  enArticles?: { href: string; title: string }[];
 }) {
   const { lang, t, routed, href } = useLanguage();
   const tr8n = areaTranslation(lang, area.slug);
@@ -174,6 +177,23 @@ export default function PracticeAreaContent({
                       <li key={link.href}>
                         <Link href={link.href} className="text-sm font-medium underline" style={{ color: "#14342B" }}>
                           {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {routed && enArticles && enArticles.length > 0 && (
+                <div data-reveal className="mt-10 pt-8" style={{ borderTop: "1px solid #E5D9CC" }}>
+                  <p className="text-xs tracking-widest uppercase font-semibold mb-4" style={{ color: "#C5A880" }}>
+                    Related articles
+                  </p>
+                  <ul className="space-y-2">
+                    {enArticles.map((a) => (
+                      <li key={a.href}>
+                        <Link href={a.href} className="text-sm font-medium underline" style={{ color: "#14342B" }}>
+                          {a.title}
                         </Link>
                       </li>
                     ))}
