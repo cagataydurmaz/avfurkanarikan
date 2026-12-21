@@ -20,7 +20,7 @@ export default function PracticeAreaContent({
 }: {
   area: PracticeArea;
   relatedAreas: PracticeArea[];
-  /** İngilizce sayfada bu alana ait İngilizce makaleler */
+  /** Bu alana ait İngilizce makaleler (İngilizce sayfada "Related articles", Türkçe sayfada "Guides in English") */
   enArticles?: { href: string; title: string }[];
 }) {
   const { lang, t, routed, href } = useLanguage();
@@ -184,15 +184,15 @@ export default function PracticeAreaContent({
                 </div>
               )}
 
-              {routed && enArticles && enArticles.length > 0 && (
+              {enArticles && enArticles.length > 0 && (
                 <div data-reveal className="mt-10 pt-8" style={{ borderTop: "1px solid #E5D9CC" }}>
                   <p className="text-xs tracking-widest uppercase font-semibold mb-4" style={{ color: "#C5A880" }}>
-                    Related articles
+                    {routed ? "Related articles" : "Guides in English"}
                   </p>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2" lang="en">
                     {enArticles.map((a) => (
                       <li key={a.href}>
-                        <Link href={a.href} className="text-sm font-medium underline" style={{ color: "#14342B" }}>
+                        <Link href={a.href} hrefLang="en" className="text-sm font-medium underline" style={{ color: "#14342B" }}>
                           {a.title}
                         </Link>
                       </li>

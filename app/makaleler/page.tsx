@@ -116,6 +116,38 @@ export default function MakalelerPage() {
               </Link>
             ))}
           </div>
+
+          {/* İngilizce rehberler */}
+          <div
+            className="mt-12 rounded-xl p-6 md:p-8 border flex flex-col md:flex-row md:items-center md:justify-between gap-4"
+            style={{ borderColor: "#EBE0D4", backgroundColor: "#fff" }}
+          >
+            <div>
+              <p className="text-xs tracking-widest uppercase font-semibold mb-2" style={{ color: "#C5A880" }}>
+                Yabancılar için
+              </p>
+              <h2
+                className="text-xl font-bold mb-1"
+                style={{ color: "#14342B", fontFamily: "var(--font-heading), Georgia, serif" }}
+              >
+                İngilizce hukuk rehberleri
+              </h2>
+              <p className="text-sm" lang="en" style={{ color: "#3D5A50" }}>
+                Citizenship, residence and work permits, property, divorce and more, in English.
+              </p>
+            </div>
+            <Link
+              href="/en/articles"
+              hrefLang="en"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold px-5 py-2.5 rounded-lg whitespace-nowrap self-start md:self-auto"
+              style={{ backgroundColor: "#14342B", color: "#F4EDE4" }}
+            >
+              <span lang="en">Read the guides</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </Link>
+          </div>
         </div>
       </main>
 

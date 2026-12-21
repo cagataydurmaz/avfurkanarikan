@@ -4,6 +4,7 @@ import { pseoTitle } from "@/lib/pseo/pseoTitle";
 import { practiceAreas, getPracticeAreaBySlug } from "@/lib/practiceAreas";
 import PracticeAreaContent from "@/components/pra/PracticeAreaContent";
 import { enAreaPath, hreflangPair } from "@/lib/i18n/routes";
+import { enPostsForArea, enPostPath } from "@/lib/posts-en";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -93,7 +94,11 @@ export default async function PracticeAreaPage({ params }: Props) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }}
         />
       ))}
-      <PracticeAreaContent area={area} relatedAreas={relatedAreas} />
+      <PracticeAreaContent
+        area={area}
+        relatedAreas={relatedAreas}
+        enArticles={enPostsForArea(area.slug).map((p) => ({ href: enPostPath(p.slug), title: p.title }))}
+      />
     </>
   );
 }
