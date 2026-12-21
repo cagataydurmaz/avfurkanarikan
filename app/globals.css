@@ -278,6 +278,15 @@ body {
   font-family: ui-monospace, monospace;
   white-space: nowrap;
   vertical-align: middle;
+  max-width: 100%;
+}
+
+/* Uzun kanun atıfları dar ekranda taşmasın: sığmazsa satır kırılsın */
+@media (max-width: 640px) {
+  .law-ref {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
 }
 
 /* Process steps */
