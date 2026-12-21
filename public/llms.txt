@@ -4,7 +4,7 @@
 
 Bu site, Avukatlık Kanunu ve Türkiye Barolar Birliği reklam yasağı kurallarına uygun, nötr ve bilgilendirici bir dil kullanmayı hedefler. Anasayfadaki "Google Yorumları" bölümü, büronun Google işletme profilindeki müvekkil yorumlarından alıntılar içerir; bunlar üçüncü kişilerin kendi ifadeleridir.
 
-Site Türkçe yayınlanır; anasayfa ve çalışma alanı sayfalarında tarayıcı içi TR/EN dil geçişi bulunur (İngilizce içerik ayrı bir URL'de yayınlanmaz).
+Site Türkçe yayınlanır. Anasayfa ve 12 çalışma alanı sayfasının İngilizce sürümleri ayrı URL'lerde (/en, /en/practice-areas/...) yayınlanır; ayrıca yabancılara yönelik İngilizce makaleler /en/articles altındadır (aşağıda "English Pages").
 
 ## Temel Bilgiler
 
@@ -100,6 +100,34 @@ Güncel mevzuata göre hazırlanmış ücretsiz hesaplama araçları: https://fu
 - [Araç Değer Kaybı Hesaplama](https://furkanarikan.av.tr/arac-deger-kaybi-hesaplama) — zamanaşımı hesabı; değer kaybı tutarı hesaplanmaz
 
 Tüm araçlar bilgilendirme amaçlıdır ve hukuki tavsiye niteliği taşımaz; kesin sonuç için bir avukata danışılması önerilir.
+
+## English Pages
+
+The home page and the 12 practice-area pages also have English versions at separate URLs, linked to the Turkish pages with hreflang. The office can advise in English.
+
+- [Home (English)](https://furkanarikan.av.tr/en)
+- [Criminal Lawyer in Istanbul – Criminal Defence](https://furkanarikan.av.tr/en/practice-areas/criminal-law)
+- [Employment Lawyer in Istanbul – Labour Law](https://furkanarikan.av.tr/en/practice-areas/employment-law)
+- [Real Estate Lawyer in Istanbul – Property Law](https://furkanarikan.av.tr/en/practice-areas/real-estate-law)
+- [Inheritance Lawyer in Istanbul – Estates & Wills](https://furkanarikan.av.tr/en/practice-areas/inheritance-law)
+- [Contract Lawyer in Istanbul – Law of Obligations](https://furkanarikan.av.tr/en/practice-areas/contract-law)
+- [Family & Divorce Lawyer in Istanbul](https://furkanarikan.av.tr/en/practice-areas/family-law)
+- [Tax Lawyer in Istanbul – Tax Disputes](https://furkanarikan.av.tr/en/practice-areas/tax-law)
+- [Debt Collection & Bankruptcy Lawyer in Istanbul](https://furkanarikan.av.tr/en/practice-areas/debt-enforcement-bankruptcy-law)
+- [Administrative Lawyer in Istanbul](https://furkanarikan.av.tr/en/practice-areas/administrative-law)
+- [Compensation Claims Lawyer in Istanbul](https://furkanarikan.av.tr/en/practice-areas/compensation-claims)
+- [Arbitration & Mediation Lawyer in Istanbul](https://furkanarikan.av.tr/en/practice-areas/arbitration-mediation)
+- [Immigration & Citizenship Lawyer in Istanbul](https://furkanarikan.av.tr/en/practice-areas/immigration-citizenship-law)
+
+### English Articles: Turkish Law for Foreigners
+
+- [All guides](https://furkanarikan.av.tr/en/articles)
+- [Turkish Citizenship by Investment (2026): Investment Options, Minimum Amounts and the Process Step by Step](https://furkanarikan.av.tr/en/articles/turkish-citizenship-by-investment)
+- [Buying Property in Turkey as a Foreigner: Rules, Title Deed Process and Costs (2026)](https://furkanarikan.av.tr/en/articles/buying-property-in-turkey-as-a-foreigner)
+- [Residence Permit in Turkey: Types, Requirements, Application, Renewal and Fees (2026)](https://furkanarikan.av.tr/en/articles/residence-permit-in-turkey)
+- [Work Permit in Turkey for Foreigners: Types, Employer Criteria, Fees and Fines (2026)](https://furkanarikan.av.tr/en/articles/work-permit-in-turkey)
+- [Deportation and Entry Bans in Turkey: Grounds, Detention, Appeals and Lifting a Ban (2026)](https://furkanarikan.av.tr/en/articles/deportation-and-entry-ban-in-turkey)
+- [Divorce in Turkey for Foreigners: Jurisdiction, Uncontested Divorce, Custody, Property and Recognition of Foreign Divorces (2026)](https://furkanarikan.av.tr/en/articles/divorce-in-turkey-for-foreigners)
 
 ## Resmi İletişim ve Dolandırıcılık Uyarısı
 
