@@ -4,9 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import TrackedLink from "./TrackedLink";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import { waHref } from "@/lib/i18n/whatsapp";
 
 export default function Hero() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   return (
     <section
       id="hero"
@@ -155,7 +156,7 @@ export default function Hero() {
           <TrackedLink
             channel="whatsapp"
             label="hero"
-            href="https://wa.me/905354874099?text=Merhaba%2C%20hukuki%20danışmanlık%20almak%20istiyorum."
+            href={waHref(lang)}
             className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl text-sm font-semibold transition-all duration-300 ease-out hover:opacity-90 hover:scale-[1.02]"
             style={{ backgroundColor: "#25D366", color: "#fff" }}
             target="_blank"

@@ -7,7 +7,7 @@ import TrackedLink from "./TrackedLink";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 
 export default function Contact() {
-  const { t } = useLanguage();
+  const { t, routed } = useLanguage();
   return (
     <section id="iletisim" className="py-10 md:py-16" style={{ backgroundColor: "#14342B" }}>
       <div className="max-w-6xl mx-auto px-5 md:px-8">
@@ -112,10 +112,14 @@ export default function Contact() {
               <Link href="/dolandiricilik-uyarisi" className="underline">
                 {t("footer.fraud")}
               </Link>
-              {" · "}
-              <Link href="/besiktas-avukat" className="underline">
-                {t("contact.besiktasPage")}
-              </Link>
+              {!routed && (
+                <>
+                  {" · "}
+                  <Link href="/besiktas-avukat" className="underline">
+                    {t("contact.besiktasPage")}
+                  </Link>
+                </>
+              )}
             </p>
           </div>
         </div>

@@ -6,7 +6,7 @@ import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { areaBullets } from "@/lib/i18n/practiceAreasI18n";
 
 export default function PracticeAreasTicker() {
-  const { lang } = useLanguage();
+  const { lang, href } = useLanguage();
   const localized =
     lang === "tr"
       ? practiceAreas
@@ -25,7 +25,7 @@ export default function PracticeAreasTicker() {
         {items.map((area, i) => (
           <span key={`${area.slug}-${i}`} className="inline-flex items-center">
             <Link
-              href={`/calisma-alanlari/${area.slug}`}
+              href={href(`/calisma-alanlari/${area.slug}`)}
               className="text-xs font-semibold tracking-widest uppercase transition-colors hover:opacity-70"
               style={{ color: "#14342B" }}
               aria-hidden={i >= practiceAreas.length ? true : undefined}

@@ -8,16 +8,21 @@ import { useLanguage } from "@/lib/i18n/LanguageContext";
 
 export default function Footer() {
   const year = new Date().getFullYear();
-  const { t } = useLanguage();
+  const { t, routed, href } = useLanguage();
 
+  // İngilizce sayfalarda yalnızca İngilizce karşılığı olan bağlantılar gösterilir
   const navLinks = [
-    { href: "/#hakkimda", label: t("nav.about") },
-    { href: "/#calisma-alanlari", label: t("nav.practiceAreas") },
-    { href: "/#surec", label: t("nav.process") },
-    { href: "/makaleler", label: t("nav.articles") },
-    { href: "/araclar", label: t("nav.tools") },
-    { href: "/ilceler", label: t("nav.districts") },
-    { href: "/#iletisim", label: t("nav.contact") },
+    { href: href("/#hakkimda"), label: t("nav.about") },
+    { href: href("/#calisma-alanlari"), label: t("nav.practiceAreas") },
+    { href: href("/#surec"), label: t("nav.process") },
+    ...(routed
+      ? []
+      : [
+          { href: "/makaleler", label: t("nav.articles") },
+          { href: "/araclar", label: t("nav.tools") },
+          { href: "/ilceler", label: t("nav.districts") },
+        ]),
+    { href: href("/#iletisim"), label: t("nav.contact") },
   ];
 
   return (
@@ -28,7 +33,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-10 md:gap-8">
           {/* Brand */}
           <div>
-            <Link href="/" className="inline-block mb-3" aria-label="Av. Furkan Arıkan Hukuk Bürosu – Ana sayfa">
+            <Link href={href("/")} className="inline-block mb-3" aria-label={routed ? "Av. Furkan Arıkan Law Office – Home" : "Av. Furkan Arıkan Hukuk Bürosu – Ana sayfa"}>
               <Logo size="footer" />
             </Link>
             <p className="text-sm leading-relaxed mt-3" style={{ color: "rgba(244,237,228,0.55)" }}>
@@ -125,7 +130,7 @@ export default function Footer() {
         <div className="absolute bottom-6 inset-x-0 text-center">
           <p className="text-[11px] tracking-wide" style={{ color: "rgba(197,168,128,0.5)" }}>
             <span className="hidden min-[375px]:inline">
-              Site tasarımı ve geliştirmesi:{" "}
+              {routed ? "Website design and development:" : "Site tasarımı ve geliştirmesi:"}{" "}
             </span>
             <a
               href="https://ramsesdigital.com/"

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import PracticeAreasTicker from "@/components/PracticeAreasTicker";
@@ -13,6 +14,15 @@ import Footer from "@/components/Footer";
 import FloatingButtons from "@/components/FloatingButtons";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import { posts } from "@/lib/posts";
+import { EN_HOME, hreflangPair } from "@/lib/i18n/routes";
+
+// Kök düzenin başlık/açıklaması geçerli; yalnızca İngilizce karşılık bildirilir
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+    languages: hreflangPair("/", EN_HOME),
+  },
+};
 
 export default function Home() {
   const recentPosts = posts.slice(0, 3);

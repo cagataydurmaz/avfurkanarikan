@@ -10,15 +10,20 @@ import { LANGS, type Lang } from "@/lib/i18n/dictionary";
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const { lang, setLang, t } = useLanguage();
+  const { lang, setLang, t, routed, href } = useLanguage();
 
+  // İngilizce sayfalarda yalnızca İngilizce karşılığı olan bağlantılar gösterilir
   const navLinks = [
-    { href: "/#hakkimda", label: t("nav.about") },
-    { href: "/#calisma-alanlari", label: t("nav.practiceAreas") },
-    { href: "/#surec", label: t("nav.process") },
-    { href: "/makaleler", label: t("nav.articles") },
-    { href: "/araclar", label: t("nav.tools") },
-    { href: "/#iletisim", label: t("nav.contact") },
+    { href: href("/#hakkimda"), label: t("nav.about") },
+    { href: href("/#calisma-alanlari"), label: t("nav.practiceAreas") },
+    { href: href("/#surec"), label: t("nav.process") },
+    ...(routed
+      ? []
+      : [
+          { href: "/makaleler", label: t("nav.articles") },
+          { href: "/araclar", label: t("nav.tools") },
+        ]),
+    { href: href("/#iletisim"), label: t("nav.contact") },
   ];
 
   useEffect(() => {
@@ -49,7 +54,7 @@ export default function Navbar() {
       >
         <div className="max-w-6xl mx-auto px-5 md:px-8 flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link href="/" className="group" aria-label="Av. Furkan Arıkan Hukuk Bürosu – Ana sayfa">
+          <Link href={href("/")} className="group" aria-label={routed ? "Av. Furkan Arıkan Law Office – Home" : "Av. Furkan Arıkan Hukuk Bürosu – Ana sayfa"}>
             <Logo size="nav" />
           </Link>
 

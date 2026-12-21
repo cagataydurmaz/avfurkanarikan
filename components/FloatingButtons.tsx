@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import TrackedLink from "./TrackedLink";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import { waHref } from "@/lib/i18n/whatsapp";
 
 const HINT_KEY = "fa_wa_hint_seen";
 const HINT_DELAY_MS = 500;
@@ -65,7 +66,7 @@ function WhatsAppHint() {
 }
 
 export default function FloatingButtons() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   return (
     <>
       <WhatsAppHint />
@@ -95,7 +96,7 @@ export default function FloatingButtons() {
         <TrackedLink
           channel="whatsapp"
           label="mobile_bar"
-          href="https://wa.me/905354874099?text=Merhaba%2C%20hukuki%20danışmanlık%20almak%20istiyorum."
+          href={waHref(lang)}
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-center gap-2 h-12 rounded-xl text-sm font-semibold active:scale-[0.98] transition-transform"
@@ -113,7 +114,7 @@ export default function FloatingButtons() {
       <TrackedLink
         channel="whatsapp"
         label="floating"
-        href="https://wa.me/905354874099?text=Merhaba%2C%20hukuki%20danışmanlık%20almak%20istiyorum."
+        href={waHref(lang)}
         target="_blank"
         rel="noopener noreferrer"
         className="hidden md:flex fixed bottom-6 right-5 z-50 items-center gap-2.5 px-4 py-3 rounded-full shadow-lg transition-transform hover:scale-105 active:scale-95"

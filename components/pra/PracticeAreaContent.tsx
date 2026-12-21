@@ -11,6 +11,7 @@ import TrackedLink from "@/components/TrackedLink";
 import type { PracticeArea } from "@/lib/practiceAreas";
 import { areaTranslation } from "@/lib/i18n/practiceAreasI18n";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import { waHref } from "@/lib/i18n/whatsapp";
 
 export default function PracticeAreaContent({
   area,
@@ -19,7 +20,7 @@ export default function PracticeAreaContent({
   area: PracticeArea;
   relatedAreas: PracticeArea[];
 }) {
-  const { lang, t } = useLanguage();
+  const { lang, t, routed, href } = useLanguage();
   const tr8n = areaTranslation(lang, area.slug);
   const view = tr8n ?? area;
 
@@ -54,9 +55,9 @@ export default function PracticeAreaContent({
         <div className="relative max-w-6xl mx-auto px-5 md:px-8">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-xs mb-6" style={{ color: "rgba(197,168,128,0.7)" }} aria-label="Breadcrumb">
-            <Link href="/" className="text-[rgba(197,168,128,0.7)] hover:text-[#C5A880] transition-colors">{t("praDetail.breadcrumbHome")}</Link>
+            <Link href={href("/")} className="text-[rgba(197,168,128,0.7)] hover:text-[#C5A880] transition-colors">{t("praDetail.breadcrumbHome")}</Link>
             <span>/</span>
-            <Link href="/#calisma-alanlari" className="text-[rgba(197,168,128,0.7)] hover:text-[#C5A880] transition-colors">{t("nav.practiceAreas")}</Link>
+            <Link href={href("/#calisma-alanlari")} className="text-[rgba(197,168,128,0.7)] hover:text-[#C5A880] transition-colors">{t("nav.practiceAreas")}</Link>
             <span>/</span>
             <span style={{ color: "#C5A880" }}>{view.title}</span>
           </nav>
@@ -125,7 +126,7 @@ export default function PracticeAreaContent({
                 ))}
               </div>
 
-              <MevzuatKaynak text={JSON.stringify(area)} />
+              <MevzuatKaynak text={JSON.stringify(area)} lang={routed ? "en" : "tr"} />
 
               {/* FAQ */}
               <section className="mt-16" data-reveal>
@@ -163,7 +164,7 @@ export default function PracticeAreaContent({
               </section>
 
               {/* Related content links */}
-              {area.relatedLinks && area.relatedLinks.length > 0 && (
+              {!routed && area.relatedLinks && area.relatedLinks.length > 0 && (
                 <div data-reveal className="mt-10 pt-8" style={{ borderTop: "1px solid #E5D9CC" }}>
                   <p className="text-xs tracking-widest uppercase font-semibold mb-4" style={{ color: "#C5A880" }}>
                     {t("praDetail.relatedContent")}
@@ -207,7 +208,7 @@ export default function PracticeAreaContent({
                   <TrackedLink
                     channel="whatsapp"
                     label={`practice-area-${area.slug}`}
-                    href="https://wa.me/905354874099?text=Merhaba%2C%20hukuki%20dan%C4%B1%C5%9Fmanl%C4%B1k%20almak%20istiyorum."
+                    href={waHref(lang)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center gap-2 w-full py-3 rounded-xl text-sm font-semibold transition-all duration-300 hover:opacity-90"
@@ -241,7 +242,7 @@ export default function PracticeAreaContent({
                       {relatedAreas.map((r) => (
                         <Link
                           key={r.slug}
-                          href={`/calisma-alanlari/${r.slug}`}
+                          href={href(`/calisma-alanlari/${r.slug}`)}
                           className="flex items-center justify-between p-3 rounded-lg transition-colors duration-200 hover:bg-[#F4EDE4]"
                           style={{ color: "#14342B" }}
                         >
@@ -257,7 +258,7 @@ export default function PracticeAreaContent({
 
                 {/* All areas link */}
                 <Link
-                  href="/#calisma-alanlari"
+                  href={href("/#calisma-alanlari")}
                   className="flex items-center justify-center gap-2 w-full py-3 rounded-xl text-sm font-medium border transition-all duration-300"
                   style={{ color: "#14342B", borderColor: "#C5A880" }}
                 >

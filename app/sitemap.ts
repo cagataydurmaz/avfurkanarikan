@@ -3,6 +3,7 @@ import { posts } from "@/lib/posts";
 import { pageModified } from "@/lib/pseo/deep";
 import { postEnrichment } from "@/lib/postEnrichment";
 import { practiceAreas } from "@/lib/practiceAreas";
+import { EN_HOME, enAreaPath } from "@/lib/i18n/routes";
 import { tools } from "@/lib/calculators/tools";
 import { besiktas } from "@/lib/pseo/besiktas";
 import { besiktasServices } from "@/lib/pseo/besiktasServices";
@@ -142,11 +143,17 @@ const TOOL_UPDATED: Record<string, Date> = {
   "nafaka-artisi-hesaplama": new Date("2026-09-30"),
 };
 const TOOL_DEFAULT_UPDATED = new Date("2026-07-18");
+const EN_PAGES_UPDATED = new Date("2026-12-21");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const latestPostDate = new Date(
     Math.max(...posts.map((p) => new Date(p.date).getTime()))
   );
+
+  // Türkçe sayfa ile İngilizce karşılığı için hreflang
+  const langs = (tr: string, en: string) => ({
+    languages: { tr: `${BASE_URL}${tr}`, en: `${BASE_URL}${en}`, "x-default": `${BASE_URL}${tr}` },
+  });
 
   const staticPages: MetadataRoute.Sitemap = [
     {
@@ -154,6 +161,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: HOME_UPDATED,
       changeFrequency: "monthly",
       priority: 1.0,
+      alternates: langs("", EN_HOME),
     },
     {
       url: `${BASE_URL}/makaleler`,
@@ -192,7 +200,35 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: PRACTICE_AREAS_UPDATED,
     changeFrequency: "monthly" as const,
     priority: 0.9,
+    ...(enAreaPath(area.slug) && {
+      alternates: langs(`/calisma-alanlari/${area.slug}`, enAreaPath(area.slug)!),
+    }),
   }));
+
+  // İngilizce sayfalar (ana sayfa + çalışma alanları), Türkçe karşılıklarıyla
+  const englishPages: MetadataRoute.Sitemap = [
+    {
+      url: `${BASE_URL}${EN_HOME}`,
+      lastModified: EN_PAGES_UPDATED,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+      alternates: langs("", EN_HOME),
+    },
+    ...practiceAreas.flatMap((area) => {
+      const en = enAreaPath(area.slug);
+      return en
+        ? [
+            {
+              url: `${BASE_URL}${en}`,
+              lastModified: EN_PAGES_UPDATED,
+              changeFrequency: "monthly" as const,
+              priority: 0.6,
+              alternates: langs(`/calisma-alanlari/${area.slug}`, en),
+            },
+          ]
+        : [];
+    }),
+  ];
 
   const postPages: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${BASE_URL}/makaleler/${post.slug}`,
@@ -215,5 +251,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticPages, ...practiceAreaPages, ...postPages, ...pseoPages, ...toolPages];
+  return [...staticPages, ...practiceAreaPages, ...englishPages, ...postPages, ...pseoPages, ...toolPages];
 }

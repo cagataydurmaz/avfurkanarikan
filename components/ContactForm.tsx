@@ -14,20 +14,40 @@ const konular = [
   "Diğer",
 ];
 
+// İngilizce sayfada konu adları ve hazır mesaj İngilizce gösterilir (değer Türkçe kalır)
+const konuEn: Record<string, string> = {
+  "Ceza Hukuku": "Criminal Law",
+  "İş Hukuku": "Employment Law",
+  "Gayrimenkul Hukuku": "Real Estate Law",
+  "Miras Hukuku": "Inheritance Law",
+  "Borçlar Hukuku": "Contract Law",
+  "Aile Hukuku": "Family Law",
+  "Diğer": "Other",
+};
+
 export default function ContactForm() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
+  const en = lang === "en";
   const [ad, setAd] = useState("");
   const [telefon, setTelefon] = useState("");
   const [konu, setKonu] = useState(konular[0]);
   const [mesaj, setMesaj] = useState("");
 
   const buildMessage = () =>
-    [
-      `Merhaba, ben ${ad || "..."}.`,
-      `Konu: ${konu}`,
-      telefon && `Telefon: ${telefon}`,
-      mesaj && `Mesaj: ${mesaj}`,
-    ]
+    (en
+      ? [
+          `Hello, my name is ${ad || "..."}.`,
+          `Subject: ${konuEn[konu] ?? konu}`,
+          telefon && `Phone: ${telefon}`,
+          mesaj && `Message: ${mesaj}`,
+        ]
+      : [
+          `Merhaba, ben ${ad || "..."}.`,
+          `Konu: ${konu}`,
+          telefon && `Telefon: ${telefon}`,
+          mesaj && `Mesaj: ${mesaj}`,
+        ]
+    )
       .filter(Boolean)
       .join("\n");
 
@@ -44,7 +64,9 @@ export default function ContactForm() {
   };
 
   const mailtoHref = () => {
-    const subject = encodeURIComponent(`Hukuki Danışmanlık Talebi - ${konu}`);
+    const subject = encodeURIComponent(
+      en ? `Legal Consultation Request - ${konuEn[konu] ?? konu}` : `Hukuki Danışmanlık Talebi - ${konu}`
+    );
     const body = encodeURIComponent(buildMessage());
     return `mailto:av.furkanarikan1@gmail.com?subject=${subject}&body=${body}`;
   };
@@ -115,7 +137,7 @@ export default function ContactForm() {
         >
           {konular.map((k) => (
             <option key={k} value={k}>
-              {k}
+              {en ? konuEn[k] ?? k : k}
             </option>
           ))}
         </select>

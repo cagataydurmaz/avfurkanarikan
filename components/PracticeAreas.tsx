@@ -158,7 +158,7 @@ const INITIAL_COUNT = 6;
 
 export default function PracticeAreas() {
   const [showAll, setShowAll] = useState(false);
-  const { lang, t } = useLanguage();
+  const { lang, t, href } = useLanguage();
   const localizedAreas =
     lang === "tr"
       ? areas
@@ -245,7 +245,7 @@ export default function PracticeAreas() {
                   ))}
                 </ul>
                 <Link
-                  href={`/calisma-alanlari/${area.slug}`}
+                  href={href(`/calisma-alanlari/${area.slug}`)}
                   className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold"
                   style={{ color: "#C5A880" }}
                 >
@@ -265,7 +265,7 @@ export default function PracticeAreas() {
             <Link
               key={area.slug}
               data-reveal
-              href={`/calisma-alanlari/${area.slug}`}
+              href={href(`/calisma-alanlari/${area.slug}`)}
               className="practice-card p-5 rounded-lg border flex flex-col group"
               style={{ backgroundColor: "#1B3A2F", ["--d" as string]: `${(i % 6) * 70}ms` }}
             >

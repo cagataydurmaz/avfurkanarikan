@@ -1,7 +1,9 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import { dictionary, LANGS, type Lang } from "./dictionary";
+import { enPathFor, isEnPath, toEnHref, trPathFor } from "./routes";
 
 const STORAGE_KEY = "site_lang";
 
@@ -9,17 +11,25 @@ type LanguageContextValue = {
   lang: Lang;
   setLang: (lang: Lang) => void;
   t: (key: keyof typeof dictionary.tr) => string;
+  /** Sayfa /en altında mı (dil adresten gelir, sunucuda da İngilizce çizilir). */
+  routed: boolean;
+  /** İç bağlantıyı bulunulan dile göre çevirir (İngilizce sayfada /en karşılığı). */
+  href: (path: string) => string;
 };
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("tr");
+  const pathname = usePathname();
+  const router = useRouter();
+  const routed = isEnPath(pathname);
+  const [storedLang, setStoredLang] = useState<Lang>("tr");
+  const lang: Lang = routed ? "en" : storedLang;
 
   useEffect(() => {
     const stored = window.localStorage.getItem(STORAGE_KEY);
     if (stored && (LANGS as string[]).includes(stored)) {
-      setLangState(stored as Lang);
+      setStoredLang(stored as Lang);
     }
   }, []);
 
@@ -29,18 +39,34 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   }, [lang]);
 
-  const setLang = useCallback((next: Lang) => {
-    setLangState(next);
-    window.localStorage.setItem(STORAGE_KEY, next);
-  }, []);
+  const setLang = useCallback(
+    (next: Lang) => {
+      window.localStorage.setItem(STORAGE_KEY, next);
+      setStoredLang(next);
+      const hash = window.location.hash;
+      if (routed) {
+        // İngilizce sayfadan başka dile: Türkçe karşılığına git (RU/AR orada yerinde çevrilir)
+        if (next !== "en") router.push(trPathFor(pathname) + hash);
+        return;
+      }
+      if (next === "en") {
+        // Türkçe sayfanın İngilizce adresi varsa oraya git; yoksa yerinde çevir
+        const en = enPathFor(pathname);
+        if (en) router.push(en + hash);
+      }
+    },
+    [routed, pathname, router]
+  );
 
   const t = useCallback(
     (key: keyof typeof dictionary.tr) => dictionary[lang][key] ?? dictionary.tr[key] ?? key,
     [lang]
   );
 
+  const href = useCallback((path: string) => (routed ? toEnHref(path) : path), [routed]);
+
   return (
-    <LanguageContext.Provider value={{ lang, setLang, t }}>
+    <LanguageContext.Provider value={{ lang, setLang, t, routed, href }}>
       {children}
     </LanguageContext.Provider>
   );

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { pseoTitle } from "@/lib/pseo/pseoTitle";
 import { practiceAreas, getPracticeAreaBySlug } from "@/lib/practiceAreas";
 import PracticeAreaContent from "@/components/pra/PracticeAreaContent";
+import { enAreaPath, hreflangPair } from "@/lib/i18n/routes";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -21,6 +22,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: area.metaDescription,
     alternates: {
       canonical: `/calisma-alanlari/${area.slug}`,
+      ...(enAreaPath(area.slug) && {
+        languages: hreflangPair(`/calisma-alanlari/${area.slug}`, enAreaPath(area.slug)!),
+      }),
     },
     openGraph: {
       title: area.metaTitle,
