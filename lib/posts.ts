@@ -881,7 +881,7 @@ const basePosts: Post[] = [
     <div class="stat-label">Ağır olmayan suçlarda azami tutukluluk süresi <span class="law-ref">CMK m.102/1</span></div>
   </div>
   <div class="stat-box">
-    <div class="stat-number">7 Gün</div>
+    <div class="stat-number">2 Hafta</div>
     <div class="stat-label">Tutuklama kararına itiraz süresi <span class="law-ref">CMK m.268</span></div>
   </div>
   <div class="stat-box">

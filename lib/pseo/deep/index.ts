@@ -64,6 +64,7 @@ const PAGE_UPDATED: Record<string, string> = {
   "bagcilar:gayrimenkul": "2026-12-24", "bayrampasa:avukat": "2026-12-24", "eyupsultan:gayrimenkul": "2026-12-24", "gaziosmanpasa:gayrimenkul": "2026-12-24",
   "gungoren:avukat": "2026-12-24", "kagithane:gayrimenkul": "2026-12-24",
   // Aramada ilk sayfaya yakın sayfalar: içerik genişletildi, süreler güncel kanun metnine göre yazıldı
+  "beykoz:ceza": "2026-12-24",
   "kartal:kira-tahliye": "2026-12-24", "avcilar:ceza": "2026-12-24", "besiktas:kira-tahliye": "2026-12-24",
   // Tutuklamaya (CMK m.268) ve takipsizliğe (m.173) itiraz süresi 7499 sayılı Kanun'la iki hafta oldu
   "adalar:ceza": "2026-12-24", "arnavutkoy:ceza": "2026-12-24", "atasehir:avukat": "2026-12-24", "atasehir:ceza": "2026-12-24",
