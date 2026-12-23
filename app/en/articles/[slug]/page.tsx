@@ -8,10 +8,12 @@ import FloatingButtons from "@/components/FloatingButtons";
 import ArticleToc from "@/components/ArticleToc";
 import TrackedLink from "@/components/TrackedLink";
 import LawyerByline from "@/components/LawyerByline";
+import MevzuatKaynak from "@/components/MevzuatKaynak";
 import ReadingProgress from "@/components/ReadingProgress";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import { withHeadingIds } from "@/lib/articleToc";
 import { enPosts, getEnPost, enPostPath, EN_ARTICLES_BASE } from "@/lib/posts-en";
+import { enPostInstitutions } from "@/lib/posts-en/institutions";
 import { enAreaPath } from "@/lib/i18n/routes";
 import { EN_AREA_TITLES } from "@/lib/i18n/enSeo";
 import { areaTranslation } from "@/lib/i18n/practiceAreasI18n";
@@ -210,6 +212,13 @@ export default async function EnArticlePage({ params }: Props) {
               </div>
             </section>
 
+            <MevzuatKaynak
+              lang="en"
+              enText
+              text={[post.summary, post.content, ...post.faq.map((f) => f.answer)].join(" ")}
+              institutions={enPostInstitutions[post.slug]}
+            />
+
             {/* Author card */}
             <div
               data-reveal
@@ -227,7 +236,11 @@ export default async function EnArticlePage({ params }: Props) {
                   Istanbul Bar Association · Reg. No. 72621 | MEF University Faculty of Law (2019)
                 </p>
                 <p className="text-sm" style={{ color: "#3D5A50" }}>
-                  Written by Av. Furkan Arıkan. To discuss your matter in English, see the{" "}
+                  Written by{" "}
+                  <Link href="/en/about" className="font-medium underline" style={{ color: "#14342B" }}>
+                    Av. Furkan Arıkan
+                  </Link>
+                  . To discuss your matter in English, see the{" "}
                   <Link href="/en#iletisim" className="font-medium underline" style={{ color: "#14342B" }}>
                     contact section
                   </Link>

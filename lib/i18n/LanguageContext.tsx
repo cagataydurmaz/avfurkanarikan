@@ -1,8 +1,9 @@
 "use client";
 
-import { createContext, useCallback, useContext, useEffect, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { dictionary, LANGS, type Lang } from "./dictionary";
+import { dictionary, LANGS, RTL_LANGS, type Lang } from "./dictionary";
+import { loadAreaTranslations } from "./practiceAreasI18n";
 import { enPathFor, isEnPath, toEnHref, trPathFor } from "./routes";
 
 const STORAGE_KEY = "site_lang";
@@ -26,26 +27,35 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [storedLang, setStoredLang] = useState<Lang>("tr");
   const lang: Lang = routed ? "en" : storedLang;
 
+  // Çeviriler indikten sonra dili değiştirir; arada başka dil seçilirse eski seçim uygulanmaz
+  const requested = useRef<Lang>("tr");
+  const applyLang = useCallback((next: Lang) => {
+    requested.current = next;
+    loadAreaTranslations(next).then(() => {
+      if (requested.current === next) setStoredLang(next);
+    });
+  }, []);
+
   useEffect(() => {
     const stored = window.localStorage.getItem(STORAGE_KEY);
     if (stored && (LANGS as string[]).includes(stored)) {
-      setStoredLang(stored as Lang);
+      applyLang(stored as Lang);
     }
-  }, []);
+  }, [applyLang]);
 
-  // Belge dilini ve yazı yönünü seçili dile göre ayarla (Arapça sağdan sola)
+  // Belge dilini ve yazı yönünü seçili dile göre ayarla (Arapça ve Farsça sağdan sola)
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.documentElement.dir = RTL_LANGS.includes(lang) ? "rtl" : "ltr";
   }, [lang]);
 
   const setLang = useCallback(
     (next: Lang) => {
       window.localStorage.setItem(STORAGE_KEY, next);
-      setStoredLang(next);
+      applyLang(next);
       const hash = window.location.hash;
       if (routed) {
-        // İngilizce sayfadan başka dile: Türkçe karşılığına git (RU/AR orada yerinde çevrilir)
+        // İngilizce sayfadan başka dile: Türkçe karşılığına git (diğer diller orada yerinde çevrilir)
         if (next !== "en") router.push(trPathFor(pathname) + hash);
         return;
       }
@@ -55,7 +65,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
         if (en) router.push(en + hash);
       }
     },
-    [routed, pathname, router]
+    [routed, pathname, router, applyLang]
   );
 
   const t = useCallback(

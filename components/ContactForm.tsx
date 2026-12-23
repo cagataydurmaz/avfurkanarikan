@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { sendGAEvent } from "@next/third-parties/google";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import type { Lang } from "@/lib/i18n/dictionary";
 
 const konular = [
   "Ceza Hukuku",
@@ -14,32 +15,69 @@ const konular = [
   "Diğer",
 ];
 
-// İngilizce sayfada konu adları ve hazır mesaj İngilizce gösterilir (değer Türkçe kalır)
-const konuEn: Record<string, string> = {
-  "Ceza Hukuku": "Criminal Law",
-  "İş Hukuku": "Employment Law",
-  "Gayrimenkul Hukuku": "Real Estate Law",
-  "Miras Hukuku": "Inheritance Law",
-  "Borçlar Hukuku": "Contract Law",
-  "Aile Hukuku": "Family Law",
-  "Diğer": "Other",
+// Türkçe dışındaki dillerde konu adları ve hazır mesaj (seçim değeri Türkçe kalır)
+type FormText = { topics: string[]; hello: string; topic: string; phone: string; message: string; subject: string };
+
+const FORM_TEXT: Record<Exclude<Lang, "tr">, FormText> = {
+  en: {
+    topics: ["Criminal Law", "Employment Law", "Real Estate Law", "Inheritance Law", "Contract Law", "Family Law", "Other"],
+    hello: "Hello, my name is {name}.",
+    topic: "Subject",
+    phone: "Phone",
+    message: "Message",
+    subject: "Legal Consultation Request",
+  },
+  de: {
+    topics: ["Strafrecht", "Arbeitsrecht", "Immobilienrecht", "Erbrecht", "Schuldrecht", "Familienrecht", "Sonstiges"],
+    hello: "Guten Tag, mein Name ist {name}.",
+    topic: "Thema",
+    phone: "Telefon",
+    message: "Nachricht",
+    subject: "Anfrage zur Rechtsberatung",
+  },
+  ru: {
+    topics: ["Уголовное право", "Трудовое право", "Право недвижимости", "Наследственное право", "Обязательственное право", "Семейное право", "Другое"],
+    hello: "Здравствуйте, меня зовут {name}.",
+    topic: "Тема",
+    phone: "Телефон",
+    message: "Сообщение",
+    subject: "Запрос на юридическую консультацию",
+  },
+  ar: {
+    topics: ["القانون الجزائي", "قانون العمل", "القانون العقاري", "قانون المواريث", "قانون الالتزامات", "قانون الأسرة", "أخرى"],
+    hello: "مرحبًا، اسمي {name}.",
+    topic: "الموضوع",
+    phone: "الهاتف",
+    message: "الرسالة",
+    subject: "طلب استشارة قانونية",
+  },
+  fa: {
+    topics: ["حقوق کیفری", "حقوق کار", "حقوق املاک", "حقوق ارث", "حقوق تعهدات", "حقوق خانواده", "سایر"],
+    hello: "سلام، نام من {name} است.",
+    topic: "موضوع",
+    phone: "تلفن",
+    message: "پیام",
+    subject: "درخواست مشاوره حقوقی",
+  },
 };
 
 export default function ContactForm() {
   const { t, lang } = useLanguage();
-  const en = lang === "en";
+  const text = lang === "tr" ? null : FORM_TEXT[lang];
+  const topicLabel = (k: string) => text?.topics[konular.indexOf(k)] ?? k;
   const [ad, setAd] = useState("");
   const [telefon, setTelefon] = useState("");
   const [konu, setKonu] = useState(konular[0]);
   const [mesaj, setMesaj] = useState("");
 
   const buildMessage = () =>
-    (en
+    (text
       ? [
-          `Hello, my name is ${ad || "..."}.`,
-          `Subject: ${konuEn[konu] ?? konu}`,
-          telefon && `Phone: ${telefon}`,
-          mesaj && `Message: ${mesaj}`,
+          text.hello.replace("{name}", ad || "..."),
+          // Büro konuyu görebilsin diye İngilizce dışındaki dillerde Türkçesi de yazılır
+          `${text.topic}: ${topicLabel(konu)}${lang === "en" ? "" : ` (${konu})`}`,
+          telefon && `${text.phone}: ${telefon}`,
+          mesaj && `${text.message}: ${mesaj}`,
         ]
       : [
           `Merhaba, ben ${ad || "..."}.`,
@@ -59,13 +97,13 @@ export default function ContactForm() {
       page: window.location.pathname,
       konu,
     });
-    const text = encodeURIComponent(buildMessage());
-    window.open(`https://wa.me/905354874099?text=${text}`, "_blank", "noopener,noreferrer");
+    const encoded = encodeURIComponent(buildMessage());
+    window.open(`https://wa.me/905354874099?text=${encoded}`, "_blank", "noopener,noreferrer");
   };
 
   const mailtoHref = () => {
     const subject = encodeURIComponent(
-      en ? `Legal Consultation Request - ${konuEn[konu] ?? konu}` : `Hukuki Danışmanlık Talebi - ${konu}`
+      text ? `${text.subject} - ${topicLabel(konu)}` : `Hukuki Danışmanlık Talebi - ${konu}`
     );
     const body = encodeURIComponent(buildMessage());
     return `mailto:av.furkanarikan1@gmail.com?subject=${subject}&body=${body}`;
@@ -137,7 +175,7 @@ export default function ContactForm() {
         >
           {konular.map((k) => (
             <option key={k} value={k}>
-              {en ? konuEn[k] ?? k : k}
+              {topicLabel(k)}
             </option>
           ))}
         </select>

@@ -59,7 +59,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop nav */}
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden lg:flex items-center gap-4 xl:gap-6 whitespace-nowrap">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -76,7 +76,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile: lang toggle + hamburger */}
-          <div className="md:hidden flex items-center gap-1">
+          <div className="lg:hidden flex items-center gap-1">
             <LangToggle lang={lang} setLang={setLang} />
             <button
               onClick={() => setMenuOpen(!menuOpen)}
@@ -112,7 +112,7 @@ export default function Navbar() {
 
       {/* Mobile overlay */}
       <div
-        className="fixed inset-0 z-40 flex flex-col pt-20 px-8 transition-all duration-300 md:hidden"
+        className="fixed inset-0 z-40 flex flex-col pt-20 px-8 transition-all duration-300 lg:hidden"
         style={{
           backgroundColor: "#0d2420",
           opacity: menuOpen ? 1 : 0,
@@ -167,8 +167,10 @@ export default function Navbar() {
 const LANG_OPTIONS: Record<Lang, { flag: string; label: string }> = {
   tr: { flag: "🇹🇷", label: "Türkçe" },
   en: { flag: "🇬🇧", label: "English" },
+  de: { flag: "🇩🇪", label: "Deutsch" },
   ru: { flag: "🇷🇺", label: "Русский" },
   ar: { flag: "🇸🇦", label: "العربية" },
+  fa: { flag: "🇮🇷", label: "فارسی" },
 };
 
 /** Bayraklı açılır dil seçici. */

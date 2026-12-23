@@ -8,11 +8,12 @@ import { useLanguage } from "@/lib/i18n/LanguageContext";
 
 export default function Footer() {
   const year = new Date().getFullYear();
-  const { t, routed, href } = useLanguage();
+  const { t, routed, href, lang } = useLanguage();
 
   // İngilizce sayfalarda yalnızca İngilizce karşılığı olan bağlantılar gösterilir
   const navLinks = [
-    { href: href("/#hakkimda"), label: t("nav.about") },
+    // Profil sayfası yalnızca Türkçe ve İngilizce; diğer dillerde ana sayfadaki çevrilen bölüme gidilir
+    { href: href(lang === "tr" || lang === "en" ? "/hakkimda" : "/#hakkimda"), label: t("nav.about") },
     { href: href("/#calisma-alanlari"), label: t("nav.practiceAreas") },
     { href: href("/#surec"), label: t("nav.process") },
     ...(routed

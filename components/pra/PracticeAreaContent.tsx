@@ -57,7 +57,7 @@ export default function PracticeAreaContent({
 
         <div className="relative max-w-6xl mx-auto px-5 md:px-8">
           {/* Breadcrumb */}
-          <nav className="flex items-center gap-2 text-xs mb-6" style={{ color: "rgba(197,168,128,0.7)" }} aria-label="Breadcrumb">
+          <nav className="flex flex-wrap items-center gap-2 text-xs mb-6" style={{ color: "rgba(197,168,128,0.7)" }} aria-label="Breadcrumb">
             <Link href={href("/")} className="text-[rgba(197,168,128,0.7)] hover:text-[#C5A880] transition-colors">{t("praDetail.breadcrumbHome")}</Link>
             <span>/</span>
             <Link href={href("/#calisma-alanlari")} className="text-[rgba(197,168,128,0.7)] hover:text-[#C5A880] transition-colors">{t("nav.practiceAreas")}</Link>
@@ -72,7 +72,8 @@ export default function PracticeAreaContent({
             </span>
           </div>
           <h1
-            className="text-3xl md:text-5xl font-bold mb-5"
+            // Almanca birleşik kelimeler dar ekranda heceden bölünür
+            className={`text-3xl md:text-5xl font-bold mb-5${lang === "de" ? " break-words hyphens-auto" : ""}`}
             style={{ color: "#F4EDE4", fontFamily: "var(--font-heading), Georgia, serif" }}
           >
             {view.title}
@@ -220,7 +221,7 @@ export default function PracticeAreaContent({
                     {t("praDetail.ctaLabel")}
                   </p>
                   <p className="text-base font-semibold mb-2" style={{ color: "#F4EDE4", fontFamily: "var(--font-heading), Georgia, serif" }}>
-                    {t("praDetail.ctaQuestion").replace("{title}", lang === "tr" ? view.title : view.title.toLowerCase())}
+                    {t("praDetail.ctaQuestion").replace("{title}", lang === "tr" || lang === "de" ? view.title : view.title.toLowerCase())}
                   </p>
                   <p className="text-xs mb-5 leading-relaxed" style={{ color: "rgba(244,237,228,0.6)" }}>
                     {t("praDetail.ctaNote")}

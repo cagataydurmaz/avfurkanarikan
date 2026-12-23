@@ -1,6 +1,6 @@
 /**
  * İngilizce sayfaların adresleri (/en altında) ve Türkçe karşılıklarıyla eşlemesi.
- * Yalnızca ana sayfa ve 12 çalışma alanı İngilizce adrese sahiptir; diğer sayfalar
+ * Yalnızca ana sayfa, profil, makale listesi ve 12 çalışma alanı İngilizce adrese sahiptir; diğer sayfalar
  * Türkçe kalır ve dil seçici onlarda metni yerinde değiştirmeye devam eder.
  */
 
@@ -44,6 +44,7 @@ export function isEnPath(pathname: string | null | undefined): boolean {
 export function enPathFor(trPath: string): string | null {
   if (trPath === "/") return EN_HOME;
   if (trPath === "/makaleler") return "/en/articles";
+  if (trPath === "/hakkimda") return "/en/about";
   const m = trPath.match(/^\/calisma-alanlari\/([^/]+)\/?$/);
   return m ? enAreaPath(m[1]) : null;
 }
@@ -56,6 +57,7 @@ export function trPathFor(enPath: string): string {
     if (tr) return `/calisma-alanlari/${tr}`;
   }
   if (/^\/en\/articles(\/|$)/.test(enPath)) return "/makaleler";
+  if (enPath === "/en/about") return "/hakkimda";
   return "/";
 }
 

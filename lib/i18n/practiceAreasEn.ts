@@ -174,7 +174,7 @@ export const practiceAreasEn: Record<string, PracticeAreaTranslation> = {
       {
         question: "Is retaining defence counsel mandatory?",
         answer:
-          "Defence counsel is mandatory for offences carrying a minimum sentence of 5 years' imprisonment or more, as well as for children and persons with disabilities. In other cases, appointing counsel is optional; where a person lacks the financial means, a free defence lawyer may be requested from the bar association.",
+          "Defence counsel is mandatory for offences whose minimum sentence is more than 5 years' imprisonment, as well as for children and persons with disabilities. In other cases, appointing counsel is optional; where a person lacks the financial means, a free defence lawyer may be requested from the bar association.",
       },
       {
         question: "Am I obliged to give a statement as a suspect?",
@@ -189,7 +189,7 @@ export const practiceAreasEn: Record<string, PracticeAreaTranslation> = {
       {
         question: "Can I claim compensation once an acquittal becomes final?",
         answer:
-          "Yes. Under Article 141 of the CMK, compensation may be claimed from the state for damages suffered due to unjust custody or detention. The claim must be filed within 3 months of the decision, and in any event within 1 year.",
+          "Yes. Under Article 141 of the CMK, compensation may be claimed from the state for damages suffered due to unjust custody or detention. The claim must be filed within 3 months of being notified that the decision has become final, and in any event within 1 year of the date it became final (CMK Art. 142).",
       },
     ],
   },
@@ -351,7 +351,7 @@ export const practiceAreasEn: Record<string, PracticeAreaTranslation> = {
         heading: "What Is a Reserved Share, and How Is an Abatement Case Filed?",
         paragraphs: [
           "A reserved share is the portion of the inheritance guaranteed by law to certain heirs, limiting the testator's freedom of disposition. Under Article 506 of the TMK, the reserved share of descendants is half of their statutory share, that of parents is one quarter, and that of the surviving spouse is, depending on the circumstances, the entirety of their statutory share.",
-          "Where the testator has made dispositions exceeding the reserved share, the reserved-share heirs may file an abatement case. An abatement case — where the reserved share has been violated through a will or inter vivos gifts — must be filed within 1 year of the testator's death. If the violation is not discovered when the estate opens, this period begins to run from the date it is discovered.",
+          "Where the testator has made dispositions exceeding the reserved share, the reserved-share heirs may file an abatement case. An abatement case — where the reserved share has been violated through a will or inter vivos gifts — must be filed within 1 year of the date the heir learned that the reserved share was violated. In any event, the right to sue lapses 10 years after the opening of the will or, for other dispositions, after the opening of the estate (TMK Art. 571).",
         ],
       },
       {
@@ -454,7 +454,7 @@ export const practiceAreasEn: Record<string, PracticeAreaTranslation> = {
       {
         question: "What purpose does a warning notice serve?",
         answer:
-          "A warning notice is a formal written notification inviting the debtor to perform their obligation. In most cases, a warning notice is required for the debtor to be considered in default. Interest begins to accrue from the date of default, and the scope of compensation expands. A warning notice also interrupts the statute of limitations.",
+          "A warning notice is a formal written notification inviting the debtor to perform their obligation. In most cases, a warning notice is required for the debtor to be considered in default. Interest begins to accrue from the date of default, and the scope of compensation expands. A warning notice does not by itself interrupt the limitation period; that requires a lawsuit, enforcement proceedings or an acknowledgement of the debt by the debtor (TBK Art. 154).",
       },
       {
         question: "When does the statute of limitations expire for debt claims?",
@@ -562,7 +562,7 @@ export const practiceAreasEn: Record<string, PracticeAreaTranslation> = {
       {
         heading: "Types of Tax Penalties",
         paragraphs: [
-          "The tax loss penalty (VUK Art. 341, 344) is imposed where tax is not assessed on time or in full, and as a rule amounts to one times the tax lost; where the tax loss results from smuggling acts listed in VUK Art. 359 (such as issuing or using fraudulent documents), this rate rises to three times.",
+          "The tax loss penalty (VUK Art. 341, 344) is imposed where tax is not assessed on time or in full, and as a rule amounts to one times the tax lost; where the tax loss results from the tax evasion offences listed in VUK Art. 359 (such as issuing or using fraudulent documents), this rate rises to three times.",
           "Irregularity and special irregularity penalties (VUK Art. 351–353) are applied, without a tax loss being required, where formal obligations such as bookkeeping and documentation order, invoicing, or notification requirements are violated, and are generally imposed as fixed amounts updated each year by the revaluation rate.",
         ],
       },
@@ -591,7 +591,7 @@ export const practiceAreasEn: Record<string, PracticeAreaTranslation> = {
       {
         question: "What is the difference between a tax loss penalty and an irregularity penalty?",
         answer:
-          "The tax loss penalty is imposed in proportion to the tax lost (as a rule, one times; three times for smuggling acts). Irregularity and special irregularity penalties, on the other hand, are applied without a tax loss being required, for violations of formal obligations such as bookkeeping and notification, generally as fixed amounts.",
+          "The tax loss penalty is imposed in proportion to the tax lost (as a rule, one times; three times for tax evasion offences under VUK Art. 359). Irregularity and special irregularity penalties, on the other hand, are applied without a tax loss being required, for violations of formal obligations such as bookkeeping and notification, generally as fixed amounts.",
       },
     ],
   },
@@ -621,14 +621,14 @@ export const practiceAreasEn: Record<string, PracticeAreaTranslation> = {
       {
         heading: "The Seizure Process and Exempt Assets",
         paragraphs: [
-          "Once the proceedings become final, the creditor may request seizure; the enforcement officer attaches the debtor's movable and immovable property, as well as rights and claims held by third parties. For wage and salary seizure, İİK Art. 83 applies: the amount necessary for the minimum subsistence of the debtor and their family is set aside first, and no more than one quarter of the remainder may be seized.",
+          "Once the proceedings become final, the creditor may request seizure; the enforcement officer attaches the debtor's movable and immovable property, as well as rights and claims held by third parties. For wage and salary seizure, İİK Art. 83 applies: what remains after setting aside the amount necessary for the subsistence of the debtor and their family may be seized, but the amount seized may not be less than one quarter of the wage or salary. For employees, Article 35 of the Labour Act provides that no more than one quarter of the monthly wage may be seized.",
           "Alimony claims fall outside this limitation and take priority. Under İİK Art. 82, certain assets and rights are exempt from seizure regardless of the type of debt:",
         ],
         items: [
           "Tools and equipment necessary for the debtor's profession or trade",
           "Household items necessary for domestic needs, excluding valuables",
           "The single dwelling suited to the needs of the debtor and their family",
-          "At most one quarter of wages/salary; alimony claims fall outside this limit",
+          "The part of an employee's monthly wage exceeding one quarter (Labour Act Art. 35); alimony claims fall outside this limit",
         ],
       },
       {
@@ -648,7 +648,7 @@ export const practiceAreasEn: Record<string, PracticeAreaTranslation> = {
       {
         question: "How much of my salary can be seized?",
         answer:
-          "Under İİK Art. 83, the amount necessary for your and your family's minimum subsistence is set aside first; no more than one quarter of the remainder may be seized. Alimony claims fall outside this limitation and take priority.",
+          "If you are an employee, no more than one quarter of your monthly wage may be seized (Labour Act Art. 35). Under the general rule in İİK Art. 83, what remains after setting aside the amount necessary for your and your family's subsistence may be seized, and the amount seized may not be less than one quarter. Alimony claims fall outside this limitation and take priority.",
       },
       {
         question: "How does enforcement based on a negotiable instrument (cheque/promissory note) differ from ordinary proceedings?",

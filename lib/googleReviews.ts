@@ -8,6 +8,71 @@ export const GOOGLE_REVIEWS_URL = "https://maps.app.goo.gl/WZaamb3xkA74MTkW6";
 
 export const googleReviews: GoogleReview[] = [
   {
+    name: "Bilal Metin Altınöz",
+    tr: "Mesleki birikimleri, konulara hâkimiyetleri ve son derece özenli yaklaşımlarıyla güven veren bir ekip. İletişimlerindeki nezaket, değerlendirmelerindeki objektiflik ve çözüm odaklı yaklaşımları takdire değer.",
+    en: "A team that inspires trust with their professional experience, command of the subject matter and extremely careful approach. Their courteous communication, objective assessments and solution-oriented approach are commendable.",
+  },
+  {
+    name: "Ahmet Burak Ete",
+    tr: "Süreç boyunca bizi açık ve anlaşılır şekilde bilgilendirdi, sorularımızı sabırla yanıtladı. Uyuşmazlığımızın çözümünde gösterdiği özen ve verdiği destek için kendisine teşekkür ederim.",
+    en: "He kept us informed clearly and understandably throughout the process and patiently answered our questions. I thank him for his care and support in resolving our dispute.",
+  },
+  {
+    name: "Mehmet Demirer",
+    tr: "Avukat Furkan Bey'den gerekli tüm bilgilendirmeyi fazlasıyla aldım, teşekkür ederim.",
+    en: "I received all the information I needed, and more, from Mr. Furkan. Thank you.",
+  },
+  {
+    name: "Cahit Ceylan",
+    tr: "Avukat beyden danışmanlık aldık, çok iyi bir geri dönüş aldık. İlgi ve alakasından dolayı kendisine çok teşekkür ederiz.",
+    en: "We received consultation from him and got very good feedback. We thank him very much for his care and attention.",
+  },
+  {
+    name: "Øriœn MyBtëry",
+    tr: "Bizim gibi yabancılara daha da iyi yardımcı oluyor, bilmediğimiz kanunları öğretiyor. Size de tavsiye ederim. (Özbekçeden çeviri)",
+    en: "He helps foreigners like us even more and teaches us the laws we do not know. I recommend him to you as well. (Translated from Uzbek)",
+  },
+  {
+    name: "Yusuf Şahin",
+    tr: "Kira sözleşmesinden kaynaklanan hukuki süreç beni çok yıpratmıştı. Sürecin başından sonuna kadar her konuda bizi bilgilendirdi, tüm sorularımıza sabırla cevap verdi ve davamızı titizlikle takip etti.",
+    en: "The legal process arising from my lease agreement had worn me out. He kept us informed on every matter from beginning to end, patiently answered all our questions and followed our case meticulously.",
+  },
+  {
+    name: "Abdullah Matur",
+    tr: "Furkan Bey işinin ehli, dürüst biridir. Kesinlikle danışılıp çalışılabilecek biridir. Tavsiye ederim.",
+    en: "Mr. Furkan is competent and honest. He is definitely someone you can consult and work with. I recommend him.",
+  },
+  {
+    name: "Serhat Kumral",
+    tr: "Furkan Bey'e çok teşekkürler; her davasına çok iyi hazırlanıp gelen, işini takip eden bir avukat.",
+    en: "Many thanks to Mr. Furkan, a lawyer who comes to every case very well prepared and follows up on his work.",
+  },
+  {
+    name: "Yunus Daneri",
+    tr: "Avukat Furkan Bey, bizimle ilgilendiğiniz her şeyden çok memnun olduk, teşekkürler.",
+    en: "Mr. Furkan, we were very pleased with everything you did for us. Thank you.",
+  },
+  {
+    name: "Gürkan Adıyaman",
+    tr: "Mart ayından beri birlikte çalışıyoruz. Saat kaç olursa olsun her soruma cevap veren, her derdimi dinleyen bir avukat bu devirde çok zor; iyi ki tanımışım seni.",
+    en: "We have been working together since March. A lawyer who answers my every question and listens to my every concern, whatever the hour, is very hard to find these days. I am glad I met you.",
+  },
+  {
+    name: "A Ddd",
+    tr: "Avukatımızdan danışmanlık hizmeti aldık. Çok ilgili bir avukat, her şey için teşekkürler.",
+    en: "We received consultation from our lawyer. A very attentive lawyer; thank you for everything.",
+  },
+  {
+    name: "Ali Seven",
+    tr: "Yıllardır tüm davalarımızla kendisi ilgilenir.",
+    en: "He has been handling all our cases for years.",
+  },
+  {
+    name: "Burhan Karabağ",
+    tr: "Teşekkür ederim ilginiz için.",
+    en: "Thank you for your attention.",
+  },
+  {
     name: "Efe Alperen Dursun",
     tr: "Hukuki süreç boyunca yanımda olduğu, haklarımı sonuna kadar savunduğu ve her adımda desteğini hissettirdiği için avukatıma içtenlikle teşekkür ederim. İşini gerçekten iyi yapan, son derece güvenilir bir avukat.",
     en: "I would like to express my sincere gratitude to my lawyer for being by my side throughout the legal process, defending my rights to the fullest extent, and being there for me every step of the way. He is an extremely reliable lawyer who does his job exceptionally well.",

@@ -145,6 +145,11 @@ const TOOL_UPDATED: Record<string, Date> = {
 };
 const TOOL_DEFAULT_UPDATED = new Date("2026-07-18");
 const EN_PAGES_UPDATED = new Date("2026-12-21");
+const PROFILE_UPDATED = new Date("2026-12-24");
+// 24.12.2026: süre ve haciz sınırı ifadeleri kanun metnine göre düzeltilen alanlar
+const AREA_UPDATED: Record<string, Date> = Object.fromEntries(
+  ["ceza-hukuku", "miras-hukuku", "borclar-hukuku", "icra-iflas-hukuku"].map((slug) => [slug, new Date("2026-12-24")])
+);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const latestPostDate = new Date(
@@ -177,6 +182,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${BASE_URL}/hakkimda`,
+      lastModified: PROFILE_UPDATED,
+      changeFrequency: "monthly",
+      priority: 0.8,
+      alternates: langs("/hakkimda", "/en/about"),
+    },
+    {
       url: `${BASE_URL}/ilceler`,
       lastModified: HOME_UPDATED,
       changeFrequency: "monthly",
@@ -198,7 +210,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const practiceAreaPages: MetadataRoute.Sitemap = practiceAreas.map((area) => ({
     url: `${BASE_URL}/calisma-alanlari/${area.slug}`,
-    lastModified: PRACTICE_AREAS_UPDATED,
+    lastModified: AREA_UPDATED[area.slug] ?? PRACTICE_AREAS_UPDATED,
     changeFrequency: "monthly" as const,
     priority: 0.9,
     ...(enAreaPath(area.slug) && {
@@ -221,7 +233,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ? [
             {
               url: `${BASE_URL}${en}`,
-              lastModified: EN_PAGES_UPDATED,
+              // Vergi sayfasında yalnızca İngilizce çeviri düzeltildi
+              lastModified: area.slug === "vergi-hukuku" ? new Date("2026-12-24") : AREA_UPDATED[area.slug] ?? EN_PAGES_UPDATED,
               changeFrequency: "monthly" as const,
               priority: 0.6,
               alternates: langs(`/calisma-alanlari/${area.slug}`, en),
@@ -229,6 +242,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
           ]
         : [];
     }),
+    {
+      url: `${BASE_URL}/en/about`,
+      lastModified: PROFILE_UPDATED,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+      alternates: langs("/hakkimda", "/en/about"),
+    },
     {
       url: `${BASE_URL}${EN_ARTICLES_BASE}`,
       lastModified: EN_PAGES_UPDATED,

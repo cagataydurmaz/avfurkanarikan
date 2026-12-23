@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 // Av. Furkan Arıkan'ın küçük yuvarlak fotoğrafı + adı + baro sicili.
 // tone="dark": koyu yeşil zemin (sayfa başlıkları), tone="light": krem zemin (makale gövdesi).
@@ -38,7 +39,9 @@ export default function LawyerByline({
               {label}:{" "}
             </span>
           )}
-          Av. Furkan Arıkan
+          <Link href={en ? "/en/about" : "/hakkimda"} rel="author" className="hover:underline">
+            Av. Furkan Arıkan
+          </Link>
         </p>
         <p className="text-xs mt-0.5" style={{ color: dark ? "rgba(244,237,228,0.6)" : "#6B7F76" }}>
           {en ? "Istanbul Bar Association · Reg. No. 72621" : "İstanbul Barosu · Sicil No: 72621"}

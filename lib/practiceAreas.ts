@@ -95,7 +95,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Beraat kararı kesinleştikten sonra tazminat talep edebilir miyim?",
         answer:
-          "Evet. CMK'nın 141. maddesi uyarınca haksız gözaltı veya tutukluluk nedeniyle uğranılan zararlar için devletten tazminat talep edilebilir. Dava, karar tarihinden itibaren 3 ay ve her halükarda 1 yıl içinde açılmalıdır.",
+          "Evet. CMK'nın 141. maddesi uyarınca haksız gözaltı veya tutukluluk nedeniyle uğranılan zararlar için devletten tazminat talep edilebilir. İstem, kararın kesinleştiğinin tebliğinden itibaren 3 ay, her hâlde kararın kesinleşme tarihini izleyen 1 yıl içinde yapılmalıdır (CMK m.142).",
       },
     ],
     relatedSlugs: ["aile-hukuku", "borclar-hukuku", "tazminat-hukuku"],
@@ -263,7 +263,7 @@ export const practiceAreas: PracticeArea[] = [
         heading: "Saklı Pay Nedir ve Tenkis Davası Nasıl Açılır?",
         paragraphs: [
           "Saklı pay; miras bırakanın tasarruf özgürlüğü sınırlandırılmış olan ve belirli mirasçılara kanun tarafından güvence altına alınan miras payıdır. TMK'nın 506. maddesi uyarınca altsoyun saklı payı yasal miras payının yarısı, ana ve babanın saklı payı dörtte biri, sağ kalan eşin saklı payı ise duruma göre yasal miras payının tamamıdır.",
-          "Miras bırakan, saklı payı aşan tasarruflarda bulunmuşsa saklı pay mirasçıları tenkis davası açabilir. Tenkis davası; vasiyetname veya sağlararası bağışlamalarla saklı payın ihlal edildiği durumlarda miras bırakanın ölümünden itibaren 1 yıl içinde açılmalıdır. Mirasın açılması sırasında saklı pay ihlalinin öğrenilmemesi halinde ise bu süre öğrenme tarihinden işlemeye başlar.",
+          "Miras bırakan, saklı payı aşan tasarruflarda bulunmuşsa saklı pay mirasçıları tenkis davası açabilir. Tenkis davası; vasiyetname veya sağlararası bağışlamalarla saklı payın ihlal edildiği durumlarda mirasçının saklı payının zedelendiğini öğrendiği tarihten itibaren 1 yıl içinde açılmalıdır. Her hâlde vasiyetnamelerde açılma tarihinden, diğer tasarruflarda mirasın açılmasından itibaren 10 yıl geçmekle dava hakkı düşer (TMK m.571).",
         ],
       },
       {
@@ -368,7 +368,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "İhtarname ne işe yarar?",
         answer:
-          "İhtarname; borçluyu edimini yerine getirmeye davet eden resmi bir yazılı bildirimdir. Borçlu temerrüdünün başlaması için çoğu zaman ihtarname şartı aranır. Temerrüt tarihinden itibaren faiz işlemeye başlar ve tazminat kapsamı genişler. Ayrıca ihtarname zamanaşımını keser.",
+          "İhtarname; borçluyu edimini yerine getirmeye davet eden resmi bir yazılı bildirimdir. Borçlu temerrüdünün başlaması için çoğu zaman ihtarname şartı aranır. Temerrüt tarihinden itibaren faiz işlemeye başlar ve tazminat kapsamı genişler. İhtarname tek başına zamanaşımını kesmez; bunun için dava açılması, icra takibi başlatılması veya borçlunun borcu ikrar etmesi gerekir (TBK m.154).",
       },
       {
         question: "Alacak davalarında zamanaşımı ne zaman dolar?",
@@ -544,14 +544,14 @@ export const practiceAreas: PracticeArea[] = [
       {
         heading: "Haciz Süreci ve Haczedilemeyen Mallar",
         paragraphs: [
-          "Takip kesinleştikten sonra alacaklı haciz talep edebilir; icra memuru borçlunun taşınır ve taşınmaz mallarına, üçüncü kişilerdeki hak ve alacaklarına el koyar. Maaş ve ücret haczinde İİK m.83 uygulanır: önce borçlu ve ailesinin asgari geçimi için gerekli miktar ayrılır, kalan kısmın en fazla dörtte biri haczedilebilir.",
+          "Takip kesinleştikten sonra alacaklı haciz talep edebilir; icra memuru borçlunun taşınır ve taşınmaz mallarına, üçüncü kişilerdeki hak ve alacaklarına el koyar. Maaş ve ücret haczinde İİK m.83 uygulanır: borçlu ve ailesinin geçimi için gerekli miktar ayrıldıktan sonra kalan kısım haczedilebilir; ancak haczedilecek miktar maaş veya ücretin dörtte birinden az olamaz. İşçilerin aylık ücretinin ise İş Kanunu m.35 uyarınca dörtte birinden fazlası haczedilemez.",
           "Nafaka alacakları bu sınırlamanın dışındadır ve önceliklidir. İİK m.82 uyarınca bazı mal ve haklar borcun türünden bağımsız olarak haciz dışıdır:",
         ],
         items: [
           "Borçlunun mesleği veya sanatı için gerekli alet ve edevat",
           "Kıymetli eşya hariç, ev ihtiyacı için gerekli eşya",
           "Borçlunun ve ailesinin ihtiyacına uygun tek barınma evi",
-          "Maaş/ücretin en fazla dörtte biri; nafaka alacakları bu sınırın dışındadır",
+          "İşçinin aylık ücretinin dörtte birini aşan kısmı (İş Kanunu m.35); nafaka alacakları bu sınırın dışındadır",
         ],
       },
       {
@@ -571,7 +571,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Maaşımın ne kadarı haczedilebilir?",
         answer:
-          "İİK m.83 uyarınca önce sizin ve ailenizin asgari geçimi için gerekli miktar ayrılır; kalan kısmın en fazla dörtte biri haczedilebilir. Nafaka alacakları bu sınırlamanın dışında olup önceliklidir.",
+          "İşçiyseniz aylık ücretinizin en fazla dörtte biri haczedilebilir (İş Kanunu m.35). Genel kural olan İİK m.83'e göre ise sizin ve ailenizin geçimi için gerekli miktar ayrıldıktan sonra kalan kısım haczedilebilir; haczedilecek miktar dörtte birden az olamaz. Nafaka alacakları bu sınırlamanın dışında olup önceliklidir.",
       },
       {
         question: "Kambiyo senedine (çek/senet) dayalı takip normal takipten nasıl farklı?",

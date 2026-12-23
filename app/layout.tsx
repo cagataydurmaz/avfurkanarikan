@@ -125,9 +125,17 @@ const jsonLd = {
       "@type": "Person",
       "@id": "https://furkanarikan.av.tr/#person",
       name: "Furkan Arıkan",
+      honorificPrefix: "Av.",
       jobTitle: "Avukat",
       image: "https://furkanarikan.av.tr/furkan-arikan-cuppe.jpg",
-      url: "https://furkanarikan.av.tr",
+      url: "https://furkanarikan.av.tr/hakkimda",
+      identifier: {
+        "@type": "PropertyValue",
+        propertyID: "İstanbul Barosu sicil numarası",
+        value: "72621",
+      },
+      knowsLanguage: ["tr", "en"],
+      knowsAbout: ["Ceza hukuku", "İş hukuku", "Gayrimenkul hukuku"],
       worksFor: {
         "@id": "https://furkanarikan.av.tr/#legalservice",
       },

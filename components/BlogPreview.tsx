@@ -39,7 +39,7 @@ export default function BlogPreview({ posts }: { posts: Post[] }) {
               className="group flex flex-col rounded-xl p-4 md:p-5 border transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
               style={{ borderColor: "#EBE0D4", backgroundColor: "#fff", ["--d" as string]: `${i * 80}ms` }}
             >
-              <div className="flex items-center justify-between gap-3 mb-2.5 md:mb-3">
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 mb-2.5 md:mb-3">
                 <span
                   className="text-[11px] font-semibold tracking-wide uppercase px-3 py-1 rounded-full whitespace-nowrap"
                   style={{ color: "#7f5c2c", backgroundColor: "rgba(197,168,128,0.16)" }}

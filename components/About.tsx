@@ -1,10 +1,11 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 
 export default function About() {
-  const { t } = useLanguage();
+  const { t, lang, href } = useLanguage();
   return (
     <section id="hakkimda" className="py-10 md:py-16" style={{ backgroundColor: "#F4EDE4" }}>
       <div className="max-w-6xl mx-auto px-5 md:px-8">
@@ -96,6 +97,12 @@ export default function About() {
               <p>{t("about.bio2")}</p>
               <p>{t("about.bio3")}</p>
             </div>
+            {/* Profil sayfası yalnızca Türkçe ve İngilizce */}
+            {(lang === "tr" || lang === "en") && (
+              <Link href={href("/hakkimda")} className="inline-block mt-5 text-sm font-semibold underline" style={{ color: "#14342B" }}>
+                {lang === "en" ? "Full profile of Furkan Arıkan" : "Furkan Arıkan'ın profili"}
+              </Link>
+            )}
           </div>
         </div>
       </div>
