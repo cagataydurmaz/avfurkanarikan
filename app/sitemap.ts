@@ -140,8 +140,9 @@ const TOOLS_INDEX_UPDATED = new Date("2026-09-30");
 const PRIVACY_UPDATED = new Date("2026-07-11");
 const PRACTICE_AREAS_UPDATED = new Date("2026-07-19");
 const TOOL_UPDATED: Record<string, Date> = {
-  "kira-artisi-hesaplama": new Date("2026-09-30"),
-  "nafaka-artisi-hesaplama": new Date("2026-09-30"),
+  "kira-artisi-hesaplama": new Date("2026-12-24"),
+  "nafaka-artisi-hesaplama": new Date("2026-12-24"),
+  "vekalet-ucreti-hesaplama": new Date("2026-12-24"),
 };
 const TOOL_DEFAULT_UPDATED = new Date("2026-07-18");
 const EN_PAGES_UPDATED = new Date("2026-12-21");

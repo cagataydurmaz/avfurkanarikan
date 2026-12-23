@@ -41,15 +41,27 @@ const PAGE_UPDATED: Record<string, string> = {
   "esenler:avukat": "2026-11-25", "esenyurt:avukat": "2026-11-25",
   "eyupsultan:avukat": "2026-11-25", "eyupsultan:kira-tahliye": "2026-11-25",
   "fatih:kira-tahliye": "2026-11-25",
-  "kadikoy:borclar-hukuku": "2026-11-25", "kadikoy:icra": "2026-11-25", "kadikoy:idare": "2026-11-25",
-  "maltepe:borclar-hukuku": "2026-11-25", "maltepe:icra": "2026-11-25", "maltepe:idare": "2026-11-25",
+  "kadikoy:borclar-hukuku": "2026-11-25", "kadikoy:icra": "2026-11-25",
+  "maltepe:borclar-hukuku": "2026-11-25", "maltepe:icra": "2026-11-25",
   "umraniye:icra": "2026-11-25", "umraniye:vergi": "2026-11-25",
   "uskudar:icra": "2026-11-25", "uskudar:vergi": "2026-11-25",
   // Derin içerik eklenen sayfalar
   "kadikoy:is-hukuku": "2026-11-25", "kadikoy:vergi": "2026-11-25",
-  "bakirkoy:is-hukuku": "2026-11-25", "bakirkoy:icra": "2026-11-25", "bakirkoy:idare": "2026-11-25",
+  "bakirkoy:is-hukuku": "2026-11-25", "bakirkoy:icra": "2026-11-25",
   // Durum değerlendirme ve süreç çizelgesi pilotu
   "kadikoy:kira-tahliye": "2026-11-25",
+  // İdari para cezası (5326 m.27, 2872 m.25) ve riskli yapı (6306 m.3, m.6/9) süreleri kanun metnine göre düzeltildi
+  "atasehir:idare": "2026-12-24", "avcilar:idare": "2026-12-24", "bagcilar:idare": "2026-12-24", "bahcelievler:idare": "2026-12-24",
+  "bakirkoy:idare": "2026-12-24", "basaksehir:idare": "2026-12-24", "bayrampasa:idare": "2026-12-24", "besiktas:idare": "2026-12-24",
+  "beykoz:idare": "2026-12-24", "beylikduzu:idare": "2026-12-24", "beyoglu:idare": "2026-12-24", "buyukcekmece:idare": "2026-12-24",
+  "catalca:idare": "2026-12-24", "esenler:idare": "2026-12-24", "esenyurt:idare": "2026-12-24", "eyupsultan:idare": "2026-12-24",
+  "fatih:idare": "2026-12-24", "gaziosmanpasa:idare": "2026-12-24", "gungoren:idare": "2026-12-24", "kadikoy:idare": "2026-12-24",
+  "kagithane:idare": "2026-12-24", "kartal:idare": "2026-12-24", "kucukcekmece:idare": "2026-12-24", "maltepe:idare": "2026-12-24",
+  "pendik:idare": "2026-12-24", "sile:idare": "2026-12-24", "silivri:idare": "2026-12-24", "sisli:idare": "2026-12-24",
+  "sultanbeyli:idare": "2026-12-24", "sultangazi:idare": "2026-12-24", "tuzla:idare": "2026-12-24", "umraniye:idare": "2026-12-24",
+  "uskudar:idare": "2026-12-24", "zeytinburnu:idare": "2026-12-24", "avcilar:avukat": "2026-12-24", "avcilar:gayrimenkul": "2026-12-24",
+  "bagcilar:gayrimenkul": "2026-12-24", "bayrampasa:avukat": "2026-12-24", "eyupsultan:gayrimenkul": "2026-12-24", "gaziosmanpasa:gayrimenkul": "2026-12-24",
+  "gungoren:avukat": "2026-12-24", "kagithane:gayrimenkul": "2026-12-24",
 };
 
 export function pageModified(districtSlug: string, serviceSlug: string, publishedDate: string): string {

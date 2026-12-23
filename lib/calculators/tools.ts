@@ -81,7 +81,7 @@ export const tools: Tool[] = [
     title: "Vekalet Ücreti Hesaplama",
     category: "Genel",
     description:
-      "2025-2026 AAÜT'ye göre dava değerinize karşılık gelen asgari vekalet ücretini hesaplayın.",
+      "2026-2027 AAÜT'ye göre dava değerinize karşılık gelen asgari vekalet ücretini hesaplayın.",
   },
   {
     slug: "tapu-harci-hesaplama",

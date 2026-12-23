@@ -36,7 +36,7 @@ export default function VekaletUcretiForm() {
         />
       </div>
       <p className="text-xs leading-relaxed mb-6" style={{ color: "#8A9A93" }}>
-        2025-2026 AAÜT&apos;ye göre kademeli (azalan oranlı) nispi ücret hesabı; dava değeri
+        2026-2027 AAÜT&apos;ye göre kademeli (azalan oranlı) nispi ücret hesabı; dava değeri
         belirtilmeyen davalarda Asliye Mahkemelerinde maktu asgari ücret{" "}
         {currency.format(MAKTU_ASGARI_UCRET)}&apos;dir.
       </p>

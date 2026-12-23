@@ -10,9 +10,9 @@ import { DILIMLER, MAKTU_ASGARI_UCRET, calculateVekaletUcreti } from "@/lib/calc
 import LawyerByline from "@/components/LawyerByline";
 
 export const metadata: Metadata = {
-  title: "Vekalet Ücreti Hesaplama (AAÜT 2026)",
+  title: "Vekalet Ücreti Hesaplama (AAÜT 2026-2027)",
   description:
-    "2025-2026 Avukatlık Asgari Ücret Tarifesi'ne göre dava değerinize karşılık gelen asgari nispi vekalet ücretini hesaplayın.",
+    "2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göre dava değerinize karşılık gelen asgari nispi vekalet ücretini hesaplayın.",
   alternates: {
     canonical: "/vekalet-ucreti-hesaplama",
   },
@@ -26,7 +26,7 @@ const jsonLd = {
       "@id": "https://furkanarikan.av.tr/vekalet-ucreti-hesaplama#tool",
       name: "Vekalet Ücreti Hesaplama",
       url: "https://furkanarikan.av.tr/vekalet-ucreti-hesaplama",
-      description: "2025-2026 Avukatlık Asgari Ücret Tarifesi'ne göre dava değerine karşılık gelen asgari nispi vekalet ücretini hesaplayan ücretsiz araç.",
+      description: "2026-2027 Avukatlık Asgari Ücret Tarifesi'ne göre dava değerine karşılık gelen asgari nispi vekalet ücretini hesaplayan ücretsiz araç.",
       applicationCategory: "UtilitiesApplication",
       operatingSystem: "Web",
       isAccessibleForFree: true,
@@ -41,7 +41,7 @@ const jsonLd = {
           name: "Vekalet ücreti dava değerine göre nasıl hesaplanır?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "2025-2026 AAÜT'ye göre dava değeri dilimlere ayrılır ve her dilime azalan bir oran uygulanarak (ilk 600.000 TL için %16'dan başlayıp kademeli düşerek) toplanır. Bu, gelir vergisi dilim hesabına benzer kademeli bir sistemdir.",
+            text: "2026-2027 AAÜT'ye göre dava değeri dilimlere ayrılır ve her dilime azalan bir oran uygulanarak (ilk 800.000 TL için %16'dan başlayıp kademeli düşerek) toplanır. Bu, gelir vergisi dilim hesabına benzer kademeli bir sistemdir.",
           },
         },
         {
@@ -86,7 +86,7 @@ export default function VekaletUcretiHesaplamaPage() {
             Vekalet Ücreti Hesaplama
           </h1>
           <p className="text-sm max-w-xl leading-relaxed" style={{ color: "rgba(244,237,228,0.65)" }}>
-            2025-2026 AAÜT&apos;ye göre dava değerinize karşılık gelen asgari vekalet ücretini
+            2026-2027 AAÜT&apos;ye göre dava değerinize karşılık gelen asgari vekalet ücretini
             hesaplayın.
           </p>
           <LawyerByline className="mt-6" />
@@ -125,7 +125,7 @@ export default function VekaletUcretiHesaplamaPage() {
                       })}
                     </ul>
                     <p>
-                      Örneğin 1.000.000 TL&apos;lik davada 600.000 TL × %16 ve 400.000 TL × %15
+                      Örneğin 1.000.000 TL&apos;lik davada 800.000 TL × %16 ve 200.000 TL × %15
                       toplanarak {formatTL(ORNEK_BUYUK.sonuc)} bulunur. Toplam, maktu asgari
                       ücretin ({formatTL(MAKTU_ASGARI_UCRET)}) altında kalırsa sonuç olarak maktu
                       tutar gösterilir: 200.000 TL&apos;lik davada nispi hesap{" "}

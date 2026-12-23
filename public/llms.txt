@@ -92,7 +92,7 @@ Güncel mevzuata göre hazırlanmış ücretsiz hesaplama araçları: https://fu
 - [Nafaka Artış Oranı Hesaplama](https://furkanarikan.av.tr/nafaka-artisi-hesaplama)
 - [Dava Harcı Hesaplama](https://furkanarikan.av.tr/dava-harci-hesaplama)
 - [Islah Harcı Hesaplama](https://furkanarikan.av.tr/islah-harci-hesaplama)
-- [Vekalet Ücreti Hesaplama](https://furkanarikan.av.tr/vekalet-ucreti-hesaplama) — 2025-2026 AAÜT
+- [Vekalet Ücreti Hesaplama](https://furkanarikan.av.tr/vekalet-ucreti-hesaplama) — 2026-2027 AAÜT
 - [Tapu Harcı Hesaplama](https://furkanarikan.av.tr/tapu-harci-hesaplama)
 - [Kira Stopajı Hesaplama](https://furkanarikan.av.tr/kira-stopaji-hesaplama)
 - [İcra Masrafı Hesaplama](https://furkanarikan.av.tr/icra-masrafi-hesaplama)

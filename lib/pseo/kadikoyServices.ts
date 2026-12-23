@@ -272,7 +272,7 @@ const kadikoyBaseServices: PseoService[] = [
     name: "Kadıköy İdare Avukatı",
     heroTitle: "Kadıköy İdare Avukatı",
     heroSubtitle:
-      "Fikirtepe'deki dönüşüm işlemleri, Kadıköy Belediyesi'nin imar ve ruhsat kararları ile idari para cezalarına karşı iptal ve tam yargı davaları takip edilir; uyuşmazlıklar İstanbul idare mahkemelerinde görülür.",
+      "Fikirtepe'deki dönüşüm işlemleri, Kadıköy Belediyesi'nin imar ve ruhsat kararlarına karşı iptal ve tam yargı davaları takip edilir; uyuşmazlıklar İstanbul idare mahkemelerinde görülür.",
     metaTitle: "Kadıköy İdare Avukatı | İptal ve Tam Yargı",
     metaDescription:
       "Kadıköy'de idari işlemlerin iptali, kentsel dönüşüm sürecine ilişkin idari uyuşmazlıklar ve tazminat davalarında avukatlık hizmeti verilmektedir.",
@@ -281,7 +281,7 @@ const kadikoyBaseServices: PseoService[] = [
     highlightCards: [
       { title: "Fikirtepe Dönüşüm Dosyaları", description: "Riskli alan uygulamaları ve proje onaylarına karşı idari yargı yolu." },
       { title: "İmar ve Ruhsat", description: "Yapı ruhsatı reddi, imar planı değişikliği ve yıkım kararlarına itiraz." },
-      { title: "İşyeri Yaptırımları", description: "Ruhsat iptali, mühürleme ve idari para cezalarına karşı dava." },
+      { title: "İşyeri Yaptırımları", description: "Ruhsat iptali, mühürleme ve idari para cezalarına karşı başvuru." },
       { title: "Tam Yargı", description: "İdarenin eylem veya işleminden doğan zararın tazmini istemi." },
     ],
     processSteps: genelSurec,
@@ -298,7 +298,7 @@ const kadikoyBaseServices: PseoService[] = [
       "Bu davalar İstanbul idare mahkemelerinde açılır ve süre, kural olarak işlemin yazılı bildiriminden itibaren 60 gündür (İYUK m.7). İmar planı gibi ilan edilen işlemlerde sürenin başlangıcı ilan ve askı tarihlerine göre belirlendiğinden, bu tarihlerin kaydı önem taşır.",
     ],
     faqs: [
-      { question: "Fikirtepe'deki riskli alan işlemlerine karşı nerede dava açılır?", answer: "Fikirtepe'deki riskli alan ve riskli yapı işlemlerine karşı dava, İstanbul idare mahkemelerinde açılır. İptal davası için genel süre, işlemin yazılı bildiriminden itibaren 60 gündür (İYUK m.7). Dilekçeye tebliğ belgesi, tapu kaydı ve itiraz edilen işlemin örneği eklenmeli; özel mevzuattaki itiraz aşamaları da ayrıca kontrol edilmelidir." },
+      { question: "Fikirtepe'deki riskli alan işlemlerine karşı nerede dava açılır?", answer: "Riskli yapı, tahliye ve yıkım gibi işlemlerde dava İstanbul idare mahkemelerinde açılır; süre tebliğden itibaren 30 gündür (6306 sayılı Kanun m.6/9). Riskli alan ilanı ise Cumhurbaşkanı kararıyla yapıldığından ona karşı dava Danıştay'da görülür. Dilekçeye tapu kaydı ve işlemin örneği eklenmelidir." },
       { question: "Kadıköy Belediyesi ruhsat başvurumu reddetti; ne yapabilirim?", answer: "Ret kararına karşı tebliğden itibaren 60 gün içinde idare mahkemesinde iptal davası açabilirsiniz. Davadan önce ret gerekçesi, imar durumu belgesi ve proje evrakı incelenir; gerekçe hatalı imar bilgisine dayanıyorsa bu, dilekçenin merkezine konur. Süre içinde idareye başvurup işlemin geri alınmasını istemek de mümkündür." },
       { question: "Moda'daki işyerime idari para cezası kesildi; itiraz yolu nedir?", answer: "İtiraz yolu, cezanın dayandığı kanuna göre belirlenir. Kabahatler Kanunu kapsamındaki cezalara karşı kural olarak sulh ceza hakimliğine başvurulurken, bazı özel kanunlardaki cezalar idare mahkemesinde dava konusu edilir. Bu nedenle ceza tutanağında gösterilen başvuru mercii ve süresi, ilk kontrol edilmesi gereken bilgidir." },
       { question: "Kadıköy'de idarenin bir işleminden zarar gördüm; tazminat isteyebilir miyim?", answer: "Evet, idarenin işlemi veya eylemi nedeniyle zarar doğduysa tam yargı davasıyla tazminat istenebilir. İşlemden kaynaklanan zararda dava, iptal davasıyla birlikte veya iptal kararından sonra açılabilir; eylemden doğan zararda ise önce idareye başvuru gerekir. Zararın miktarı ve idari faaliyetle bağlantısı belgelerle gösterilmelidir." },

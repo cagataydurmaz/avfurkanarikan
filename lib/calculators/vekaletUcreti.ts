@@ -1,17 +1,18 @@
-// Kaynak: 2025-2026 Avukatlık Asgari Ücret Tarifesi (AAÜT), Resmi Gazete 4 Kasım 2025/33067
-// (resmigazete.gov.tr, birincil kaynaktan doğrulandı, 2026-07-17).
-export const MAKTU_ASGARI_UCRET = 45000;
+// Kaynak: 2026-2027 Avukatlık Asgari Ücret Tarifesi (AAÜT), Resmi Gazete 3 Kasım 2026/33419,
+// ek cetvel: ikinci kısım ikinci bölüm sıra 10 (asliye mahkemeleri, 62.000 TL) ve üçüncü kısım
+// (resmigazete.gov.tr/eskiler/2026/11/20261103-3-1.pdf, birincil kaynaktan doğrulandı, 2026-12-24).
+export const MAKTU_ASGARI_UCRET = 62000;
 
 export const DILIMLER = [
-  { ustSinir: 600_000, oran: 0.16 },
-  { ustSinir: 1_200_000, oran: 0.15 },
-  { ustSinir: 2_400_000, oran: 0.14 },
-  { ustSinir: 3_600_000, oran: 0.13 },
-  { ustSinir: 5_400_000, oran: 0.11 },
-  { ustSinir: 7_800_000, oran: 0.08 },
-  { ustSinir: 10_800_000, oran: 0.05 },
-  { ustSinir: 14_400_000, oran: 0.03 },
-  { ustSinir: 18_600_000, oran: 0.02 },
+  { ustSinir: 800_000, oran: 0.16 },
+  { ustSinir: 1_600_000, oran: 0.15 },
+  { ustSinir: 3_200_000, oran: 0.14 },
+  { ustSinir: 4_800_000, oran: 0.13 },
+  { ustSinir: 7_200_000, oran: 0.11 },
+  { ustSinir: 10_400_000, oran: 0.08 },
+  { ustSinir: 14_400_000, oran: 0.05 },
+  { ustSinir: 19_200_000, oran: 0.03 },
+  { ustSinir: 24_800_000, oran: 0.02 },
   { ustSinir: Infinity, oran: 0.01 },
 ];
 

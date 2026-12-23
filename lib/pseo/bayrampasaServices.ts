@@ -40,7 +40,7 @@ const bayrampasaBaseServices: PseoService[] = [
       "Forum İstanbul çevresi dahil işyeri kiralarında sözleşme ve tahliye desteği",
       "İşten çıkarılan veya ücreti ödenmeyen çalışanların tazminat ve alacak talepleri",
       "İcra takibi başlatma, ödeme emrine itiraz ve haciz aşaması takibi",
-      "Riskli yapı kararı ve idari para cezalarına karşı iptal davaları",
+      "Riskli yapı işlemlerine karşı iptal davası ve idari para cezasına itiraz",
       "Vergi ceza ihbarnamelerine itiraz ve sözleşmeden doğan alacak davaları",
     ],
     localParagraphs: [
@@ -297,12 +297,12 @@ const bayrampasaBaseServices: PseoService[] = [
     ],
     localParagraphs: [
       "Bayrampaşa'nın yoğun ve eski yapı stoku, riskli yapı tespiti ve kentsel dönüşüm kapsamındaki idari kararların sık dava konusu olmasına yol açmaktadır; bu davalar İstanbul idare mahkemelerinde görülür.",
-      "Dava açma süresi genel kural olarak işlemin tebliğinden itibaren 60 gündür; Forum İstanbul çevresindeki işletmelere yönelik idari para cezaları da bu kapsamda değerlendirilebilir.",
+      "Dava açma süresi genel kural olarak işlemin tebliğinden itibaren 60 gündür. Riskli yapı işlemleri ve idari para cezaları bu kuralın dışındadır; kanunlarında daha kısa süreler yazar.",
     ],
     faqs: [
-      { question: "Riskli yapı tespitine karşı dava açılabilir mi?", answer: "Evet, riskli yapı tespitine karşı teknik rapora itirazen idare mahkemesinde dava açılabilir. İdari davalarda genel dava açma süresi tebliğden itibaren 60 gündür (İYUK m.7). Bayrampaşa'da eski yapı stoku nedeniyle riskli yapı tespiti ve kentsel dönüşüm kararları sık dava konusu olur." },
+      { question: "Riskli yapı tespitine karşı dava açılabilir mi?", answer: "Evet. Önce 15 gün içinde teknik tespite itiraz edilebilir; 6306 sayılı Kanun'a dayanan işlemlere karşı idare mahkemesinde dava süresi ise tebliğden itibaren 30 gündür (m.6/9). Bayrampaşa'da eski yapı stoku nedeniyle bu kararlar sık dava konusu olur." },
       { question: "İdari dava açma süresi ne kadardır?", answer: "İdari dava açma süresi genellikle tebliğden itibaren 60 gündür (İYUK m.7); vergi davalarında bu süre 30 gündür. Süre, işlemin yazılı bildirim tarihinden başlar. İşlem ve tebliğ belgesi dava dilekçesine eklenir; dava İstanbul idare mahkemelerinde açılır." },
-      { question: "AVM çevresindeki idari para cezalarına nasıl itiraz edilir?", answer: "Forum İstanbul çevresindeki işletmelere kesilen idari para cezalarına, süresi içinde idare mahkemesine iptal davası açılarak itiraz edilebilir. Genel dava açma süresi tebliğden itibaren 60 gündür (İYUK m.7). Ceza tutanağı, tebliğ belgesi ve işletmeye ait kayıtlar dava dosyasına eklenir." },
+      { question: "AVM çevresindeki idari para cezalarına nasıl itiraz edilir?", answer: "Forum İstanbul çevresindeki bir işletmeye kesilen cezada önce dayanak kanuna bakılır. Ayrı bir yol yazmıyorsa tebliğden itibaren 15 gün içinde sulh ceza hâkimliğine başvurulur (Kabahatler Kanunu m.27). Ruhsat iptali gibi bir kararla birlikte verilen cezalar ise idare mahkemesinde görülür. Tutanak ve işletme kayıtları dosyaya eklenir." },
       { question: "İmar planı değişikliğine kim itiraz edebilir?", answer: "Değişiklikten etkilenen taşınmaz maliki veya ilgili kişiler imar planı değişikliğine itiraz edebilir. İtiraz, idare mahkemesinde iptal davası şeklinde yapılır ve genel dava açma süresi 60 gündür (İYUK m.7). Dava dilekçesinde planın hukuka aykırılığı ve davacının planla bağlantısı açıklanır." },
       { question: "Tam yargı davasında ispat yükü kime aittir?", answer: "Tam yargı davasında ispat yükü kural olarak zararı iddia eden tarafa aittir. Davacı, idarenin işlem veya eyleminin zarara yol açtığını ve zararın miktarını belgelerle ortaya koymalıdır. Bilirkişi incelemesi gibi delil toplama yöntemleri de kullanılabilir; dava idare mahkemesinde görülür." },
     ],

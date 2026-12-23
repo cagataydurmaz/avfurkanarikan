@@ -272,7 +272,7 @@ const sultangaziBaseServices: PseoService[] = [
     name: "Sultangazi İdare Avukatı",
     heroTitle: "Sultangazi İdare Avukatı",
     heroSubtitle:
-      "Riskli yapı tespitine ilişkin idari kararlar, belediye imar uygulamaları ve idari para cezalarına karşı iptal ve tam yargı davalarında temsil sağlanır; yetkili mahkeme İstanbul idare mahkemeleridir.",
+      "Riskli yapı tespitine ilişkin idari kararlar, belediye imar uygulamalarına karşı iptal ve tam yargı davalarında temsil sağlanır; yetkili mahkeme İstanbul idare mahkemeleridir.",
     metaTitle: "Sultangazi İdare Avukatı | İptal ve Tam Yargı",
     metaDescription:
       "Sultangazi'de idari işlemlerin iptali, riskli yapı kararlarına itiraz ve tazminat davalarında avukatlık hizmeti verilmektedir.",
@@ -301,7 +301,7 @@ const sultangaziBaseServices: PseoService[] = [
       { question: "Riskli yapı kararına idari yoldan nasıl itiraz edilir?", answer: "Tebliğden itibaren 15 gün içinde, üniversite ve bakanlık temsilcilerinden oluşan teknik heyete itiraz edilebilir. Bu idari itiraz yolu, karara karşı açılacak iptal davasından bağımsızdır; iptal davası ise tebliğden itibaren 30 gün içinde idare mahkemesinde açılabilir ve süreler ayrı ayrı takip edilmelidir." },
       { question: "Riskli yapı kararının iptali için dava açma süresi ne kadardır?", answer: "İdari itiraz yolundan bağımsız olarak, kararın tebliğinden itibaren 30 gün içinde idare mahkemesinde iptal davası açılabilir. Teknik heyete idari itiraz süresi ise 15 gündür; iki süre birbirinden ayrı işler ve tebliğ tarihi süre hesabında esas alındığı için tebligatın saklanması önem taşır." },
       { question: "Ruhsat başvurusu reddedilirse itiraz edilebilir mi?", answer: "Evet, ret kararına karşı idare mahkemesinde dava açılabilir. Ruhsat işlemlerine itiraz uyuşmazlıkları idare hukuku kapsamındadır; ret işleminin yazılı bildiriminden itibaren İYUK m.7 uyarınca altmış gün içinde iptal davası açılması gerekir ve yürütmenin durdurulması talebi de dilekçeye eklenebilir." },
-      { question: "İdari para cezasına itiraz edilebilir mi?", answer: "Evet, yasal süresinde idare mahkemesinde dava açılabilir. Cezayı veren kanunun öngördüğü yargı yolu ve süre ayrıca incelenmelidir; genel kural olarak idari işlemlere karşı iptal davası, İYUK m.7 uyarınca yazılı bildirimden itibaren altmış gün içinde açılır ve cezanın dayanağı olan işlem dilekçede açıkça belirtilir." },
+      { question: "İdari para cezasına itiraz edilebilir mi?", answer: "Evet. Cezayı veren kanun ayrı bir merci göstermiyorsa 15 gün içinde sulh ceza hâkimliğine başvurulur (Kabahatler K. m.27). İmar işlemleriyle birlikte verilen cezalarda idare mahkemesi görevlidir ve dava, asıl işlemle beraber açılır. Kararın tebliğ tarihi iki yolda da sürenin başlangıcıdır." },
       { question: "İdarenin bir eyleminden zarar görenler ne yapabilir?", answer: "Tam yargı davası yoluyla zararın tazmini talep edilebilir. İdarenin işlem veya eyleminden doğan zararlarda idare mahkemesinde tazminat davası açılır; zararın doğduğu eylemin niteliği ve idarenin kusuru dava dilekçesinde ortaya konulmalı, zararın miktarına ilişkin belgelerin de toplanması gerekir." },
     ],
     howToTitle: "Sultangazi'de İdari İptal Davası Nasıl Açılır?",
