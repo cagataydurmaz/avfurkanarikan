@@ -148,16 +148,16 @@ export const bakirkoyDeep: DeepContent = {
     {
       heading: "Soruşturma dosyasını izlemek ve davaya katılmak",
       paragraphs: [
-        "Suçtan zarar gören, vekili aracılığıyla soruşturma dosyasını inceleyebilir; dosyada kısıtlama kararı varsa bu inceleme sınırlanabilir. Savcılık yeterli şüphe oluşmadığı kanaatine varırsa kovuşturmaya yer olmadığına karar verir ve bu karara tebliğden itibaren 15 gün içinde sulh ceza hakimliğine itiraz edilebilir. İtirazda toplanmayan delillerin neler olduğu ve bunların sonucu nasıl etkileyeceği somut biçimde gösterilmelidir.",
+        "Suçtan zarar gören, vekili aracılığıyla soruşturma dosyasını inceleyebilir; dosyada kısıtlama kararı varsa bu inceleme sınırlanabilir. Savcılık yeterli şüphe oluşmadığı kanaatine varırsa kovuşturmaya yer olmadığına karar verir ve bu karara tebliğden itibaren iki hafta içinde sulh ceza hakimliğine itiraz edilebilir. İtirazda toplanmayan delillerin neler olduğu ve bunların sonucu nasıl etkileyeceği somut biçimde gösterilmelidir.",
         "İddianame kabul edilip kovuşturma başlarsa suçtan zarar gören, davaya katılma talebinde bulunabilir. Katılan sıfatı kazanıldığında duruşmalarda söz alma, delil sunma ve hükme karşı kanun yollarına başvurma imkânı doğar. Bakırköy'deki asliye ceza veya ağır ceza mahkemesinde görülen davalarda duruşma tarihleri UYAP Vatandaş Portalı üzerinden takip edilebilir.",
         "Ceza davası sonunda verilen karar, zararın tazmini için tek başına yeterli olmayabilir; bunun için ayrıca hukuk mahkemesinde tazminat davası açılması gerekebilir. Uzlaşmaya tabi suçlarda ise uzlaştırma süreci işletilir ve tarafların anlaşması hâlinde zararın giderilmesi bu yolla da sağlanabilir. Hukuk mahkemesinde açılacak tazminat davasında, ceza dosyasındaki deliller ve bilirkişi raporlarından da yararlanılabilir.",
       ],
     },
     {
-      heading: "Şüpheli tarafında gözaltı, tutuklama ve 7 günlük itiraz",
+      heading: "Şüpheli tarafında gözaltı, tutuklama ve iki haftalık itiraz",
       paragraphs: [
         "Şüpheli tarafında süreç çoğunlukla gözaltıyla başlar. CMK m.150 uyarınca şüpheli müdafi seçebilir; seçemeyecek durumda olduğunu beyan ederse istemi hâlinde baro tarafından müdafi görevlendirilir. İfade sırasında müdafi hazır bulunabilir ve şüphelinin susma hakkı vardır; ifade tutanağı imzalanmadan önce dikkatle okunmalı, eksik veya hatalı kısımların düzeltilmesi istenmelidir. Savcılık tutuklama talep ederse karar, Bakırköy'deki sulh ceza hakimliğince verilir.",
-        "CMK m.100'e göre tutuklama için kuvvetli suç şüphesini gösteren somut delillerin ve kaçma ya da delil karartma şüphesi gibi bir tutuklama nedeninin bulunması gerekir; tutuklama, işin önemiyle ölçülü olmalıdır. CMK m.101 uyarınca karar gerekçesinde adli kontrolün neden yetersiz kalacağı da gösterilmelidir. Tutuklama kararına karşı CMK m.268 uyarınca 7 gün içinde itiraz edilebilir; itirazda ikamet, iş ve aile bağları gibi kaçma şüphesini zayıflatan belgelerin sunulması önem taşır.",
+        "CMK m.100'e göre tutuklama için kuvvetli suç şüphesini gösteren somut delillerin ve kaçma ya da delil karartma şüphesi gibi bir tutuklama nedeninin bulunması gerekir; tutuklama, işin önemiyle ölçülü olmalıdır. CMK m.101 uyarınca karar gerekçesinde adli kontrolün neden yetersiz kalacağı da gösterilmelidir. Tutuklama kararına karşı CMK m.268 uyarınca iki hafta içinde itiraz edilebilir; itirazda ikamet, iş ve aile bağları gibi kaçma şüphesini zayıflatan belgelerin sunulması önem taşır.",
         "Tutukluluk devam ederken de tahliye talebinde bulunmak mümkündür; bu talep, delillerin toplanması veya tanıkların dinlenmesi gibi gelişmelerle tutuklama nedenlerinin zayıfladığı her aşamada yenilenebilir. Kovuşturma aşamasında tutukluluk durumu duruşmalarda da ayrıca değerlendirilir.",
       ],
     },

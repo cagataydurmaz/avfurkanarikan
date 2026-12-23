@@ -180,7 +180,7 @@ export const sariyerDeep: DeepContent = {
       heading: "Tutuklama, tutuklamaya itiraz ve kovuşturmaya yer olmadığı kararı",
       paragraphs: [
         "CMK m.100 uyarınca tutuklama için kuvvetli suç şüphesini gösteren somut delillerin ve kanundaki tutuklama nedenlerinden birinin bulunması gerekir; tutuklama kararı orantılı olmalıdır. CMK m.101 uyarınca soruşturma aşamasında tutuklama kararını, Cumhuriyet savcısının istemi üzerine sulh ceza hakimliği verir. Sarıyer'de başlayan soruşturmalarda bu işlemler İstanbul (Çağlayan) Adliyesi'nde yürütülür.",
-        "Tutuklama kararına karşı CMK m.268 uyarınca 7 gün içinde itiraz edilebilir. Adli kontrol tedbirlerinin tutuklama yerine yeterli olup olmadığı da itirazda ileri sürülebilecek başlıca konulardandır. Şikâyetçi tarafın bakış açısından ise savcılığın kovuşturmaya yer olmadığına dair kararına karşı, kararın tebliğinden itibaren 15 gün içinde sulh ceza hakimliğine itiraz edilebilir.",
+        "Tutuklama kararına karşı CMK m.268 uyarınca iki hafta içinde itiraz edilebilir. Adli kontrol tedbirlerinin tutuklama yerine yeterli olup olmadığı da itirazda ileri sürülebilecek başlıca konulardandır. Şikâyetçi tarafın bakış açısından ise savcılığın kovuşturmaya yer olmadığına dair kararına karşı, kararın tebliğinden itibaren iki hafta içinde sulh ceza hakimliğine itiraz edilebilir.",
         "Gözaltı aşamasında müdafinin kişiyle görüşmesi ve ifadede hazır bulunması, sonraki tutuklama değerlendirmesinde ileri sürülecek savunmanın da temelini oluşturur. Yakınların bu aşamada gözaltının yapıldığı birimi ve dosya numarasını öğrenmesi, müdafinin dosyaya hızla ulaşmasını kolaylaştırır.",
       ],
     },

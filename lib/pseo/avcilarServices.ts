@@ -123,9 +123,9 @@ const avcilarBaseServices: PseoService[] = [
     heroTitle: "Avcılar Ceza Avukatı",
     heroSubtitle:
       "Avcılar'da yaşayan ya da çalışan şüpheli, sanık ve mağdurlara ifade aşamasından istinaf başvurusuna kadar savunma ve vekillik hizmeti verilir; dosyalar İstanbul Küçükçekmece Adliyesi'nde yürür.",
-    metaTitle: "Avcılar Ceza Avukatı | Müdafilik",
+    metaTitle: "Avcılar Ceza Avukatı | Ağır Ceza ve Soruşturma",
     metaDescription:
-      "Avcılar'da soruşturma, kovuşturma, tutukluluğa itiraz ve kanun yolu aşamalarında ceza avukatlığı hizmeti verilmektedir.",
+      "Avcılar'da ceza soruşturması ve davası: ifade, tutuklamaya itiraz süresi, asliye ceza ve ağır ceza ayrımı, Küçükçekmece Adliyesi'ndeki yargılama.",
     aboutParagraph:
       "Avukat Furkan Arıkan hukuk fakültesini 2019'da MEF Üniversitesi'nde tamamlamış, İstanbul Barosu sicilinde 72621 numarayla kayıtlıdır. Büro Beşiktaş/Sinanpaşa'dadır; Avcılar'daki ceza dosyalarında ifade, duruşma ve kanun yolu işlemleri adliye merkezli yürütülür, müvekkille iletişim telefon ve WhatsApp üzerinden sürer.",
     highlightCards: [
@@ -138,27 +138,27 @@ const avcilarBaseServices: PseoService[] = [
     servicesList: [
       "Gözaltına alınan kişinin kolluk ve savcılık ifadesinde müdafi sıfatıyla bulunulması (CMK m.147, m.154)",
       "Tutuklama talebinde sulh ceza hakimliği sorgusuna hazırlık ve CMK m.101 kapsamında adli kontrol önerilerinin sunulması",
-      "Tutuklama kararına karşı yedi günlük süre içinde CMK m.268 uyarınca itiraz dilekçesi hazırlanması",
+      "Tutuklama kararına karşı iki haftalık süre içinde CMK m.268 uyarınca itiraz dilekçesi hazırlanması",
       "Merkez, Üniversite ve Mustafa Kemal Paşa mahallelerinde yaşanan olaylara ilişkin soruşturma dosyasının incelenmesi",
       "Öğrenci şüpheli ve mağdurlar için kampüs çevresindeki olaylarda vekillik",
       "İddianamenin kabulünden istinaf başvurusuna kadar duruşma takibi ve uzlaşma görüşmelerinin yürütülmesi",
     ],
     localParagraphs: [
       "Avcılar, Metrobüs hattı ile E-5 ve TEM bağlantıları sayesinde ilçe dışından da yoğun yolcu alan bir geçiş noktasıdır; İstanbul Üniversitesi-Cerrahpaşa'nın Avcılar Yerleşkesi nedeniyle Üniversite ve Merkez mahallelerinde genç nüfus öne çıkar. Böyle kalabalık çevrelerde kavga, yaralama veya hırsızlık iddiaları gündeme geldiğinde kolluk tutanakları ve kamera görüntüleri dosyanın seyrini etkileyebilir; her iddia mutlaka mahkumiyetle sonuçlanmaz.",
-      "Gözaltına alınan kişi CMK m.154 uyarınca müdafiyle görüşebilir, susma hakkı ise CMK m.147'de güvence altındadır. Tutuklama talebinde sulh ceza hakimliği CMK m.100 ve m.101 çerçevesinde karar verir; itiraz süresi yedi gündür (m.268). Avcılar dosyalarının yargılaması İstanbul Küçükçekmece Adliyesi'nde yapılır.",
+      "Gözaltına alınan kişi CMK m.154 uyarınca müdafiyle görüşebilir, susma hakkı ise CMK m.147'de güvence altındadır. Tutuklama talebinde sulh ceza hakimliği CMK m.100 ve m.101 çerçevesinde karar verir; itiraz süresi iki haftadır (m.268). Avcılar dosyalarının yargılaması İstanbul Küçükçekmece Adliyesi'nde yapılır.",
     ],
     faqs: [
       { question: "Avcılar'daki bir ceza dosyası hangi adliyede yürütülür?", answer: "Avcılar'daki ceza soruşturma ve davaları İstanbul Küçükçekmece Adliyesi'nde ele alınır. Soruşturmayı Cumhuriyet başsavcılığı yapar, tutuklama gibi koruma tedbirlerine sulh ceza hakimliği karar verir, iddianame kabul edilirse yargılamayı görevli ceza mahkemesi sürdürür. Görevli mahkeme, iddia edilen suçun niteliğine göre belirlenir." },
       { question: "Avcılar'da gözaltına alınan kişi ifadesinden önce avukatla görüşebilir mi?", answer: "Evet, gözaltına alınan kişi ifadesi başlamadan önce müdafiyle görüşebilir (CMK m.154). Müdafi seçemeyen şüpheli talep ederse baro tarafından görevlendirme yapılır (CMK m.150). Susma hakkı da CMK m.147 ile güvence altındadır; ifade vermek zorunda olunmadığı kolluğa bildirilebilir." },
-      { question: "Tutuklama kararına karşı ne kadar sürede itiraz edilir?", answer: "Tutuklama kararına karşı itiraz süresi, kararın tebliğinden veya öğrenilmesinden itibaren yedi gündür (CMK m.268). Başvuru, kararı veren sulh ceza hakimliğine yapılır; itirazı kanunda gösterilen merci inceler. Dilekçede kuvvetli şüphe ve tutuklama nedeninin eksikliği, adli kontrolün yeterli olduğu somut olarak anlatılmalıdır." },
+      { question: "Tutuklama kararına karşı ne kadar sürede itiraz edilir?", answer: "Tutuklama kararına karşı itiraz süresi, kararın öğrenilmesinden itibaren iki haftadır (CMK m.268). Dilekçe, kararı veren sulh ceza hakimliğine verilir; hakimlik kararını düzeltmezse itirazı asliye ceza mahkemesi hâkimi inceler. Dilekçede kuvvetli şüphe ve tutuklama nedeninin eksikliği, adli kontrolün yeterli olduğu somut olarak anlatılmalıdır." },
       { question: "Öğrenci bir şüpheli için kampüs çevresindeki soruşturma farklı mı yürür?", answer: "Öğrenci olmak soruşturma usulünü değiştirmez; yetişkin şüpheli için genel kurallar uygulanır, 18 yaşından küçükler için ise çocuklara özgü hükümler devreye girer. İfade, delil ve itiraz hakları aynıdır. Öğrencilik, ancak okulun yürüttüğü disiplin soruşturması gibi paralel süreçlerde ayrıca önem kazanabilir." },
-      { question: "Savcılık takipsizlik kararı verirse başvuru yolu var mı?", answer: "Evet, savcılığın kovuşturmaya yer olmadığı kararına karşı tebliğden itibaren 15 gün içinde sulh ceza hakimliği nezdinde itiraz yoluna gidilebilir (CMK m.173). Bu yol suçtan zarar gören ve şikayetçi sıfatı taşıyan kişiye açıktır; dilekçede delillerin eksik değerlendirildiğine dair gerekçeler somut biçimde ileri sürülmelidir." },
+      { question: "Savcılık takipsizlik kararı verirse başvuru yolu var mı?", answer: "Evet, savcılığın kovuşturmaya yer olmadığı kararına karşı tebliğden itibaren iki hafta içinde sulh ceza hakimliği nezdinde itiraz yoluna gidilebilir (CMK m.173). Bu yol suçtan zarar gören ve şikayetçi sıfatı taşıyan kişiye açıktır; dilekçede delillerin eksik değerlendirildiğine dair gerekçeler somut biçimde ileri sürülmelidir." },
     ],
     howToTitle: "Avcılar'da Ceza Dosyası Hangi Aşamalardan Geçer?",
     howToSteps: [
       { name: "Kolluk veya Savcılık Çağrısı", text: "Şikayet, ihbar ya da suçüstü hâli üzerine kolluk veya savcılık kişiyi ifadeye çağırır ya da gözaltına alır." },
       { name: "Müdafi ile Görüşme", text: "İfade öncesinde dosya bilgisi paylaşılır, susma hakkı ve sunulacak deliller birlikte değerlendirilir." },
-      { name: "Sulh Ceza Hakimliği", text: "Tutuklama talebi varsa CMK m.100-101 çerçevesinde sorgu yapılır; karara yedi gün içinde itiraz edilebilir." },
+      { name: "Sulh Ceza Hakimliği", text: "Tutuklama talebi varsa CMK m.100-101 çerçevesinde sorgu yapılır; karara iki hafta içinde itiraz edilebilir." },
       { name: "İddianame ve Duruşma", text: "İddianame kabul edilirse Küçükçekmece Adliyesi'nde duruşmalar başlar; hükme karşı istinaf yoluna gidilebilir." },
     ],
     crosslinkLabel: "Ceza Avukatı",

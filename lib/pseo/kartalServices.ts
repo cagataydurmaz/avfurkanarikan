@@ -150,7 +150,7 @@ const kartalBaseServices: PseoService[] = [
     faqs: [
       { question: "Kartal'da bir ceza davası hangi adliyede görülür?", answer: "Kartal'daki ceza davaları, Esentepe Mahallesi'nde bulunan İstanbul Anadolu Adliyesi'nde görülür. Adliye ilçe sınırları içinde olduğundan ceza soruşturma ve kovuşturmaları ilçe dışına taşınmadan yürütülür. Soruşturma aşamasında ifade ve işlemler ise savcılık ve kolluk nezdinde yapılır; gözaltı halinde müdafi ile görüşme hakkı hemen doğar." },
       { question: "Müdafi bulunmadan ifade alınabilir mi?", answer: "Şüphelinin ifadesi müdafi bulunmadan da alınabilir; ancak müdafi bulundurulması önerilir. Gözaltı sürecinin başladığı andan itibaren müdafi ile görüşme hakkı doğar. Müdafi, soruşturma dosyasını inceleyerek ifadenin içeriği ve haklar konusunda şüpheliye yol gösterir; ifade öncesinde iletişime geçmek bu nedenle faydalıdır." },
-      { question: "Kovuşturmaya yer olmadığı kararına itiraz edilebilir mi?", answer: "Evet, kovuşturmaya yer olmadığı kararına karşı sulh ceza hakimliğine itiraz edilebilir. İtiraz süresi kararın tebliğinden itibaren 15 gündür. Mağdur veya şikayetçi, savcılığın dosyayı takipsizlikle sonuçlandırdığı hallerde bu yola başvurarak kararın yeniden incelenmesini isteyebilir; itiraz dilekçesi gerekçeleriyle hazırlanır." },
+      { question: "Kovuşturmaya yer olmadığı kararına itiraz edilebilir mi?", answer: "Evet, kovuşturmaya yer olmadığı kararına karşı sulh ceza hakimliğine itiraz edilebilir. İtiraz süresi kararın tebliğinden itibaren iki haftadır. Mağdur veya şikayetçi, savcılığın dosyayı takipsizlikle sonuçlandırdığı hallerde bu yola başvurarak kararın yeniden incelenmesini isteyebilir; itiraz dilekçesi gerekçeleriyle hazırlanır." },
       { question: "Uzlaşma sağlanamazsa ne olur?", answer: "Uzlaşma sağlanamazsa yargılamaya kaldığı yerden devam edilir. Uzlaşmaya tabi suçlarda taraflar bir araya getirilir; anlaşma olmazsa soruşturma veya kovuşturma olağan akışında sürer ve dosya iddianame ile mahkemeye taşınabilir. Uzlaşma görüşmelerinde ileri sürülen beyanlar dosyanın ilerleyişini kendiliğinden belirlemez." },
       { question: "Adliyenin ilçe içinde olması süreci nasıl etkiler?", answer: "Adliyenin ilçe içinde olması, duruşma ve nöbetçi işlemlere erişimde ek bir ilçe geçişi gerekmediğinden süreç takibini kolaylaştırır. Kartal'da M4 hattındaki Hastane-Adliye istasyonu adliyeye raylı ulaşım sağlar. Gözaltı halinde müdafi ile hızlı iletişim kurulabilmesi de bu konumdan kaynaklanan pratik bir kolaylıktır." },
     ],
@@ -373,9 +373,9 @@ const kartalBaseServices: PseoService[] = [
     heroTitle: "Kartal Kira ve Tahliye Avukatı",
     heroSubtitle:
       "Sahil şeridindeki ve iç kesimlerdeki konutların kiralanması, tahliye ve kira bedeli tespiti uyuşmazlıklarında destek sağlanır; sulh hukuk mahkemesi davaları Kartal sınırları içindeki İstanbul Anadolu Adliyesi'nde görülür.",
-    metaTitle: "Kartal Kira ve Tahliye Avukatı | Tahliye",
+    metaTitle: "Kartal Kira Avukatı | Kiracı Tahliyesi ve Kira Tespit",
     metaDescription:
-      "Kartal'da kiracı tahliyesi, konut kiralama sözleşmesi uyuşmazlıkları ve kira bedeli tespitinde avukatlık hizmeti sağlanmaktadır.",
+      "Kartal'da kiracı tahliyesi, kira tespit davası ve kira artışı: tahliye sebepleri, dava süreleri, arabuluculuk ve İstanbul Anadolu Adliyesi'ndeki süreç.",
     aboutParagraph:
       "Kira hukuku kapsamında Kartal'daki kiraya verenlere ve kiracılara danışmanlık veren, İstanbul Barosu'na 72621 sicil numarasıyla kayıtlı avukat Furkan Arıkan, 2019 yılında MEF Üniversitesi Hukuk Fakültesi'nden mezun olmuştur.",
     highlightCards: [
@@ -399,17 +399,17 @@ const kartalBaseServices: PseoService[] = [
     ],
     faqs: [
       { question: "Kiracı hangi hallerde tahliye edilebilir?", answer: "Kira borcunun ödenmemesi, geçerli bir tahliye taahhüdü veya ihtiyaç nedeniyle kiracının tahliyesi talep edilebilir. Kira borcunda TBK m.315 uyarınca kiracıya en az 30 gün süre verilerek ihtar gönderilir; süre içinde ödeme yapılmazsa tahliye yolu açılır. Dava sulh hukuk mahkemesinde, taahhütte icra yoluyla açılır." },
-      { question: "Kartal'da bir konutun kira bedeli nasıl güncellenir?", answer: "Kira bedeli, sözleşmede belirlenen artış oranı veya yasal sınırlar çerçevesinde güncellenebilir; uyuşmazlık halinde tespit davası açılabilir. Taraflar anlaşamazsa mahkemeden kira bedelinin belirlenmesi istenir ve mahkeme bilirkişi aracılığıyla çevredeki benzer kiraları inceler. Kira sözleşmesi ve önceki ödeme kayıtları bu süreçte gereklidir." },
-      { question: "Kartal'da tahliye davası ne kadar sürer?", answer: "Tahliye davasının süresi dosyanın niteliğine göre değişir; birkaç aydan bir yıla kadar sürebilir. Sürenin uzunluğu tebligatın ulaşması, bilirkişi incelemesi ve itirazlar gibi etkenlere bağlıdır. Dava Kartal'daki İstanbul Anadolu Adliyesi bünyesindeki sulh hukuk mahkemesinde görülür; sözleşmenin yazılı ve eksiksiz olması ispatı kolaylaştırır." },
-      { question: "Rayiç bedel tespiti ne zaman istenir?", answer: "Rayiç bedel tespiti, mevcut kira bedeli piyasa koşullarının gerisinde kaldığında talep edilebilir. Kira artışı konusunda taraflar anlaşamazsa mahkemeden kira bedelinin belirlenmesi istenir; mahkeme çevredeki benzer kiraları ve taşınmazın özelliklerini bilirkişi aracılığıyla inceler. Mevcut sözleşme ve önceki ödemeler bu inceleme için gereklidir." },
-      { question: "Taahhütnameyle tahliye mahkemeye gitmeyi gerektirir mi?", answer: "Hayır, geçerli bir taahhütname ile doğrudan icra dairesi kanalıyla tahliye istenebilir. Taahhütnamenin kiracı tarafından kiralananın tesliminden sonra yazılı olarak verilmiş olması ve geçerlilik şartlarını taşıması gerekir. Taahhütname geçerli değilse veya itiraz edilirse uyuşmazlık sulh hukuk mahkemesinde görülür." },
+      { question: "Kartal'da bir konutun kira bedeli nasıl güncellenir?", answer: "Kira bedeli, sözleşmede belirlenen artış oranı veya yasal sınırlar çerçevesinde güncellenebilir; uyuşmazlık halinde tespit davası açılabilir. Yıllık artışta üst sınır, tüketici fiyat endeksinin on iki aylık ortalamasına göre değişim oranıdır (TBK m.344). Emsal kiralar, kira ilişkisi beş yılı geçtikten sonra açılan tespit davasında dikkate alınır; kira sözleşmesi ve ödeme kayıtları bu davada gereklidir." },
+      { question: "Kartal'da tahliye davası ne kadar sürer?", answer: "Kesin bir süre verilemez; dosyanın niteliğine ve mahkemenin iş yüküne göre değişir. Davadan önce arabuluculuk aşaması da vardır. Sürenin uzunluğu tebligatın ulaşması, bilirkişi incelemesi ve itirazlar gibi etkenlere bağlıdır. Dava Kartal'daki İstanbul Anadolu Adliyesi bünyesindeki sulh hukuk mahkemesinde görülür; sözleşmenin yazılı ve eksiksiz olması ispatı kolaylaştırır." },
+      { question: "Rayiç bedel tespiti ne zaman istenir?", answer: "Kiranın emsallere göre belirlenmesi, beş yıldan uzun süreli veya beş yıldan sonra yenilenen sözleşmelerde istenebilir (TBK m.344/3). Beş yıl dolmadan açılan davada ise artış, tüketici fiyat endeksine bağlı üst sınırı geçemez. Yeni bedelin dönem başından geçerli olması için davanın veya yazılı bildirimin en az 30 gün önce yapılması gerekir." },
+      { question: "Taahhütnameyle tahliye mahkemeye gitmeyi gerektirir mi?", answer: "Hayır, geçerli bir taahhütname ile doğrudan icra dairesi kanalıyla tahliye istenebilir. Taahhütnamenin kiracı tarafından kiralananın tesliminden sonra yazılı olarak verilmiş olması ve geçerlilik şartlarını taşıması gerekir. Başvuru, taahhüt edilen tarihten itibaren bir ay içinde yapılmalıdır (TBK m.352/1). Kiracı yedi gün içinde itiraz ederse takip durur; belgenin niteliğine göre icra mahkemesinden itirazın kaldırılması istenir veya dava yoluna gidilir." },
     ],
     howToTitle: "Kartal'da Kiracı Tahliye Süreci Nasıl İşler?",
     howToSteps: [
       { name: "Sebebin Belirlenmesi", text: "Tahliyeye dayanak olacak durum netleştirilir." },
       { name: "Belge Toplama", text: "İhtarname, sözleşme veya taahhütname bir araya getirilir." },
-      { name: "Başvuru", text: "Duruma göre sulh hukuk mahkemesi veya icra dairesine başvurulur." },
-      { name: "Tahliye", text: "Kesinleşen karar veya emirle taşınmaz teslim alınır." },
+      { name: "Başvuru", text: "İcra takibi başlatılır ya da arabuluculukta anlaşma olmazsa sulh hukuk mahkemesinde dava açılır." },
+      { name: "Tahliye", text: "Mahkeme kararı veya tahliye emri, icra dairesi aracılığıyla yerine getirilir." },
     ],
     crosslinkLabel: "Kira ve Tahliye Avukatı",
     relatedPostSlugs: ["kiracinin-tahliye-sureci", "kira-bedeli-tespit-ve-uyarlama-davasi"],

@@ -74,8 +74,8 @@ export const postEnrichment: Record<string, PostEnrichment> = {
   },
   "tutukluluga-itiraz": {
     summary:
-      "Tutukluluğa iki temel yolla karşı çıkılabilir: tutuklu veya avukatı her aşamada salıverilme talebinde bulunabilir ve hâkim bu talebi en geç 3 gün içinde karara bağlar; ayrıca tutuklama kararına 7 gün içinde itiraz edilebilir. Tutuklama, adli kontrol tedbirlerinin yetersiz kaldığı hallerde başvurulan istisnai bir tedbirdir. İç hukuk yolları tükendikten sonra Anayasa Mahkemesi'ne bireysel başvuru yapılabilir.",
-    updated: "2026-11-09",
+      "Tutukluluğa iki temel yolla karşı çıkılabilir: tutuklu veya avukatı her aşamada salıverilme talebinde bulunabilir ve hâkim bu talebi en geç 3 gün içinde karara bağlar; ayrıca tutuklama kararına iki hafta içinde itiraz edilebilir. Tutuklama, adli kontrol tedbirlerinin yetersiz kaldığı hallerde başvurulan istisnai bir tedbirdir. İç hukuk yolları tükendikten sonra Anayasa Mahkemesi'ne bireysel başvuru yapılabilir.",
+    updated: "2026-12-24",
   },
   "bosanmada-nafaka-turleri": {
     summary:

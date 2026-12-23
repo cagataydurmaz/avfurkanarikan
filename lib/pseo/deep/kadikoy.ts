@@ -146,10 +146,10 @@ export const kadikoyDeep: DeepContent = {
       ],
     },
     {
-      heading: "Tutuklama ve adli kontrol kararına karşı 7 günlük itiraz süresi",
+      heading: "Tutuklama ve adli kontrol kararına karşı iki haftalık itiraz süresi",
       paragraphs: [
         "CMK m.100'e göre tutuklama için kuvvetli suç şüphesinin varlığını gösteren olguların yanında kaçma ya da delil karartma şüphesi gibi bir tutuklama nedeninin bulunması gerekir; tedbir ölçülü olmalıdır. CMK m.101 uyarınca karar gerekçeli olarak verilir. Sulh ceza hakimliğindeki sorguda müdafinin sunduğu belgeler, adli kontrol gibi daha hafif bir tedbirin yeterli olup olmadığının değerlendirilmesinde rol oynar.",
-        "Tutuklama veya adli kontrol kararına CMK m.268 uyarınca 7 gün içinde itiraz edilebilir. Kadıköy'de yerleşik bir hayatı olan şüpheli için ikametgâh belgesi, iş sözleşmesi, SGK kaydı, tapu kaydı ve bakmakla yükümlü olduğu aile bireylerine ilişkin belgeler, kaçma şüphesinin bulunmadığını göstermek için dilekçeye eklenebilir.",
+        "Tutuklama veya adli kontrol kararına CMK m.268 uyarınca iki hafta içinde itiraz edilebilir. Kadıköy'de yerleşik bir hayatı olan şüpheli için ikametgâh belgesi, iş sözleşmesi, SGK kaydı, tapu kaydı ve bakmakla yükümlü olduğu aile bireylerine ilişkin belgeler, kaçma şüphesinin bulunmadığını göstermek için dilekçeye eklenebilir.",
         "İtiraz reddedilse bile tutukluluk belirli aralıklarla yeniden incelenir; yeni delil veya durum ortaya çıktığında tahliye talebi tekrarlanabilir. İtiraz dilekçesinde suç şüphesinin dayandığı delillerin zayıflıkları ve adli kontrolün neden yeterli olacağı somut olarak açıklanmalıdır; yurt dışına çıkış yasağı, imza yükümlülüğü veya konutu terk etmeme gibi tedbirler tutuklamaya alternatif olarak önerilebilir.",
       ],
     },
@@ -158,7 +158,7 @@ export const kadikoyDeep: DeepContent = {
       paragraphs: [
         "Ceza süreci yalnızca şüpheli açısından değil, mağdur açısından da hazırlık gerektirir. İnternet üzerinden yapılan bir satışta dolandırılan, sosyal medyada hakarete uğrayan ya da apartmanda komşusuyla yaşadığı tartışma tehdide dönüşen kişi, şikâyetini kolluğa veya doğrudan savcılığa yapabilir. Banka dekontları, yazışmaların ekran görüntüleri, hesap bilgileri ve tanık isimleri şikâyet dilekçesine eklenmelidir. Dolandırıcılık şüphesinde paranın gönderildiği hesabın bankasına vakit kaybetmeden bildirim yapılması da ayrıca önem taşır.",
         "Bazı suçlar şikâyete bağlıdır ve şikâyet süresi geçirilirse soruşturma yapılamaz; bu nedenle olayın üzerinden fazla zaman geçmeden hukuki değerlendirme yapılması önemlidir. Mağdur, soruşturma boyunca dosyaya delil sunabilir ve kovuşturma aşamasında katılan sıfatıyla davaya dahil olabilir. Uzlaşmaya tabi suçlarda dosya önce uzlaştırma sürecine gönderilir; mağdurun bu aşamadaki tercihi soruşturmanın akışını doğrudan etkiler.",
-        "Savcılık kovuşturmaya yer olmadığına karar verirse, mağdur kararın tebliğinden itibaren 15 gün içinde sulh ceza hakimliğine itiraz edebilir. İddianame düzenlenirse dava, suçun niteliğine göre Anadolu Adliyesi'ndeki asliye veya ağır ceza mahkemesinde görülür. Katılan sıfatı alan mağdur, mahkeme kararına karşı kanun yollarına da başvurabilir.",
+        "Savcılık kovuşturmaya yer olmadığına karar verirse, mağdur kararın tebliğinden itibaren iki hafta içinde sulh ceza hakimliğine itiraz edebilir. İddianame düzenlenirse dava, suçun niteliğine göre Anadolu Adliyesi'ndeki asliye veya ağır ceza mahkemesinde görülür. Katılan sıfatı alan mağdur, mahkeme kararına karşı kanun yollarına da başvurabilir.",
       ],
     },
   ],

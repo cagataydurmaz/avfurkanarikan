@@ -88,21 +88,37 @@ export const besiktasDeep: DeepContent = {
       paragraphs: [
         "Kira sözleşmesinin süresinin bitmesi, konut ve çatılı işyerlerinde tek başına tahliye sebebi değildir. Ev sahibi; kiracının temerrüdü, yazılı tahliye taahhüdü, ihtiyaç, yeniden inşa ya da on yıllık uzama süresinin dolması gibi kanunda sayılan sebeplerden birine dayanmalıdır. Hangi sebebin seçileceği, izlenecek yolu ve süreci doğrudan belirler.",
         "TBK m.315'e göre kiracı kira bedelini ödemezse ev sahibi yazılı olarak en az 30 günlük süre verir ve bu sürede ödeme yapılmazsa sözleşmeyi feshederek tahliye isteyebilir. TBK m.350, kiraya verenin kendisi, eşi, altsoyu, üstsoyu veya kanunen bakmakla yükümlü olduğu kişiler için konut ya da işyeri ihtiyacını ve yeniden inşa gereğini düzenler; bu davalarda ihtiyacın gerçek ve sürekli olduğunun ispatı belirleyicidir.",
-        "TBK m.347 ise konut ve çatılı işyerlerinde on yıllık uzama süresi sonunda, kanuna uygun bildirimle sözleşmenin sebep gösterilmeksizin sona erdirilmesine imkân tanır. Uzun süredir aynı kiracının oturduğu dairelerde bu hükmün uygulanıp uygulanamayacağı, sözleşmenin başlangıç tarihi ve süresi üzerinden hesaplanmalıdır. Bildirimin yazılı yapılması ve kiracıya ulaştığının ispat edilebilmesi gerekir.",
+        "TBK m.347 ise konut ve çatılı işyerlerinde on yıllık uzama süresi sonunda, uzama yılının bitiminden en az üç ay önce yapılacak bildirimle sözleşmenin sebep gösterilmeksizin sona erdirilmesine imkân tanır. Uzun süredir aynı kiracının oturduğu dairelerde bu hükmün uygulanıp uygulanamayacağı, sözleşmenin başlangıç tarihi ve süresi üzerinden hesaplanmalıdır. Bildirimin yazılı yapılması ve kiracıya ulaştığının ispat edilebilmesi gerekir.",
       ],
     },
     {
       heading: "Tahliye taahhüdü ve arabuluculuk: Beşiktaş'taki dosyada sıralama nasıl kurulur?",
       paragraphs: [
-        "TBK m.352/1 uyarınca yazılı tahliye taahhüdü ancak kiralananın tesliminden sonra verilmişse geçerlidir. Sözleşme imzalanırken kiracıya imzalatılan tarihsiz veya teslimden önceki tarihli taahhütler uyuşmazlık konusu olabilir; taahhüdün tarihi ve kiracının serbest iradesiyle verildiği ispat edilebilmelidir. Taahhütte tahliye tarihinin açıkça belirtilmesi de gerekir. Kiracının taahhüt edilen tarihte tahliye etmemesi hâlinde başvurulacak yol da süreye bağlı olabileceğinden, tarih geçtikten sonra beklemeden hareket edilmelidir.",
+        "TBK m.352/1 uyarınca yazılı tahliye taahhüdü ancak kiralananın tesliminden sonra verilmişse geçerlidir. Sözleşme imzalanırken kiracıya imzalatılan tarihsiz veya teslimden önceki tarihli taahhütler uyuşmazlık konusu olabilir; taahhüdün tarihi ve kiracının serbest iradesiyle verildiği ispat edilebilmelidir. Taahhütte tahliye tarihinin açıkça belirtilmesi de gerekir. Kiracı taahhüt ettiği tarihte çıkmazsa, bu tarihten başlayarak bir ay içinde icraya başvurmak veya dava açmak gerekir.",
         "2023'ten beri kira uyuşmazlıklarında dava açmadan önce arabulucuya başvurmak zorunludur. Arabuluculuk görüşmesinde tahliye tarihi, birikmiş kira borcu ve depozitonun iadesi gibi konularda uzlaşma sağlanırsa dava açmaya gerek kalmayabilir. Uzlaşma olmazsa son tutanakla birlikte İstanbul (Çağlayan) Adliyesi'ndeki sulh hukuk mahkemesinde dava açılır. Tahliye taahhüdüne veya kira borcuna dayanan icra yoluyla tahliye ise ayrı bir usuldür; hangi yolun izleneceği dosyanın belgelerine göre belirlenir.",
         "İcra yoluyla tahliyede kiracı ödeme veya tahliye emrine itiraz ederse takip durur ve itirazın kaldırılması için icra mahkemesine başvurulur. Bu yol hızlı görünse de belgelerdeki eksiklikler süreci uzatabilir; bu nedenle taahhüdün ve ihtarın şekli, takip başlatılmadan önce gözden geçirilmelidir.",
       ],
     },
     {
+      heading: "Tahliye davasında hangi tarihler kaçırılmamalı?",
+      paragraphs: [
+        "Tahliye davalarının bir bölümü haksız olduğu için değil, süresinde açılmadığı için reddedilir. Yazılı taahhütte süre, taahhüt edilen boşaltma tarihinden itibaren bir aydır. İhtiyaç, yeniden inşa ve esaslı onarımda belirli süreli sözleşmenin bitimini izleyen bir ay içinde dava açılır. İki haklı ihtara dayanan davada ise bir aylık süre, ihtarların yapıldığı kira yılının sonunda başlar.",
+        "Kira borcunda takvim ihtarla kurulur. Konutta kiracıya tanınan süre 30 günden az olamaz ve bildirimin yapıldığı günün ertesinde işlemeye başlar. Süre dolmadan başlatılan dava veya tahliye talebi sonuçsuz kalabilir. Evi kiracısıyla birlikte satın alan kişi, ihtiyacını edinme tarihinden itibaren bir ay içinde kiracıya yazılı olarak bildirir; davasını altı ay sonra açabilir.",
+        "Dava süresi yaklaşıyorsa TBK m.353 bir güvence sağlar: süre içinde kiracıya dava açılacağı yazılı olarak bildirilirse, dava açma süresi bir kira yılı uzamış sayılır. Bildirimin noter kanalıyla yapılması tarihin ispatını kolaylaştırır. Zorunlu arabuluculuk da zaman alacağından hazırlığa sözleşmenin bitiminden önce başlanmalıdır.",
+      ],
+    },
+    {
+      heading: "Kiralık ev İstanbul'un başka bir ilçesindeyse tahliye davası nerede açılır?",
+      paragraphs: [
+        "Kira davalarında görevli mahkeme, kiranın tutarına bakılmaksızın sulh hukuk mahkemesidir (HMK m.4). Dava, kiracının yerleşim yerinde açılabileceği gibi sözleşmenin ifa edileceği yerde de açılabilir (HMK m.6 ve m.10). Konut kirasında bu iki yer çoğunlukla evin bulunduğu ilçedir.",
+        "Beşiktaş, Şişli, Beyoğlu, Sarıyer ve Kağıthane'deki evler için adres İstanbul (Çağlayan) Adliyesi'dir. Kadıköy, Üsküdar, Ataşehir, Maltepe ve Kartal'daki dosyalar İstanbul Anadolu Adliyesi'nde görülür. Bakırköy, Küçükçekmece ve Büyükçekmece çevresinde ise ilçenin bağlı olduğu adliye ayrıca kontrol edilmelidir.",
+        "Ev sahibinin Beşiktaş'ta oturması, başka ilçedeki evin davasını kendiliğinden Çağlayan'a taşımaz. Arabuluculuk başvurusu da yetkili mahkemenin bulunduğu yerdeki büroya yapılır. Birden fazla ilçede kiralık evi olan malikler için her sözleşmenin tarihini, adliyesini ve ihtar durumunu ayrı bir çizelgede tutmak yararlıdır.",
+      ],
+    },
+    {
       heading: "Beşiktaş'ta kira artışı ve bedel tespitinde ev sahibinin dikkat edeceği noktalar",
       paragraphs: [
-        "Yenilenen kira dönemlerinde kira bedelindeki artış TBK m.344'te düzenlenen sınırlara tabidir; sözleşmeye yazılan artış oranı bu sınırları aşıyorsa aşan kısım için talepte bulunulamaz. Bedel güncel piyasa koşullarının belirgin biçimde gerisinde kaldıysa kira bedelinin tespiti davası gündeme gelir ve mahkeme emsal kiraları bilirkişi aracılığıyla inceler. Bedel tespiti için çevredeki benzer dairelerin kira bilgileri de delil olarak sunulabilir.",
+        "Yenilenen kira dönemlerinde kira bedelindeki artış TBK m.344'te düzenlenen sınırlara tabidir; sözleşmeye yazılan artış oranı bu sınırları aşıyorsa aşan kısım için talepte bulunulamaz. Bedel güncel piyasa koşullarının belirgin biçimde gerisinde kaldıysa kira bedelinin tespiti davası gündeme gelir ve mahkeme emsal kiraları bilirkişi aracılığıyla inceler. Emsal kiraların dikkate alınması için sözleşmenin beş yılı aşmış olması aranır (TBK m.344/3). Kira yabancı para olarak kararlaştırılmışsa, döviz mevzuatındaki sınırlamalar saklı kalmak üzere, beş yıl geçmedikçe bedelde değişiklik yapılamaz.",
         "Bebek, Etiler veya Levent gibi mahallelerde dairesini kiraya veren bir ev sahibi için pratik hazırlık şudur: yazılı kira sözleşmesi, kira ödemelerinin banka kayıtları, kiracıya gönderilen ihtarname ve tebliğ belgesi, varsa tahliye taahhüdü ile teslim tutanağı tek dosyada toplanmalıdır. Kiranın elden değil banka aracılığıyla alınması, ileride temerrüdün ispatını kolaylaştırır.",
         "Ev sahibinin kiracının rızası olmadan daireye girmesi, kilidi değiştirmesi veya abonelikleri kestirmesi gibi kendiliğinden tahliye yöntemleri hukuka aykırıdır ve ev sahibini hukuki ve cezai sorumlulukla karşı karşıya bırakabilir. Tahliye ancak mahkeme kararı veya icra yoluyla gerçekleştirilir. Görüşme Sinanpaşa'daki büroda veya çevrim içi planlanabilir.",
       ],
@@ -149,7 +165,7 @@ export const besiktasDeep: DeepContent = {
       heading: "Tutuklama kararı ve itiraz: Çağlayan'daki sulh ceza hakimliği süreci",
       paragraphs: [
         "Soruşturma aşamasında tutuklama talebi sulh ceza hakimliği tarafından değerlendirilir. CMK m.100'e göre tutuklama için kuvvetli suç şüphesini gösteren somut delillerin ve kaçma ya da delilleri karartma şüphesi gibi bir tutuklama nedeninin bulunması gerekir; tedbir ayrıca ölçülü olmalıdır. CMK m.101 ise tutuklama kararının gerekçeli olmasını ve adli kontrolün neden yetersiz kalacağının açıklanmasını arar.",
-        "Tutuklama kararına karşı CMK m.268 uyarınca 7 gün içinde itiraz edilebilir. İtiraz dilekçesinde kişinin Beşiktaş'taki yerleşik ikameti, işi, ailesi ve kaçma şüphesini zayıflatan diğer bağları gösterilebilir; yurt dışı çıkış yasağı veya imza yükümlülüğü gibi adli kontrol tedbirlerinin yeterli olacağı somut olarak anlatılır. İtiraz süresi kararın tefhim veya tebliğiyle başladığından gecikmeden hareket edilmelidir.",
+        "Tutuklama kararına karşı CMK m.268 uyarınca iki hafta içinde itiraz edilebilir. İtiraz dilekçesinde kişinin Beşiktaş'taki yerleşik ikameti, işi, ailesi ve kaçma şüphesini zayıflatan diğer bağları gösterilebilir; yurt dışı çıkış yasağı veya imza yükümlülüğü gibi adli kontrol tedbirlerinin yeterli olacağı somut olarak anlatılır. İtiraz süresi kararın tefhim veya tebliğiyle başladığından gecikmeden hareket edilmelidir.",
         "İtiraz çoğunlukla dosya üzerinden incelendiği için dilekçeye eklenen belgeler belirleyici olabilir. İşyerinden alınacak çalışma belgesi, yerleşim yeri kaydı, aile durumunu gösteren nüfus kayıtları ve sağlık raporları, ölçülülük değerlendirmesinde somut dayanak oluşturur.",
       ],
     },
@@ -157,7 +173,7 @@ export const besiktasDeep: DeepContent = {
       heading: "Beşiktaş'ta suç mağduru olan kişi şikayet sürecini nasıl takip eder?",
       paragraphs: [
         "Dolandırıcılık, güveni kötüye kullanma, konut dokunulmazlığının ihlali veya mala zarar verme gibi olaylarda şikayet kolluğa ya da doğrudan Cumhuriyet Başsavcılığına yapılabilir. Şikayet dilekçesine olayın tarihi ve yeri, varsa kamera kaydı, banka dekontu, yazışmalar ve tanık bilgileri eklenmelidir; kayıtların silinme riski bulunan durumlarda delillerin erken toplanması önem taşır. Şikayetin olaydan sonra gecikmeden yapılması, kanunda şikayet süresine bağlı tutulan suçlar bakımından da önemlidir.",
-        "Savcılık kovuşturmaya yer olmadığına karar verirse bu karara tebliğden itibaren 15 gün içinde itiraz edilebilir. İtirazda eksik kalan araştırmalar ve değerlendirilmeyen deliller somut olarak gösterilir. Kovuşturma aşamasına geçildiğinde mağdur, davaya katılma talebinde bulunarak duruşmalarda haklarını takip edebilir; acil durumlarda büroyla telefonla iletişime geçilebilir.",
+        "Savcılık kovuşturmaya yer olmadığına karar verirse bu karara tebliğden itibaren iki hafta içinde itiraz edilebilir. İtirazda eksik kalan araştırmalar ve değerlendirilmeyen deliller somut olarak gösterilir. Kovuşturma aşamasına geçildiğinde mağdur, davaya katılma talebinde bulunarak duruşmalarda haklarını takip edebilir; acil durumlarda büroyla telefonla iletişime geçilebilir.",
         "Konut veya işyeri kaynaklı komşuluk ve aidat gerginliklerinde, olayın ceza hukuku mu yoksa hukuk mahkemesi konusu mu olduğunun ayırt edilmesi gerekir. Her uyuşmazlık suç oluşturmaz ve yanlış yola başvurmak zaman kaybına neden olabilir. Uzlaştırma kapsamındaki suçlarda ise taraflara uzlaşma teklif edilir; teklifi kabul etmek zorunlu değildir. Bu ayrımın şikayet dilekçesi hazırlanmadan önce yapılması, gereksiz süreçlerin önüne geçer.",
       ],
     },

@@ -962,7 +962,7 @@ const basePosts: Post[] = [
     <div class="step-num">2</div>
     <div class="step-text">
       <strong>İtiraz Yolu</strong>
-      <span class="law-ref">CMK m.267-268</span> — Tutuklama kararına 7 gün içinde itiraz edilebilir. İtirazı CMK m.268'de belirlenen merci inceler; sulh ceza hakimliği kararlarına yapılan itirazı numara olarak izleyen sulh ceza hakimliği inceler.
+      <span class="law-ref">CMK m.267-268</span> — Tutuklama kararına iki hafta içinde itiraz edilebilir. Dilekçe kararı veren mercie verilir. Sulh ceza hakimliğinin tutuklama ve adli kontrol kararlarına yapılan itirazı asliye ceza mahkemesi hâkimi, asliye ceza mahkemesinin kararına yapılan itirazı ise ağır ceza mahkemesi inceler.
     </div>
   </div>
   <div class="process-step">

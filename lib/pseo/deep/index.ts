@@ -13,6 +13,7 @@ import { sariyerDeep } from "./sariyer";
 import { beylikduzuDeep } from "./beylikduzu";
 import { bahcelievlerDeep } from "./bahcelievler";
 import { beykozDeep } from "./beykoz";
+import { kartalDeep } from "./kartal";
 
 /** Hedef ilçeler için elle yazılmış derin içerik. */
 export const DEEP_UPDATED = "2026-11-12";
@@ -32,13 +33,13 @@ export const CONTENT_UPDATED = "2026-11-05";
 const PAGE_UPDATED: Record<string, string> = {
   "silivri:*": "2026-11-25",
   "catalca:*": "2026-11-25",
-  "bahcelievler:borclar-hukuku": "2026-11-25", "bahcelievler:ceza": "2026-11-25",
+  "bahcelievler:borclar-hukuku": "2026-11-25", "bahcelievler:ceza": "2026-12-24",
   "bakirkoy:borclar-hukuku": "2026-11-25", "bakirkoy:vergi": "2026-11-25",
   "basaksehir:borclar-hukuku": "2026-11-25", "basaksehir:vergi": "2026-11-25",
   "beykoz:icra": "2026-11-25", "beykoz:kira-tahliye": "2026-11-25",
-  "beylikduzu:ceza": "2026-11-25", "beylikduzu:icra": "2026-11-25", "beylikduzu:kira-tahliye": "2026-11-25", "beylikduzu:vergi": "2026-11-25",
+  "beylikduzu:ceza": "2026-12-24", "beylikduzu:icra": "2026-11-25", "beylikduzu:kira-tahliye": "2026-11-25", "beylikduzu:vergi": "2026-11-25",
   "buyukcekmece:vergi": "2026-11-25",
-  "esenler:avukat": "2026-11-25", "esenyurt:avukat": "2026-11-25",
+  "esenler:avukat": "2026-12-24", "esenyurt:avukat": "2026-11-25",
   "eyupsultan:avukat": "2026-11-25", "eyupsultan:kira-tahliye": "2026-11-25",
   "fatih:kira-tahliye": "2026-11-25",
   "kadikoy:borclar-hukuku": "2026-11-25", "kadikoy:icra": "2026-11-25",
@@ -62,6 +63,21 @@ const PAGE_UPDATED: Record<string, string> = {
   "uskudar:idare": "2026-12-24", "zeytinburnu:idare": "2026-12-24", "avcilar:avukat": "2026-12-24", "avcilar:gayrimenkul": "2026-12-24",
   "bagcilar:gayrimenkul": "2026-12-24", "bayrampasa:avukat": "2026-12-24", "eyupsultan:gayrimenkul": "2026-12-24", "gaziosmanpasa:gayrimenkul": "2026-12-24",
   "gungoren:avukat": "2026-12-24", "kagithane:gayrimenkul": "2026-12-24",
+  // Aramada ilk sayfaya yakın sayfalar: içerik genişletildi, süreler güncel kanun metnine göre yazıldı
+  "kartal:kira-tahliye": "2026-12-24", "avcilar:ceza": "2026-12-24", "besiktas:kira-tahliye": "2026-12-24",
+  // Tutuklamaya (CMK m.268) ve takipsizliğe (m.173) itiraz süresi 7499 sayılı Kanun'la iki hafta oldu
+  "adalar:ceza": "2026-12-24", "arnavutkoy:ceza": "2026-12-24", "atasehir:avukat": "2026-12-24", "atasehir:ceza": "2026-12-24",
+  "bagcilar:ceza": "2026-12-24", "bakirkoy:ceza": "2026-12-24", "basaksehir:ceza": "2026-12-24", "bayrampasa:ceza": "2026-12-24",
+  "besiktas:ceza": "2026-12-24", "beyoglu:ceza": "2026-12-24", "buyukcekmece:ceza": "2026-12-24", "catalca:ceza": "2026-12-24",
+  "cekmekoy:ceza": "2026-12-24", "esenler:ceza": "2026-12-24", "esenyurt:ceza": "2026-12-24", "fatih:ceza": "2026-12-24",
+  "gaziosmanpasa:ceza": "2026-12-24", "gungoren:ceza": "2026-12-24", "kadikoy:ceza": "2026-12-24", "kagithane:ceza": "2026-12-24",
+  "kartal:ceza": "2026-12-24", "kucukcekmece:ceza": "2026-12-24", "maltepe:ceza": "2026-12-24", "pendik:avukat": "2026-12-24",
+  "pendik:ceza": "2026-12-24", "sancaktepe:avukat": "2026-12-24", "sancaktepe:ceza": "2026-12-24", "sariyer:avukat": "2026-12-24",
+  "sariyer:ceza": "2026-12-24", "sile:ceza": "2026-12-24", "silivri:avukat": "2026-12-24", "sisli:avukat": "2026-12-24",
+  "sisli:ceza": "2026-12-24", "sultanbeyli:avukat": "2026-12-24", "sultanbeyli:ceza": "2026-12-24", "sultangazi:avukat": "2026-12-24",
+  "sultangazi:ceza": "2026-12-24", "tuzla:avukat": "2026-12-24", "tuzla:ceza": "2026-12-24", "umraniye:avukat": "2026-12-24",
+  "umraniye:ceza": "2026-12-24", "uskudar:avukat": "2026-12-24", "uskudar:ceza": "2026-12-24", "zeytinburnu:avukat": "2026-12-24",
+  "zeytinburnu:ceza": "2026-12-24",
 };
 
 export function pageModified(districtSlug: string, serviceSlug: string, publishedDate: string): string {
@@ -86,6 +102,7 @@ const DEEP: Record<string, DeepContent> = {
   beylikduzu: beylikduzuDeep,
   bahcelievler: bahcelievlerDeep,
   beykoz: beykozDeep,
+  kartal: kartalDeep,
 };
 
 export function getDeep(districtSlug: string, serviceSlug: string): DeepSection[] {
